@@ -38,16 +38,30 @@ a{color:inherit}
 #list{overflow-y:auto;padding:4px 6px 32px;overscroll-behavior:contain}
 #reader{display:none;flex-direction:column;overflow:hidden;--fs:17px}
 body.reading #reader{display:flex;position:fixed;inset:0;z-index:20;background:var(--bg2);padding:env(safe-area-inset-top) env(safe-area-inset-right) calc(env(safe-area-inset-bottom) + var(--hb,0px)) env(safe-area-inset-left)}
+#split,.wonly{display:none}
 @media (min-width:700px){
  #chips{display:flex}
  #main{padding:14px 0 0 14px}
- #panes{grid-template-columns:minmax(320px,38%) minmax(0,1fr);gap:12px;padding-bottom:14px}
+ #panes{--listw:minmax(320px,38%);grid-template-columns:var(--listw) 18px minmax(0,1fr);gap:0;padding-bottom:14px}
+ #split{display:flex;align-items:center;justify-content:center;cursor:col-resize;touch-action:none;border-radius:9px;outline-offset:-2px}
+ #split span{width:5px;height:56px;border-radius:9px;background:var(--line);transition:background .15s,height .15s}
+ #split:hover span,#split:focus-visible span,body.dragging #split span{background:var(--a);height:84px}
+ body.dragging{user-select:none;-webkit-user-select:none;cursor:col-resize}
+ body.listoff #panes{grid-template-columns:0 26px minmax(0,1fr)}
+ #list{grid-column:1}#split{grid-column:2}#reader{grid-column:3}
+ body.listoff #list,body.listoff #chips{display:none}
+ body.listoff #split span{height:120px;width:7px;background:var(--a);opacity:.7}
  #list{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:6px 10px 32px}
  #reader,body.reading #reader{display:flex;position:static;padding:0;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
  .back{display:none!important}
+ .wonly{display:inline-flex}
+ #reader .rin{max-width:1100px;padding-left:clamp(20px,3vw,48px);padding-right:clamp(20px,3vw,48px)}
  .art .t{font-size:15.5px}.art .th{width:72px;height:72px}
 }
 @media (vertical-viewport-segments:2){
+ #list,#reader{grid-column:auto!important}
+ #split,.wonly{display:none!important}
+ body.listoff #list,body.listoff #chips{display:revert}
  #panes{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,calc(env(viewport-segment-bottom 0 0,50vh) - 90px)) minmax(0,1fr);gap:28px}
 }
 </style>
@@ -69,6 +83,7 @@ body.reading #reader{display:flex;position:fixed;inset:0;z-index:20;background:v
   <nav id="chips" aria-label="Feeds"></nav>
   <div id="panes">
    <section id="list" aria-live="polite"><h1 style="font-size:40px;margin:8px 4px">Loading…</h1></section>
+   <div id="split" role="separator" aria-orientation="vertical" aria-label="Story list size: drag to resize, tap to hide or show" tabindex="0"><span></span></div>
    <article id="reader"></article>
   </div>
  </main>
@@ -193,6 +208,12 @@ body.reading #reader{display:flex;position:fixed;inset:0;z-index:20;background:v
 #cat.sleep .zz{display:block}
 #cat .heart{position:absolute;left:30px;top:0;color:#ff8fb3;font-size:20px;pointer-events:none;animation:up 1s ease-out forwards}
 #cat.off{display:none}
+#cat .kitty{touch-action:none;cursor:grab}
+#cat.dragging{transition:none;cursor:grabbing}#cat.dragging .kitty{cursor:grabbing;transform:scale(1.08)}
+#cat.moved,body.reading #cat.moved{transform:none}
+body.reading #cat.moved #bub{left:var(--bx,20px);translate:none;border-radius:16px 16px 16px 4px}
+#cat.top #bub{bottom:auto;top:calc(100% + 8px)}
+#cat.right #bub{left:auto!important;right:0;border-radius:16px 16px 4px 16px}
 body.reading #cat{left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + var(--hb,0px) + 4px)}
 body.reading .kitty{width:58px;height:58px}
 body.reading #bub{left:50%;translate:-50% 0;bottom:62px;border-radius:16px}

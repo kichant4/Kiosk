@@ -29,6 +29,7 @@ cathead:'<path d="M12 21c-5 0-8.5-2.8-8.5-7.2L4 3.5l5 3.4a9 9 0 0 1 6 0l5-3.4.5 
 yarn:'<circle cx="12" cy="12" r="8"/><path d="M5.2 8.5c4.5 0 9 2.5 11.5 8.6M8.2 5c1.2 4.3 5 8.8 11 9.8M4.3 13.8c3.2-.8 7 .3 9.2 4.6"/><path d="M18.5 18.5c1.4 1.3 2.6 1.4 3.5.4"/>',
 bookpaw:'<path d="M6 3h12v18l-6-4-6 4z"/><ellipse cx="12" cy="11.6" rx="2" ry="1.7"/><circle cx="9.4" cy="8.7" r=".9"/><circle cx="12" cy="7.5" r=".9"/><circle cx="14.6" cy="8.7" r=".9"/>',
 eyeoff:'<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 22 12a17 17 0 0 1-3 3.9M6.6 6.6A17 17 0 0 0 2 12s3.6 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
+panel:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/>',
 wifi:'<path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/>'
 };
 const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`;
@@ -82,6 +83,9 @@ const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
  p.last=Number.isFinite(p.last)?p.last:0;
  p.cat=p.cat!==false;
  p.full=p.full!==false;
+ p.listw=Number.isFinite(p.listw)?Math.min(3000,Math.max(200,p.listw)):null;
+ p.listOff=p.listOff===true;
+ p.catPos=p.catPos&&typeof p.catPos==='object'&&[p.catPos.x,p.catPos.y].every(n=>Number.isFinite(n)&&n>=0&&n<=1)?{x:p.catPos.x,y:p.catPos.y}:null;
  p.muted=Array.isArray(p.muted)?p.muted.filter(w=>typeof w==='string'&&w.trim()).map(w=>w.slice(0,40)):CELEB.slice();
  const dc=[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}];
  p.cats=[0,1].map(i=>{const c=Array.isArray(p.cats)&&p.cats[i]&&typeof p.cats[i]==='object'?p.cats[i]:dc[i];
@@ -136,7 +140,7 @@ const shownCats=()=>prefs.who==='both'?[0,1]:[+prefs.who||0];
 const nap=()=>`<div class="nap">${shownCats().map(i=>catSVG(prefs.cats[i].fur)).join('')}</div>`;
 function renderCats(){const c=$('#cat');c.querySelectorAll('.kitty').forEach(k=>k.remove());
  for(const i of shownCats()){const b=document.createElement('button');b.className='kitty';b.dataset.cat=i;b.setAttribute('aria-label','Pet '+(prefs.cats[i].name||'cat'));b.innerHTML=catSVG(prefs.cats[i].fur);c.appendChild(b)}
- c.classList.toggle('off',!prefs.cat)}
+ c.classList.toggle('off',!prefs.cat);requestAnimationFrame(placeCats)}
 let hidden=new Set(arr(LS.get('hidden',[])).filter(x=>typeof x==='string'));
 const firstRun=LS.get('feeds',null)===null;
 let muteRe=null;
@@ -408,7 +412,7 @@ function readerHTML(){
  if(!current)return`<div class="empty"><div>${ic('book')}<p>Pick a story to read it here.</p></div></div>`;
  const it=current,s=!!saved[it.id],k=navIds.indexOf(it.id),html=bodyOf(it);
  const hero=it.img&&!html.includes(it.img.split('?')[0])?`<img class="hero" src="${esc(it.img)}" alt="" referrerpolicy="no-referrer">`:'';
- return `<div class="rtop"><button class="ib back" data-act="close" aria-label="Back">${ic('back')}</button><span class="sp"></span>
+ return `<div class="rtop"><button class="ib back" data-act="close" aria-label="Back">${ic('back')}</button><button class="ib wonly${prefs.listOff?' on':''}" data-act="listtoggle" id="listbtn" aria-pressed="${prefs.listOff}" aria-label="${prefs.listOff?'Show story list':'Hide story list'}" title="${prefs.listOff?'Show story list':'Hide story list'}">${ic('panel')}</button><span class="sp"></span>
  <button class="ib" data-act="hide" aria-label="Hide this story" title="Not interested">${ic('eyeoff')}</button>
  <button class="ib" data-act="size" aria-label="Text size">Aa</button>
  <button class="ib${s?' on':''}" data-act="save" id="savebtn" aria-label="${s?'Unsave':'Save'}">${ic(s?'bookmarkf':'bookmark')}</button>
@@ -458,7 +462,7 @@ function render(){
  const L=$('#list'),st=L.scrollTop;
  L.innerHTML=view.name==='home'?homeHTML():listHTML();
  L.scrollTop=st;
- renderReader();renderRail();renderChips();
+ renderReader();renderRail();renderChips();applySplit();
 }
 function renderReader(){$('#reader').innerHTML=readerHTML();$('#reader').style.setProperty('--fs',prefs.size+'px');const b=$('#rbody');if(b)b.scrollTop=0}
 function renderHomeBits(){const u=$('#upd');if(u)u.textContent=feeds.length+' · '+updatedText();const b=$('.rb[data-act=refresh]');if(b)b.classList.toggle('busy',busy)}
@@ -484,20 +488,78 @@ function greet(){const c=counts(),n=prefs.name||'there';let m;
  else if(view.name==='saved')m=c.saved?`Your ${c.saved} saved ${c.saved==1?'story':'stories'}, guarded by me.`:'Nothing saved yet. Bookmark one!';
  else m=`Sniffing out ${viewTitle()}…`;
  hop();say(m);if(view.name==='home'&&!c.unread&&items.length)setTimeout(()=>$('#cat').classList.add('sleep'),3600)}
-$('#cat').addEventListener('click',e=>{const k=e.target.closest('.kitty');if(!k)return;e.stopPropagation();hop();
+$('#cat').addEventListener('click',e=>{const k=e.target.closest('.kitty');if(!k)return;e.stopPropagation();if(catDragged){catDragged=false;return}hop();
  const i=+k.dataset.cat,L=MEOWS(prefs.cats[i].name||'Kitty');say(L[Math.floor(Math.random()*L.length)],2200,i);
  const h=document.createElement('span');h.className='heart';h.textContent='♥';k.appendChild(h);setTimeout(()=>h.remove(),1000)});
 
+
+/* ---------- resizable story list (unfolded only) ---------- */
+const panesEl=$('#panes'),splitEl=$('#split');
+function clampW(w){const max=Math.max(280,(panesEl.clientWidth||innerWidth)*0.65);return Math.round(Math.min(max,Math.max(240,w)))}
+function applySplit(){
+ const off=prefs.listOff&&!!current&&!peek&&wide();
+ document.body.classList.toggle('listoff',off);
+ if(prefs.listw)panesEl.style.setProperty('--listw',prefs.listw+'px');else panesEl.style.removeProperty('--listw');
+ splitEl.title=off?'Tap to show the story list':'Drag to resize · tap to hide the story list';
+ const b=$('#listbtn');if(b){b.classList.toggle('on',off);b.setAttribute('aria-pressed',off);const l=off?'Show story list':'Hide story list';b.setAttribute('aria-label',l);b.title=l}
+}
+function toggleList(){const off=document.body.classList.contains('listoff');if(!off&&!current)return toast('Pick a story first');peek=false;prefs.listOff=!off;applySplit();persist();if(!off)toast('Titles hidden while you read. Tap the edge to bring them back')}
+let drag=null,peek=false;
+splitEl.addEventListener('pointerdown',e=>{if(!wide()||e.button>0)return;e.preventDefault();try{splitEl.setPointerCapture(e.pointerId)}catch(_){}
+ drag={x:e.clientX,w:document.body.classList.contains('listoff')?0:$('#list').getBoundingClientRect().width,moved:false}});
+splitEl.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(!drag.moved&&Math.abs(dx)<6)return;
+ if(!drag.moved){drag.moved=true;document.body.classList.add('dragging')}
+ const w=drag.w+dx;if(w<170&&current){prefs.listOff=true;peek=false}else{prefs.listOff=false;prefs.listw=clampW(w)}applySplit()});
+function endDrag(cancel){if(!drag)return;const moved=drag.moved;drag=null;document.body.classList.remove('dragging');if(moved)persist();else if(!cancel)toggleList()}
+splitEl.addEventListener('pointerup',()=>endDrag(false));
+splitEl.addEventListener('pointercancel',()=>endDrag(true));
+splitEl.addEventListener('keydown',e=>{
+ if(e.key==='Enter'||e.key===' '){e.preventDefault();return toggleList()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();if(document.body.classList.contains('listoff')){if(e.key==='ArrowRight'){prefs.listOff=false;applySplit();persist()}return}
+  const w=(prefs.listw||$('#list').getBoundingClientRect().width)+(e.key==='ArrowRight'?32:-32);prefs.listw=clampW(w);applySplit();persist()}});
+
+
+/* ---------- drag the cats anywhere ---------- */
+let catDrag=null,catDragged=false;
+function placeCats(){
+ const c=$('#cat');if(!c)return;
+ c.classList.toggle('moved',!!prefs.catPos);
+ if(!prefs.catPos){c.style.left=c.style.top=c.style.bottom='';c.classList.remove('top','right');return}
+ const r=c.getBoundingClientRect(),w=r.width||80,h=r.height||80;
+ const x=Math.round(prefs.catPos.x*Math.max(0,innerWidth-w)),y=Math.round(prefs.catPos.y*Math.max(0,innerHeight-h));
+ c.style.left=x+'px';c.style.top=y+'px';c.style.bottom='auto';
+ c.classList.toggle('top',y<innerHeight*0.3);c.classList.toggle('right',x+w/2>innerWidth/2);
+}
+$('#cat').addEventListener('pointerdown',e=>{
+ if(!e.target.closest('.kitty')||e.button>0)return;
+ const r=$('#cat').getBoundingClientRect();
+ catDrag={id:e.pointerId,sx:e.clientX,sy:e.clientY,ox:e.clientX-r.left,oy:e.clientY-r.top,w:r.width,h:r.height,moved:false};
+});
+addEventListener('pointermove',e=>{
+ if(!catDrag||e.pointerId!==catDrag.id)return;
+ if(!catDrag.moved){if(Math.hypot(e.clientX-catDrag.sx,e.clientY-catDrag.sy)<8)return;catDrag.moved=true;$('#cat').classList.add('dragging');$('#bub').classList.remove('show')}
+ e.preventDefault();
+ const maxX=Math.max(1,innerWidth-catDrag.w),maxY=Math.max(1,innerHeight-catDrag.h);
+ const x=Math.min(maxX,Math.max(0,e.clientX-catDrag.ox)),y=Math.min(maxY,Math.max(0,e.clientY-catDrag.oy));
+ prefs.catPos={x:x/maxX,y:y/maxY};placeCats();
+},{passive:false});
+function catDrop(e){
+ if(!catDrag||(e&&e.pointerId!==catDrag.id))return;
+ const moved=catDrag.moved;catDrag=null;$('#cat').classList.remove('dragging');
+ if(moved){catDragged=true;setTimeout(()=>catDragged=false,400);persist();wake();say(['Ooh, new spot!','Wheee!','This is comfy.','Purr-fect view.'][Math.floor(Math.random()*4)],1800)}
+}
+addEventListener('pointerup',catDrop);addEventListener('pointercancel',catDrop);
+
 /* ---------- navigation ---------- */
 function go(v){
- view=v;seen=new Set();if(v.name!=='home')query='';
+ view=v;seen=new Set();if(v.name!=='home')query='';peek=true;
  if(!wide())reading=false;
  history.pushState({v},'');render();$('#list').scrollTop=0;greet();
 }
 function openArticle(id,fromList){
  const it=byId(id);if(!it)return;
  if(fromList)navIds=visible().map(i=>i.id);
- current=it;seen.add(id);
+ current=it;seen.add(id);peek=false;
  if(!readSet.has(id)){readSet.add(id);persist()}
  if(!wide()&&!reading){reading=true;history.pushState({v:view,r:true},'')}
  render();loadFull(it);hop();if(fromList&&Math.random()<.25)say(PUNS[Math.floor(Math.random()*PUNS.length)],2400);
@@ -517,7 +579,7 @@ function renderSheet(){
  <div class="row">${prefs.muted.map((w,k)=>`<span class="mw">${esc(w)}<button data-unmute="${k}" aria-label="Unblock ${esc(w)}">${ic('x')}</button></span>`).join('')||'<span class="note">Nothing blocked.</span>'}</div>
  <form class="row" id="mutef" style="margin-top:10px"><input class="inp" id="mword" placeholder="Block a word or name" autocomplete="off"><button class="go" type="submit">Block</button></form>
  <div class="row" style="margin-top:10px"><button class="ghost" data-act="celeb">${celebOn?'Allow celebrity news again':'Block celebrity & gossip'}</button>${hidden.size?`<button class="ghost" data-act="unhide">Show ${hidden.size} hidden ${hidden.size==1?'story':'stories'}</button>`:''}</div>
- <h3>Cat companions</h3>
+ <h3>Cat companions</h3><p class="note" style="margin:-4px 0 10px">Drag the cats anywhere on the screen.${prefs.catPos?' <button class="ghost" data-act="catreset" style="margin-left:6px">Put them back in the corner</button>':''}</p>
  <div class="row">${[['both','Both'],['0',prefs.cats[0].name||'Cat 1'],['1',prefs.cats[1].name||'Cat 2']].map(([v,l])=>`<button class="tp${prefs.cat&&prefs.who===v?' on':''}" data-who="${v}">${esc(l)}</button>`).join('')}<button class="tp${prefs.cat?'':' on'}" data-who="off">No cats</button></div>
  ${prefs.cats.map((c,i)=>`<div class="row" style="margin-top:14px"><input class="inp" data-cn="${i}" value="${esc(c.name)}" placeholder="Cat’s name" autocomplete="off"></div><div class="row" style="margin-top:8px">${Object.entries(FURS).map(([k,v])=>`<button class="sw${c.fur===k?' on':''}" data-fur="${k}" data-ci="${i}" style="background:${v.sw||v.fur}" aria-label="${k} look for ${esc(c.name)}"></button>`).join('')}</div>`).join('')}
  <h3>Your name</h3><input class="inp" id="nm" value="${esc(prefs.name)}" placeholder="Shown in the greeting" autocomplete="off" style="width:100%">
@@ -533,7 +595,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 9 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 10 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
@@ -577,6 +639,8 @@ document.addEventListener('click',e=>{
    prefs.muted=on?prefs.muted.filter(m=>!low.has(m.toLowerCase())):prefs.muted.concat(CELEB.filter(w=>!prefs.muted.some(m=>m.toLowerCase()===w.toLowerCase())));
    buildMute();persist();render();toast(on?'Celebrity news allowed':'Celebrity & gossip blocked');return renderSheet()}
   case'fulltoggle':prefs.full=!prefs.full;persist();renderSheet();if(prefs.full&&current)loadFull(current);else if(current)renderReader();return toast(prefs.full?'Full stories on':'Full stories off: summaries only');
+  case'catreset':prefs.catPos=null;placeCats();persist();renderSheet();return say('Back to our favourite spot!',2400);
+  case'listtoggle':return toggleList();
   case'unhide':hidden=new Set();persist();render();toast('Hidden stories are back');return renderSheet();
   case'hide':{if(!current)return;const id=current.id,k=navIds.indexOf(id);hidden.add(id);persist();
    const next=navIds.slice(k+1).find(x=>!hidden.has(x))||navIds.slice(0,Math.max(k,0)).reverse().find(x=>!hidden.has(x));
@@ -612,7 +676,7 @@ document.addEventListener('keydown',e=>{
  if(e.key==='k'||e.key==='ArrowUp'&&e.altKey)step(-1);
 });
 let lw=wide();
-addEventListener('resize',()=>{const w=wide();if(w!==lw){lw=w;if(!w&&current&&!reading){/* folded: stay on list */}render()}});
+addEventListener('resize',()=>{placeCats();if(prefs.listw)prefs.listw=clampW(prefs.listw);applySplit();const w=wide();if(w!==lw){lw=w;if(!w&&current&&!reading){/* folded: stay on list */}render()}});
 addEventListener('online',drawBat);addEventListener('offline',drawBat);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-prefs.last>15*6e4)refresh()});
 
