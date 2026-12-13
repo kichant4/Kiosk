@@ -23,21 +23,23 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
 
       - name: Fetch the news feeds
         run: |
           python3 - <<'PY'
           import json, os, re, time, urllib.request
           from concurrent.futures import ThreadPoolExecutor
-          html = open('index.html', encoding='utf-8').read()
+          html = open('kiosk.js', encoding='utf-8').read()
           block = html[html.index('const TOPICS='):html.index('const DEFAULT_TOPICS')]
           urls = set(re.findall(r"\['(https?://[^']+)'", block))
           if os.path.exists('feeds.txt'):
               urls |= {l.strip() for l in open('feeds.txt') if l.strip().startswith('http')}
           os.makedirs('feeds', exist_ok=True)
           def slug(u):
-              return re.sub(r'[^A-Za-z0-9]+', '_', u).strip('_')[:150] + '.xml'
+              return re.sub(r'[^A-Za-z0-9]+', '_', u).strip('_')[:150] + '.txt'
           def get(u):
               try:
                   req = urllib.request.Request(u, headers={
@@ -59,9 +61,14 @@ jobs:
           print(len(done), 'of', len(urls), 'feeds saved')
           PY
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Gather only the files the app needs
+        run: |
+          mkdir _site
+          cp -r index.html kiosk.js Readability.js sw.js manifest.json icon-192.png icon-512.png icon-maskable-512.png feeds _site/
+
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5.0.0
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
-          path: .
+          path: _site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
