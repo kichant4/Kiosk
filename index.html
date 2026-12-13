@@ -267,6 +267,11 @@ const SIZES=[15,17,19,21,23];
 let feeds=LS.get('feeds',DEFAULT_FEEDS.map(f=>({...f})));
 let items=LS.get('items',[]);
 let readSet=new Set(LS.get('read',[]));
+const normU=u=>String(u||'').trim().toLowerCase().replace(/^https?:\/\/(www\.)?/,'').replace(/\/+$/,'');
+/* older Kiosk versions may have saved slightly different addresses for the built-in feeds: line them up */
+for(const f of feeds){if(!f.topic||!TOPICS[f.topic])continue;
+ const m=TOPICS[f.topic].find(([u,t])=>normU(u)===normU(f.url))||TOPICS[f.topic].find(([u,t])=>t===f.title);
+ if(m&&m[0]!==f.url){const old=f.url;f.url=m[0];for(const i of items)if(i.feed===old)i.feed=m[0]}}
 let saved=LS.get('saved',{});
 let prefs=Object.assign({accent:'sage',size:17,sort:'new',filter:'unread',name:'Kat',last:0,muted:CELEB.slice(),cat:true,cats:[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}],who:'both'},LS.get('prefs',{}));
 const FURS={
@@ -373,13 +378,14 @@ const PROXIES=[u=>u,u=>'https://api.allorigins.win/raw?url='+encodeURIComponent(
 let cacheIdx=null;
 const slugOf=u=>u.replace(/[^A-Za-z0-9]+/g,'_').replace(/^_+|_+$/g,'').slice(0,150)+'.xml';
 async function loadIdx(){try{const r=await fetch('feeds/index.json',{cache:'no-store'});cacheIdx=r.ok?await r.json():{}}catch(e){cacheIdx={}}}
+const cacheKey=url=>!cacheIdx?null:cacheIdx[url]?url:Object.keys(cacheIdx).find(k=>normU(k)===normU(url))||null;
 async function fromCache(url){
- if(!cacheIdx||!cacheIdx[url])return null;
- try{const r=await fetch('feeds/'+slugOf(url),{cache:'no-store'});if(r.ok){const s=await r.text();if(s&&s.includes('<'))return s}}catch(e){}
+ const k=cacheKey(url);if(!k)return null;
+ try{const r=await fetch('feeds/'+slugOf(k),{cache:'no-store'});if(r.ok){const s=await r.text();if(s&&s.includes('<'))return s}}catch(e){}
  return null}
 async function getText(url){
  if(cacheIdx===null)await loadIdx();
- const fresh=cacheIdx[url]&&Date.now()-cacheIdx[url]*1000<3*36e5;
+ const k=cacheKey(url),fresh=k&&Date.now()-cacheIdx[k]*1000<3*36e5;
  if(fresh){const s=await fromCache(url);if(s)return s}
  for(const p of PROXIES){
   try{const c=new AbortController(),t=setTimeout(()=>c.abort(),10000);
@@ -659,7 +665,8 @@ function renderSheet(){
  <h3>Backup</h3><div class="row"><button class="ghost" data-act="export">Save a backup file</button><button class="ghost" data-act="import">Load a backup</button></div>
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
- <p class="note" style="margin-top:22px">Feeds load through public relay services, since most news sites don’t let web pages read their feeds directly. Everything you save stays on this phone.</p>`;
+ <p class="note" style="margin-top:22px">Feeds load through public relay services, since most news sites don’t let web pages read their feeds directly. Everything you save stays on this phone.</p>
+ <p class="note">Kiosk version 6 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
@@ -790,7 +797,7 @@ function importBackup(){
 })();
 
 /* ---------- start ---------- */
-applyPrefs();buildMute();
+applyPrefs();buildMute();loadIdx();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 history.replaceState({v:view},'');
 if(!items.length&&!navigator.onLine)loadDemo();
