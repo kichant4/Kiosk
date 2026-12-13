@@ -39,7 +39,7 @@ The first time you open Kiosk, choose the genres you want to see. Your choices a
 
 Kiosk doesn't write or host any news itself. It reads the public RSS feeds that news sites publish, including BBC News, The Verge, Ars Technica, NPR, The Guardian, 9to5Google, Android Authority, Kotaku, Eurogamer, DPReview and 9to5Mac. SamMobile comes in through Google News.
 
-About every 30 minutes, a GitHub helper fetches fresh copies of the feeds so Kiosk loads quickly. Each story shows a headline and a short summary, and tapping **Open** takes you to the full article on the publisher's own site.
+About every 30 minutes, a GitHub helper fetches fresh copies of the feeds so Kiosk loads quickly. When you open a story, Kiosk fetches the article from the publisher's site and shows the text and pictures right in the app, a bit like your browser's reader mode. Nothing is copied onto Kiosk's own site. Paywalled stories show the summary instead, and **Read on the site** always takes you to the original.
 
 All stories belong to their publishers.
 

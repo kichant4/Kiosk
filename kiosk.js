@@ -66,7 +66,7 @@ for(const f of feeds){if(!f.topic||!TOPICS[f.topic])continue;
  const m=TOPICS[f.topic].find(([u,t])=>normU(u)===normU(f.url))||TOPICS[f.topic].find(([u,t])=>t===f.title);
  if(m&&m[0]!==f.url){const old=f.url;f.url=m[0];for(const i of items)if(i.feed===old)i.feed=m[0]}}
 let saved=LS.get('saved',{});
-let prefs=Object.assign({accent:'sage',size:17,sort:'new',filter:'unread',name:'Kat',last:0,muted:CELEB.slice(),cat:true,cats:[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}],who:'both'},LS.get('prefs',{}));
+let prefs=Object.assign({accent:'sage',size:17,sort:'new',filter:'unread',name:'Kat',last:0,muted:CELEB.slice(),cat:true,full:true,cats:[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}],who:'both'},LS.get('prefs',{}));
 /* ---------- check saved data (it may come from a backup file) ---------- */
 const isWeb=u=>typeof u==='string'&&/^https?:\/\//i.test(u.trim());
 const safeLink=u=>isWeb(u)?u.trim():'';
@@ -81,12 +81,13 @@ const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
  p.name=str(p.name??'Kat',30);
  p.last=Number.isFinite(p.last)?p.last:0;
  p.cat=p.cat!==false;
+ p.full=p.full!==false;
  p.muted=Array.isArray(p.muted)?p.muted.filter(w=>typeof w==='string'&&w.trim()).map(w=>w.slice(0,40)):CELEB.slice();
  const dc=[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}];
  p.cats=[0,1].map(i=>{const c=Array.isArray(p.cats)&&p.cats[i]&&typeof p.cats[i]==='object'?p.cats[i]:dc[i];
   return{name:str(c.name,20),fur:typeof c.fur==='string'&&/^[a-z]+$/.test(c.fur)?c.fur:dc[i].fur}})}
 const okItem=i=>i&&typeof i==='object'&&typeof i.id==='string'&&typeof i.title==='string';
-const fixItem=i=>({...i,link:safeLink(i.link),img:safeLink(i.img),feed:str(i.feed,2000),html:str(i.html,15000),text:str(i.text,400),author:str(i.author,80),date:Number.isFinite(i.date)?i.date:Date.now()});
+const fixItem=i=>({...i,link:safeLink(i.link),img:safeLink(i.img),feed:str(i.feed,2000),html:str(i.html,15000),text:str(i.text,400),fullHtml:str(i.fullHtml,120000),author:str(i.author,80),date:Number.isFinite(i.date)?i.date:Date.now()});
 feeds=feeds.filter(f=>f&&isWeb(f.url)).map(f=>({url:f.url.trim(),title:str(f.title,200),topic:str(f.topic,60)||'My feeds',err:!!f.err}));
 items=Array.isArray(items)?items.filter(okItem).map(fixItem):[];
 if(!saved||typeof saved!=='object'||Array.isArray(saved))saved={};
@@ -306,6 +307,47 @@ function loadDemo(){
  items=S.map(([fn,ago,t,d],k)=>{const f=feeds.find(x=>x.title===fn);return{id:'sample-'+k,sample:true,feed:f?f.url:'sample',title:t,link:'https://example.com/',date:now-ago*h,author:'Sample',img:'',html:`<p>${d}</p><p>This is a sample story. Live articles from your feeds appear here once Kiosk can reach them.</p>`,text:d}});
 }
 
+
+/* ---------- full stories (reader view, done on this phone) ---------- */
+const full=new Map();
+const bodyOf=it=>{const f=full.get(it.id);const h=f&&f.state==='ok'?f.html:it.fullHtml||it.html;return clean(h)};
+function fullNote(it){
+ if(!prefs.full||it.sample||it.fullHtml||!safeLink(it.link))return'';
+ const f=full.get(it.id);
+ if(!f||f.state==='loading')return'<p class="note fullnote" id="fullnote">Fetching the full story…</p>';
+ if(f.state==='fail')return'<p class="note fullnote" id="fullnote">Only the summary is available here. Tap “Read on the site” for the rest.</p>';
+ return'';
+}
+async function fetchArticle(url){
+ let s=await tryFetch(url);
+ if(!s)for(const p of RELAYS){s=await tryFetch(p(url));if(s)break}
+ if(!s||s.length>5e6)return null;
+ return s;
+}
+async function loadFull(it){
+ if(!it||!prefs.full||it.sample||it.fullHtml||!safeLink(it.link))return;
+ const id=it.id,f0=full.get(id);if(f0&&f0.state!=='fail')return;
+ full.set(id,{state:'loading'});
+ let res={state:'fail'};
+ try{
+  const page=await fetchArticle(safeLink(it.link));
+  if(page&&typeof Readability==='function'){
+   const d=new DOMParser().parseFromString(page,'text/html');
+   const base=d.createElement('base');base.href=safeLink(it.link);(d.head||d.documentElement).prepend(base);
+   const a=new Readability(d,{charThreshold:300}).parse();
+   const words=a&&a.textContent?a.textContent.trim().split(/\s+/).length:0;
+   if(a&&a.content&&words>120&&words>it.text.split(/\s+/).length*1.5)res={state:'ok',html:clean(a.content).slice(0,120000)};
+  }
+ }catch(e){}
+ full.set(id,res);
+ if(res.state==='ok'&&saved[id]){saved[id].fullHtml=res.html;persist()}
+ if(current&&current.id===id){
+  const c=$('#content'),n=$('#fullnote');
+  if(res.state==='ok'&&c){c.innerHTML=bodyOf(current);const h=$('#reader .hero');if(h&&c.innerHTML.includes(current.img.split('?')[0]))h.remove();if(n)n.remove();say('Here’s the whole story!',2200)}
+  else if(n)n.outerHTML=fullNote(current);
+ }
+}
+
 /* ---------- lists ---------- */
 function counts(){let today=0,unread=0;for(const i of pool()){if(!readSet.has(i.id)){unread++;if(isToday(i.date))today++}}return{today,unread,saved:Object.keys(saved).length}}
 const unreadIn=fid=>pool().filter(i=>i.feed===fid&&!readSet.has(i.id)).length;
@@ -364,7 +406,7 @@ function listHTML(){
 }
 function readerHTML(){
  if(!current)return`<div class="empty"><div>${ic('book')}<p>Pick a story to read it here.</p></div></div>`;
- const it=current,s=!!saved[it.id],k=navIds.indexOf(it.id),html=clean(it.html);
+ const it=current,s=!!saved[it.id],k=navIds.indexOf(it.id),html=bodyOf(it);
  const hero=it.img&&!html.includes(it.img.split('?')[0])?`<img class="hero" src="${esc(it.img)}" alt="" referrerpolicy="no-referrer">`:'';
  return `<div class="rtop"><button class="ib back" data-act="close" aria-label="Back">${ic('back')}</button><span class="sp"></span>
  <button class="ib" data-act="hide" aria-label="Hide this story" title="Not interested">${ic('eyeoff')}</button>
@@ -375,8 +417,8 @@ function readerHTML(){
  <div class="rbody" id="rbody">${hero}<div class="rin">
  <div class="rmeta">${esc(feedName(it.feed))} · ${esc(fmtDate(it.date))}</div>
  <h1 class="rt">${esc(it.title)}</h1>${it.author?`<div class="rby">By ${esc(it.author)}</div>`:''}<div class="rule"></div>
- <div class="content">${html||'<p>'+esc(it.text)+'</p>'}</div>
- ${safeLink(it.link)?`<a class="btn" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer">Read the full story ${ic('ext')}</a>`:''}</div></div>
+ <div class="content" id="content">${html||'<p>'+esc(it.text)+'</p>'}</div>${fullNote(it)}
+ ${safeLink(it.link)?`<a class="btn" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer">Read on the site ${ic('ext')}</a>`:''}</div></div>
  <div class="rnav"><button class="ib" data-act="prev" aria-label="Previous story"${k<=0?' disabled style="opacity:.35"':''}>${ic('up')}</button>
  <span class="note">${k>=0?(k+1)+' of '+navIds.length:''}</span>
  <button class="ib" data-act="next" aria-label="Next story"${k<0||k>=navIds.length-1?' disabled style="opacity:.35"':''}>${ic('down')}</button></div>`;
@@ -458,7 +500,7 @@ function openArticle(id,fromList){
  current=it;seen.add(id);
  if(!readSet.has(id)){readSet.add(id);persist()}
  if(!wide()&&!reading){reading=true;history.pushState({v:view,r:true},'')}
- render();hop();if(fromList&&Math.random()<.25)say(PUNS[Math.floor(Math.random()*PUNS.length)],2400);
+ render();loadFull(it);hop();if(fromList&&Math.random()<.25)say(PUNS[Math.floor(Math.random()*PUNS.length)],2400);
  if(wide()){const b=document.querySelector(`.art.on`);if(b)b.scrollIntoView({block:'nearest'})}
 }
 function step(d){const k=navIds.indexOf(current&&current.id);const id=navIds[k+d];if(id)openArticle(id,false)}
@@ -481,6 +523,8 @@ function renderSheet(){
  <h3>Your name</h3><input class="inp" id="nm" value="${esc(prefs.name)}" placeholder="Shown in the greeting" autocomplete="off" style="width:100%">
  <h3>Accent</h3><div class="row">${Object.entries(ACCENTS).map(([k,v])=>`<button class="sw${prefs.accent===k?' on':''}" data-acc="${k}" style="background:${v.a}" aria-label="${k}"></button>`).join('')}</div>
  <h3>Reading text size</h3><div class="row"><button class="ghost" data-act="smaller">A−</button><span class="note" style="min-width:48px;text-align:center">${prefs.size}px</span><button class="ghost" data-act="bigger">A+</button></div>
+ <h3>Full stories</h3><div class="row"><button class="tp${prefs.full?' on':''}" data-act="fulltoggle" aria-pressed="${prefs.full}">Load full stories in Kiosk</button></div>
+ <p class="note">When you open a story, Kiosk fetches the article from the news site and shows just the text and pictures. Most news sites only allow this through a public relay service, which can see which article you opened. Paywalled stories only show the summary.</p>
  <h3>Add a feed</h3><form class="row" id="addf"><input class="inp" id="furl" type="url" inputmode="url" placeholder="Feed or website address" autocomplete="off"><button class="go" type="submit">Add</button></form>
  <p class="note">Paste an RSS link, or just a site’s address and Kiosk will look for its feed. It goes under My feeds.</p>
  <h3>Your feeds (${feeds.length})</h3>
@@ -489,7 +533,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 8 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 9 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
@@ -532,6 +576,7 @@ document.addEventListener('click',e=>{
   case'celeb':{const on=CELEB.every(w=>prefs.muted.some(m=>m.toLowerCase()===w.toLowerCase()));const low=new Set(CELEB.map(w=>w.toLowerCase()));
    prefs.muted=on?prefs.muted.filter(m=>!low.has(m.toLowerCase())):prefs.muted.concat(CELEB.filter(w=>!prefs.muted.some(m=>m.toLowerCase()===w.toLowerCase())));
    buildMute();persist();render();toast(on?'Celebrity news allowed':'Celebrity & gossip blocked');return renderSheet()}
+  case'fulltoggle':prefs.full=!prefs.full;persist();renderSheet();if(prefs.full&&current)loadFull(current);else if(current)renderReader();return toast(prefs.full?'Full stories on':'Full stories off: summaries only');
   case'unhide':hidden=new Set();persist();render();toast('Hidden stories are back');return renderSheet();
   case'hide':{if(!current)return;const id=current.id,k=navIds.indexOf(id);hidden.add(id);persist();
    const next=navIds.slice(k+1).find(x=>!hidden.has(x))||navIds.slice(0,Math.max(k,0)).reverse().find(x=>!hidden.has(x));
@@ -542,7 +587,7 @@ document.addEventListener('click',e=>{
   case'next':return step(1);
   case'size':prefs.size=SIZES[(SIZES.indexOf(prefs.size)+1)%SIZES.length]||17;persist();return $('#reader').style.setProperty('--fs',prefs.size+'px');
   case'smaller':case'bigger':{const k=Math.max(0,Math.min(SIZES.length-1,SIZES.indexOf(prefs.size)+(d.act==='bigger'?1:-1)));prefs.size=SIZES[k]??17;persist();$('#reader').style.setProperty('--fs',prefs.size+'px');return renderSheet()}
-  case'save':{const it=current;if(!it)return;if(saved[it.id]){delete saved[it.id];toast('Removed from Saved')}else{saved[it.id]={...it};toast('Saved! I’ll guard it.')}persist();
+  case'save':{const it=current;if(!it)return;if(saved[it.id]){delete saved[it.id];toast('Removed from Saved')}else{const f=full.get(it.id);saved[it.id]={...it,...(f&&f.state==='ok'?{fullHtml:f.html}:{})};toast('Saved! I’ll guard it.')}persist();
    const b=$('#savebtn'),s=!!saved[it.id];b.classList.toggle('on',s);b.innerHTML=ic(s?'bookmarkf':'bookmark');renderRail();if(view.name==='saved'||view.name==='home')$('#list').innerHTML=view.name==='home'?homeHTML():listHTML();return}
   case'share':{const it=current;if(!it||!safeLink(it.link))return toast('This story has no link to share');
    if(navigator.share)navigator.share({title:it.title,url:it.link}).catch(()=>{});

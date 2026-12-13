@@ -147,6 +147,7 @@ body.reading #reader{display:flex;position:fixed;inset:0;z-index:20;background:v
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;background:var(--ink);color:var(--bg2);font-weight:700;text-decoration:none;margin-top:12px}
 .rnav{display:flex;justify-content:space-between;align-items:center;padding:10px;border-top:1px solid var(--line);flex:none}
 .note{font-size:13px;color:var(--mute)}
+.fullnote{margin-top:14px}
 .empty{flex:1;display:grid;place-items:center;text-align:center;color:var(--mute);padding:24px}
 .empty .i{width:40px;height:40px}
 </style>
@@ -207,6 +208,7 @@ body.reading .rnav .note{visibility:hidden}
 </style>
 <div id="cat"><div id="bub" role="status" aria-live="polite"></div><span class="zz">z</span></div>
 
+<script src="Readability.js"></script>
 <script src="kiosk.js"></script>
 </body>
 </html>
