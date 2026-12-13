@@ -243,7 +243,7 @@ wifi:'<path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" c
 const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`;
 
 const TOPICS={
- 'Samsung & Android':[['https://www.sammobile.com/feed/','SamMobile'],['https://9to5google.com/feed/','9to5Google'],['https://www.androidauthority.com/feed/','Android Authority']],
+ 'Samsung & Android':[['https://news.google.com/rss/search?q=site:sammobile.com&hl=en-US&gl=US&ceid=US:en','SamMobile'],['https://9to5google.com/feed/','9to5Google'],['https://www.androidauthority.com/feed/','Android Authority']],
  'Tech':[['https://www.theverge.com/rss/index.xml','The Verge'],['https://feeds.arstechnica.com/arstechnica/index','Ars Technica'],['https://feeds.bbci.co.uk/news/technology/rss.xml','BBC Technology']],
  'World news':[['https://feeds.bbci.co.uk/news/world/rss.xml','BBC World'],['https://www.theguardian.com/world/rss','Guardian World'],['https://feeds.npr.org/1004/rss.xml','NPR World']],
  'Science':[['https://feeds.bbci.co.uk/news/science_and_environment/rss.xml','BBC Science'],['https://feeds.arstechnica.com/arstechnica/science','Ars Science'],['https://www.nasa.gov/news-release/feed/','NASA']],
@@ -413,7 +413,8 @@ function parseItem(n,fid){
    if(u&&(t==='media:thumbnail'||/image/.test(ty)||/\.(jpe?g|png|webp|gif)/i.test(u))){img=u;break}}
   if(img)break}
  if(!img){const mm=raw.match(/<img[^>]+src=["']([^"']+)/i);if(mm)img=mm[1].replace(/&amp;/g,'&')}
- return{id:guid||link,feed:fid,title:strip(txt(first(n,'title'))),link,date,author:strip(author).slice(0,80),
+ let title=strip(txt(first(n,'title')));if(/news\.google\.com/.test(fid))title=title.replace(/\s+-\s+[^-]+$/,'');
+ return{id:guid||link,feed:fid,title,link,date,author:strip(author).slice(0,80),
   img:/^https?:/.test(img)?img:'',html:raw.slice(0,15000),text:strip(raw).slice(0,400)};
 }
 function parseFeed(xml,fid){
@@ -666,7 +667,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds load through public relay services, since most news sites don’t let web pages read their feeds directly. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 6 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 7 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
