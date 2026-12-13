@@ -44,8 +44,12 @@ const TOPICS={
  'Gaming':[['https://www.eurogamer.net/feed','Eurogamer'],['https://kotaku.com/rss','Kotaku']],
  'Sport':[['https://feeds.bbci.co.uk/sport/rss.xml','BBC Sport']],
  'Photography':[['https://www.dpreview.com/feeds/news.xml','DPReview']],
- 'Apple':[['https://9to5mac.com/feed/','9to5Mac']]};
-const DEFAULT_TOPICS=['Samsung & Android','Tech','World news','Science'];
+ 'Apple':[['https://9to5mac.com/feed/','9to5Mac']],
+ 'US news':[['https://feeds.npr.org/1003/rss.xml','NPR National']],
+ 'California':[['https://calmatters.org/feed/','CalMatters']],
+ 'Foldables':[['https://www.bing.com/news/search?format=rss&q=%22Galaxy%20Z%20Fold%22%20OR%20%22foldable%20phone%22','Foldable phone news']],
+ 'Lemmy':[['https://lemmy.world/feeds/c/technology.xml?sort=Hot','Lemmy Technology'],['https://lemmy.world/feeds/c/world.xml?sort=Hot','Lemmy World'],['https://lemmy.world/feeds/c/android.xml?sort=Hot','Lemmy Android']]};
+const DEFAULT_TOPICS=['Samsung & Android','Tech','World news','Science','US news','California','Lemmy','Foldables'];
 const topicFeeds=t=>(TOPICS[t]||[]).map(([url,title])=>({url,title,topic:t}));
 const DEFAULT_FEEDS=DEFAULT_TOPICS.flatMap(topicFeeds);
 const CELEB=['celebrity','celebrities','celeb','Kardashian','red carpet','gossip','showbiz','reality TV','Love Island','influencer','royal family','A-list','entertainment'];
@@ -66,7 +70,13 @@ const normU=u=>String(u||'').trim().toLowerCase().replace(/^https?:\/\/(www\.)?/
 for(const f of feeds){if(!f.topic||!TOPICS[f.topic])continue;
  const m=TOPICS[f.topic].find(([u,t])=>normU(u)===normU(f.url))||TOPICS[f.topic].find(([u,t])=>t===f.title);
  if(m&&m[0]!==f.url){const old=f.url;f.url=m[0];for(const i of items)if(i.feed===old)i.feed=m[0]}}
+/* version 12 adds NPR National and CalMatters: switch them on once */
+for(const [flag,ts] of [['added12',['US news','California']],['added12l',['Lemmy']],['added12f',['Foldables']]])
+ if(LS.get('feeds',null)!==null&&!LS.get(flag,false)){for(const t of ts)for(const f of topicFeeds(t))if(!feeds.some(x=>x.url===f.url))feeds.push(f);LS.set('feeds',feeds);LS.set(flag,true)}
 let saved=LS.get('saved',{});
+/* catch up: "since" = when you last left Kiosk, if you were away for at least half an hour */
+{const p0=LS.get('prefs',{})||{},seen=Number.isFinite(p0.seenAt)?p0.seenAt:0;
+ if(seen&&Date.now()-seen>30*6e4)LS.set('prefs',Object.assign(p0,{since:seen}))}
 let prefs=Object.assign({accent:'sage',size:17,sort:'new',filter:'unread',name:'Kat',last:0,muted:CELEB.slice(),cat:true,full:true,cats:[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}],who:'both'},LS.get('prefs',{}));
 /* ---------- check saved data (it may come from a backup file) ---------- */
 const isWeb=u=>typeof u==='string'&&/^https?:\/\//i.test(u.trim());
@@ -85,6 +95,7 @@ const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
  p.full=p.full!==false;
  p.listw=Number.isFinite(p.listw)?Math.min(3000,Math.max(200,p.listw)):null;
  p.listOff=p.listOff===true;
+ p.since=Number.isFinite(p.since)?p.since:0;p.seenAt=Number.isFinite(p.seenAt)?p.seenAt:0;
  {const okPos=q=>q&&typeof q==='object'&&[q.x,q.y].every(n=>Number.isFinite(n)&&n>=0&&n<=1)?{x:q.x,y:q.y}:null;
   if(Array.isArray(p.catPos))p.catPos=[okPos(p.catPos[0]),okPos(p.catPos[1])];
   else{const o=okPos(p.catPos);p.catPos=o?[o,{x:o.x>.75?o.x-.25:o.x+.25,y:o.y}]:[null,null]}}
@@ -93,7 +104,7 @@ const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
  p.cats=[0,1].map(i=>{const c=Array.isArray(p.cats)&&p.cats[i]&&typeof p.cats[i]==='object'?p.cats[i]:dc[i];
   return{name:str(c.name,20),fur:typeof c.fur==='string'&&/^[a-z]+$/.test(c.fur)?c.fur:dc[i].fur}})}
 const okItem=i=>i&&typeof i==='object'&&typeof i.id==='string'&&typeof i.title==='string';
-const fixItem=i=>({...i,link:safeLink(i.link),img:safeLink(i.img),feed:str(i.feed,2000),html:str(i.html,15000),text:str(i.text,400),fullHtml:str(i.fullHtml,120000),author:str(i.author,80),src:str(i.src,80),date:Number.isFinite(i.date)?i.date:Date.now()});
+const fixItem=i=>({...i,link:safeLink(i.link),img:safeLink(i.img),feed:str(i.feed,2000),html:str(i.html,15000),text:str(i.text,400),fullHtml:str(i.fullHtml,120000),author:str(i.author,80),src:str(i.src,80),comments:safeLink(i.comments),savedAt:Number.isFinite(i.savedAt)?i.savedAt:0,openedAt:Number.isFinite(i.openedAt)?i.openedAt:0,nagAt:Number.isFinite(i.nagAt)?i.nagAt:0,date:Number.isFinite(i.date)?i.date:Date.now()});
 feeds=feeds.filter(f=>f&&isWeb(f.url)).map(f=>({url:f.url.trim(),title:str(f.title,200),topic:str(f.topic,60)||'My feeds',err:!!f.err}));
 items=Array.isArray(items)?items.filter(okItem).map(fixItem):[];
 if(!saved||typeof saved!=='object'||Array.isArray(saved))saved={};
@@ -244,8 +255,14 @@ function parseItem(n,fid){
  if(!img){const bi=txt(first(n,'News:Image'));if(isWeb(bi))img=bi}
  let title=strip(txt(first(n,'title')));if(/news\.google\.com/.test(fid))title=title.replace(/\s+-\s+[^-]+$/,'');
  link=safeLink(unwrap(link));
+ let comments='';
+ if(/\/feeds\/(c|u)\/[^/]+\.xml|\/feeds\/(all|local)\.xml/.test(fid)){
+  comments=link;
+  for(const e of n.getElementsByTagName('enclosure')){const u=safeLink(e.getAttribute('url')||'');if(u&&!/image|video/.test(e.getAttribute('type')||'')){link=u;break}}
+  if(link===comments)comments='';
+ }
  const src=strip(txt(first(n,'source'))||txt(first(n,'News:Source'))).slice(0,80);
- return{id:guid||link,feed:fid,title,link,date,author:strip(author).slice(0,80),src,
+ return{id:guid||link,feed:fid,title,link,date,author:strip(author).slice(0,80),src,comments,
   img:safeLink(img),html:raw.slice(0,15000),text:strip(raw).slice(0,400)};
 }
 /* Bing wraps each story link in a click-counter address: use the real article address inside it */
@@ -284,8 +301,13 @@ async function refresh(){
  const tail=ok&&miss?` (${miss} ${miss==1?'feed':'feeds'} didn’t answer)`:'';
  hop();toast(!ok?'I couldn’t reach your feeds. Try again soon?':fresh?`Found ${fresh} new ${fresh==1?'story':'stories'}!${tail}`:`No new stories. Back to napping.${tail}`);
 }
+function lemmyFeed(u){
+ let m=u.match(/^!?([A-Za-z0-9_]+)@([A-Za-z0-9.-]+\.[A-Za-z]{2,})$/);if(m)return`https://${m[2]}/feeds/c/${m[1]}.xml?sort=Hot`;
+ m=u.match(/^(?:https?:\/\/)?([A-Za-z0-9.-]+\.[A-Za-z]{2,})\/c\/([A-Za-z0-9_]+)(?:@([A-Za-z0-9.-]+\.[A-Za-z]{2,}))?\/?$/);
+ if(m&&/lemmy|lemm\.ee|sh\.itjust|beehaw|feddit|programming\.dev|midwest\.social|startrek\.website|lemmy\.zip/i.test(m[1]))return`https://${m[3]||m[1]}/feeds/c/${m[2]}.xml?sort=Hot`;
+ return null}
 async function addFeed(url){
- url=(url||'').trim();if(!url)return;if(!/^https?:\/\//i.test(url))url='https://'+url;
+ url=(url||'').trim();if(!url)return;{const l=lemmyFeed(url);if(l)url=l}if(!/^https?:\/\//i.test(url))url='https://'+url;
  if(feeds.some(f=>f.url===url))return toast('Already in your feeds');
  toast('Looking for a feed…');
  try{
@@ -306,18 +328,42 @@ async function addFeed(url){
 let web={q:'',state:'',url:'',items:[]};
 const searchUrls=q=>['https://www.bing.com/news/search?format=rss&q='+encodeURIComponent(q),'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q='+encodeURIComponent(q)];
 const paintHome=()=>{if(view.name==='home'){const b=$('#hbody');if(b)b.innerHTML=hbodyHTML()}};
+/* GDELT: a free, no-key news search; asked directly (no relay) */
+const gdeltUrl=q=>'https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&sort=datedesc&maxrecords=40&timespan=2w&query='+encodeURIComponent(q+' sourcelang:english');
+function gdate(s){const m=String(s||'').match(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/);return m?Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5],+m[6]):Date.now()}
+async function gdelt(q){
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);
+ try{const r=await fetch(gdeltUrl(q),{signal:c.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw 0;
+  const j=JSON.parse(await r.text());const arts=Array.isArray(j&&j.articles)?j.articles:[];
+  const seen=new Set();
+  return arts.map(a=>{const link=safeLink(a.url);const title=str(a.title,300).trim();
+   return{id:link,feed:searchUrls(q)[0],title,link,date:gdate(a.seendate),author:'',src:str(a.domain,80).replace(/^www\./,''),comments:'',img:safeLink(a.socialimage),html:'',text:''}})
+   .filter(i=>i.link&&i.title&&!seen.has(i.title.toLowerCase())&&seen.add(i.title.toLowerCase()));
+ }finally{clearTimeout(t)}}
+/* Bing or Google News through every relay at once; the first good answer wins */
+async function viaRelays(q){
+ const tries=[];
+ for(const url of searchUrls(q))for(const p of RELAYS)tries.push((async()=>{const x=await tryFetch(p(url));if(!x)throw 0;const f=parseFeed(x,url);if(!f.items.length)throw 0;return f.items.map(i=>({...i,feed:searchUrls(q)[0]}))})());
+ return Promise.any(tries)}
 async function webSearch(){
  const q=query.slice(0,120);if(!q)return;if(web.q===q&&web.state==='loading')return;
  if(!navigator.onLine)return toast('You’re offline, so I can’t search the web.');
- web={q,state:'loading',url:'',items:[]};paintHome();say('Sniffing around the web…',20000);
- for(const url of searchUrls(q)){
-  try{const p=parseFeed(await getText(url),url);if(web.q!==q)return;if(p.items.length){web={q,state:'ok',url,items:p.items};break}}catch(e){}
-  if(web.q!==q)return}
- if(web.state!=='ok')web.state='fail';
+ web={q,state:'loading',url:searchUrls(q)[0],items:[]};paintHome();say('Sniffing around the web…',12000);
+ const g=gdelt(q).then(a=>{if(!a.length)throw 0;return a});
+ let found=null;
+ try{found=await Promise.any([g,viaRelays(q)])}catch(e){}
+ if(web.q!==q)return;
+ web.state=found?'ok':'fail';web.items=found||[];
  paintHome();const n=webList().length;
  toast(web.state==='fail'?'I couldn’t reach the web just now. Try again?':n?`Found ${n} on the web!`:'Nothing on the web for that.');
 }
-function webList(){if(web.q!==query||web.state!=='ok')return[];const mine=new Set(searchList().map(i=>i.id));return web.items.filter(i=>shown(i)&&!mine.has(i.id)).sort((a,b)=>b.date-a.date)}
+/* outlets known for straight news reporting: their web results are listed first */
+const TRUSTED_SITES=['npr.org','apnews.com','reuters.com','bbc.com','bbc.co.uk','pbs.org','calmatters.org'];
+const TRUSTED_NAMES=/\b(NPR|Associated Press|AP News|Reuters|BBC|PBS|CalMatters)\b/i;
+function trusted(it){let h='';try{h=new URL(it.link).hostname.toLowerCase()}catch(e){}
+ return TRUSTED_SITES.some(d=>h===d||h.endsWith('.'+d))||TRUSTED_NAMES.test(it.src||'')}
+function webList(){if(web.q!==query||web.state!=='ok')return[];const mine=new Set(searchList().map(i=>i.id));
+ return web.items.filter(i=>shown(i)&&!mine.has(i.id)).sort((a,b)=>(trusted(b)-trusted(a))||(b.date-a.date))}
 function followSearch(){
  if(web.state!=='ok'||!web.url)return;
  if(feeds.some(f=>f.url===web.url))return toast('Already following that');
@@ -385,12 +431,15 @@ async function loadFull(it){
 }
 
 /* ---------- lists ---------- */
-function counts(){let today=0,unread=0;for(const i of pool()){if(!readSet.has(i.id)){unread++;if(isToday(i.date))today++}}return{today,unread,saved:Object.keys(saved).length}}
+function counts(){let today=0,unread=0,fresh=0;const t=sinceTs();for(const i of pool()){if(!readSet.has(i.id)){unread++;if(isToday(i.date))today++;if(i.date>t)fresh++}}return{today,unread,fresh,saved:Object.keys(saved).length}}
 const unreadIn=fid=>pool().filter(i=>i.feed===fid&&!readSet.has(i.id)).length;
 const unreadTopic=t=>pool().filter(i=>topicOf(i.feed)===t&&!readSet.has(i.id)).length;
 const sortIt=a=>a.slice().sort((x,y)=>prefs.sort==='new'?y.date-x.date:x.date-y.date);
+const sinceTs=()=>prefs.since||Date.now()-24*36e5;
+const catchList=()=>pool().filter(i=>i.date>sinceTs()&&(!readSet.has(i.id)||seen.has(i.id)));
 function listFor(v){
  if(v.name==='saved')return sortIt(Object.values(saved));
+ if(v.name==='catchup')return catchList().sort((x,y)=>x.date-y.date);
  let a=pool();
  if(v.name==='today')a=a.filter(i=>isToday(i.date));
  if(v.name==='feed')a=a.filter(i=>i.feed===v.feed);
@@ -401,15 +450,15 @@ function listFor(v){
 }
 function searchList(){const q=query.toLowerCase();return sortIt(pool().concat(Object.values(saved).filter(s=>!items.some(i=>i.id===s.id))).filter(i=>(i.title+' '+i.text+' '+feedName(i.feed)).toLowerCase().includes(q)))}
 const visible=()=>view.name==='home'?(query?searchList().concat(webList()):[]):listFor(view);
-const viewTitle=()=>view.name==='feed'?feedName(view.feed):view.name==='topic'?view.topic:{today:'Today',unread:'Unread',saved:'Saved'}[view.name];
+const viewTitle=()=>view.name==='feed'?feedName(view.feed):view.name==='topic'?view.topic:{today:'Today',unread:'Unread',saved:'Saved',catchup:'Catch up'}[view.name];
 
 function rowHTML(it){
  return `<button class="art${readSet.has(it.id)&&view.name!=='saved'?' read':''}${current&&current.id===it.id?' on':''}" data-id="${esc(it.id)}">
- <div><div class="m"><i style="background:${feedColor(it.feed)}"></i>${esc(it.src||feedName(it.feed))} · ${ago(it.date)}</div><div class="t">${esc(it.title)}</div></div>
+ <div><div class="m"><i style="background:${feedColor(it.feed)}"></i>${esc(it.src||feedName(it.feed))}${it.src&&!feedOf(it.feed)&&trusted(it)?' <span class="tb">trusted</span>':''} · ${ago(it.date)}</div><div class="t">${esc(it.title)}</div></div>
  ${it.img?`<img class="th" src="${esc(it.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}</button>`;
 }
 function groupsHTML(a){
- if(!a.length)return`<div class="none">${nap()}${view.name==='saved'?'Nothing saved yet. Tap the bookmark on any story to keep it here.':prefs.filter==='unread'&&view.name!=='unread'?'All caught up. Switch to All to see read stories.':'All caught up.'}</div>`;
+ if(!a.length)return`<div class="none">${nap()}${view.name==='saved'?'Nothing saved yet. Tap the bookmark on any story to keep it here.':view.name==='catchup'?'You’re all caught up! Nothing new since you were last here.':prefs.filter==='unread'&&view.name!=='unread'?'All caught up. Switch to All to see read stories.':'All caught up.'}</div>`;
  let last='',out='';
  for(const it of a){const l=label(it.date);if(l!==last){out+=`<div class="grp">${esc(l)}</div>`;last=l}out+=rowHTML(it)}
  return out;
@@ -421,7 +470,8 @@ function hbodyHTML(){
  return `<div class="tiles">
  <button class="tile big" data-go="today"><svg class="pm" viewBox="0 0 24 24" aria-hidden="true">${P.paw}</svg><svg class="pm pm2" viewBox="0 0 24 24" aria-hidden="true">${P.paw}</svg>Today<div><b>${c.today}</b>unread today</div></button>
  <button class="tile" data-go="unread">Unread<b>${c.unread}</b></button>
- <button class="tile" data-go="saved">Saved<b>${c.saved}</b></button></div>
+ <button class="tile" data-go="saved">Saved<b>${c.saved}</b></button>
+ <button class="tile wide" data-go="catchup"><span>Catch up<small>${prefs.since?'since you were last here, '+ago(prefs.since):'from the last day'}</small></span><b>${c.fresh}</b></button></div>
  <div class="sec"><h2>Your topics</h2><small id="upd">${feeds.length} feeds · ${esc(updatedText())}</small></div>
  ${topicsOn().map(t=>`<button class="topic" data-topic="${esc(t)}"><span>${esc(t)}</span><span class="n">${unreadTopic(t)||''}</span>${ic('chev')}</button>
   ${feeds.filter(f=>(f.topic||'My feeds')===t).map(f=>`<button class="feed sub" data-feed="${esc(f.url)}"><span>${esc(f.title||f.url)}</span>${f.err?'<small class="err">couldn’t load</small>':''}<span class="n">${unreadIn(f.url)||''}</span>${ic('chev')}</button>`).join('')}`).join('')}
@@ -438,12 +488,17 @@ function webHTML(){
  <button class="pick wpick${on?' on':''}" data-act="follow">${ic(on?'check':'plus')} ${on?'Following':'Follow'} “${esc(s.q)}”</button>
  ${list.map(rowHTML).join('')||'<p class="note wnote">Nothing new on the web for that.</p>'}`;
 }
+/* a saved story you haven't gone back to after 3 days (asked about once every 3 days at most) */
+const DAY=864e5;
+function nagId(){const now=Date.now();const c=Object.values(saved).filter(s=>s.savedAt&&!s.openedAt&&now-s.savedAt>3*DAY&&now-(s.nagAt||0)>3*DAY).sort((a,b)=>a.savedAt-b.savedAt)[0];return c?c.id:null}
+function nagHTML(){const id=nagId();if(!id)return'';const s=saved[id],d=Math.floor((Date.now()-s.savedAt)/DAY);
+ return`<div class="remind"><div class="note">Saved ${d} days ago and not read yet</div><button class="rt2" data-id="${esc(id)}">${esc(s.title)}</button><div class="row"><button class="ghost" data-id="${esc(id)}">Read it now</button><button class="ghost" data-act="snooze" data-sid="${esc(id)}">Remind me later</button></div></div>`}
 function homeHTML(){
  const h=new Date().getHours(),g=h<5?'Good night':h<12?'Good morning':h<17?'Good afternoon':'Good evening';
  return `${demo?'<div class="banner">Showing sample stories: your feeds couldn’t be reached from here. Open Kiosk in Chrome on your phone to load live news.</div>':''}
  <h1 class="hello">${g}${prefs.name?', '+esc(prefs.name):''}</h1>
- <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search your stories or the web" value="${esc(query)}" enterkeyhint="search" autocomplete="off"></label>
- <div id="hbody">${hbodyHTML()}</div>`;
+ <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search stories or the web" value="${esc(query)}" enterkeyhint="search" autocomplete="off"></label>
+ ${query?'':nagHTML()}<div id="hbody">${hbodyHTML()}</div>`;
 }
 function listHTML(){
  const a=listFor(view),un=a.filter(i=>!readSet.has(i.id)).length;
@@ -465,6 +520,7 @@ function readerHTML(){
  <h1 class="rt">${esc(it.title)}</h1>${it.author?`<div class="rby">By ${esc(it.author)}</div>`:''}<div class="rule"></div>
  <div class="content" id="content">${html||'<p>'+esc(it.text)+'</p>'}</div>${fullNote(it)}
  ${safeLink(it.link)?`<a class="btn" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer">Read on the site ${ic('ext')}</a>`:''}
+ ${safeLink(it.comments)?`<a class="btn ghostbtn" href="${esc(safeLink(it.comments))}" target="_blank" rel="noopener noreferrer">Comments on Lemmy ${ic('ext')}</a>`:''}
  ${!it.sample&&safeLink(it.link)&&!feedOf(it.feed)?`<button class="btn ghostbtn" data-act="followsite">${ic('plus')} Add ${esc(it.src||new URL(safeLink(it.link)).hostname.replace(/^www\./,''))} to my feeds</button>`:''}</div></div>
  <div class="rnav"><button class="ib" data-act="prev" aria-label="Previous story"${k<=0?' disabled style="opacity:.35"':''}>${ic('up')}</button>
  <span class="note">${k>=0?(k+1)+' of '+navIds.length:''}</span>
@@ -533,6 +589,7 @@ function greet(){const c=counts(),n=prefs.name||'there';let m;
  if(view.name==='home')m=c.unread?`Hi ${n}! ${c.unread} ${c.unread==1?'story':'stories'} waiting.`:`All caught up, ${n}. Nap time.`;
  else if(view.name==='today')m=c.today?`${c.today} fresh ${c.today==1?'story':'stories'} today!`:'Nothing new today yet.';
  else if(view.name==='unread')m=c.unread?`${c.unread} to go. You’ve got this.`:'Not a single unread. Purr.';
+ else if(view.name==='catchup')m=c.fresh?`${c.fresh} new since you were last here. Oldest first, so you can finish!`:'You’re all caught up. Purr.';
  else if(view.name==='saved')m=c.saved?`Your ${c.saved} saved ${c.saved==1?'story':'stories'}, guarded by me.`:'Nothing saved yet. Bookmark one!';
  else m=`Sniffing out ${viewTitle()}…`;
  hop();say(m);if(view.name==='home'&&!c.unread&&items.length)setTimeout(()=>$('#cat').classList.add('sleep'),3600)}
@@ -607,6 +664,7 @@ function openArticle(id,fromList){
  const it=byId(id);if(!it)return;
  if(fromList)navIds=visible().map(i=>i.id);
  current=it;seen.add(id);peek=false;
+ if(saved[id]&&!saved[id].openedAt){saved[id].openedAt=Date.now();persist()}
  if(!readSet.has(id)){readSet.add(id);persist()}
  if(!wide()&&!reading){reading=true;history.pushState({v:view,r:true},'')}
  render();loadFull(it);hop();if(fromList&&Math.random()<.25)say(PUNS[Math.floor(Math.random()*PUNS.length)],2400);
@@ -634,7 +692,7 @@ function renderSheet(){
  <h3>Reading text size</h3><div class="row"><button class="ghost" data-act="smaller">A−</button><span class="note" style="min-width:48px;text-align:center">${prefs.size}px</span><button class="ghost" data-act="bigger">A+</button></div>
  <h3>Full stories</h3><div class="row"><button class="tp${prefs.full?' on':''}" data-act="fulltoggle" aria-pressed="${prefs.full}">Load full stories in Kiosk</button></div>
  <p class="note">When you open a story, Kiosk fetches the article from the news site and shows just the text and pictures. Most news sites only allow this through a public relay service, which can see which article you opened. Paywalled stories only show the summary.</p>
- <h3>Add a feed</h3><form class="row" id="addf"><input class="inp" id="furl" type="url" inputmode="url" placeholder="Feed or website address" autocomplete="off"><button class="go" type="submit">Add</button></form>
+ <h3>Add a feed</h3><form class="row" id="addf"><input class="inp" id="furl" type="text" inputmode="url" autocapitalize="off" placeholder="Feed, website, or !community@lemmy.world" autocomplete="off"><button class="go" type="submit">Add</button></form>
  <p class="note">Paste an RSS link, or just a site’s address and Kiosk will look for its feed. It goes under My feeds.</p>
  <h3>Your feeds (${feeds.length})</h3>
  ${feeds.map(f=>`<div class="fl"><span>${esc(f.title||f.url)}<small>${esc(f.topic||'My feeds')} · ${esc(f.url)}</small></span><button class="ib" data-rm="${esc(f.url)}" aria-label="Remove ${esc(f.title)}">${ic('x')}</button></div>`).join('')}
@@ -689,6 +747,7 @@ document.addEventListener('click',e=>{
   case'catreset':prefs.catPos=[null,null];placeCats();persist();renderSheet();return say('Back to our favourite spot!',2400);
   case'listtoggle':return toggleList();
   case'websearch':return webSearch();
+  case'snooze':{const s=saved[d.sid];if(s){s.nagAt=Date.now();persist()}render();return toast('Okay, I’ll ask again in a few days.')}
   case'follow':return followSearch();
   case'followsite':return followSite(current);
   case'unhide':hidden=new Set();persist();render();toast('Hidden stories are back');return renderSheet();
@@ -701,7 +760,7 @@ document.addEventListener('click',e=>{
   case'next':return step(1);
   case'size':prefs.size=SIZES[(SIZES.indexOf(prefs.size)+1)%SIZES.length]||17;persist();return $('#reader').style.setProperty('--fs',prefs.size+'px');
   case'smaller':case'bigger':{const k=Math.max(0,Math.min(SIZES.length-1,SIZES.indexOf(prefs.size)+(d.act==='bigger'?1:-1)));prefs.size=SIZES[k]??17;persist();$('#reader').style.setProperty('--fs',prefs.size+'px');return renderSheet()}
-  case'save':{const it=current;if(!it)return;if(saved[it.id]){delete saved[it.id];toast('Removed from Saved')}else{const f=full.get(it.id);saved[it.id]={...it,...(f&&f.state==='ok'?{fullHtml:f.html}:{})};toast('Saved! I’ll guard it.')}persist();
+  case'save':{const it=current;if(!it)return;if(saved[it.id]){delete saved[it.id];toast('Removed from Saved')}else{const f=full.get(it.id);saved[it.id]={...it,savedAt:Date.now(),openedAt:0,nagAt:0,...(f&&f.state==='ok'?{fullHtml:f.html}:{})};toast('Saved! I’ll guard it.')}persist();
    const b=$('#savebtn'),s=!!saved[it.id];b.classList.toggle('on',s);b.innerHTML=ic(s?'bookmarkf':'bookmark');renderRail();if(view.name==='saved'||view.name==='home')$('#list').innerHTML=view.name==='home'?homeHTML():listHTML();return}
   case'share':{const it=current;if(!it||!safeLink(it.link))return toast('This story has no link to share');
    if(navigator.share)navigator.share({title:it.title,url:it.link}).catch(()=>{});
@@ -729,6 +788,9 @@ document.addEventListener('keydown',e=>{
 let lw=wide();
 addEventListener('resize',()=>{placeCats();if(prefs.listw)prefs.listw=clampW(prefs.listw);applySplit();const w=wide();if(w!==lw){lw=w;if(!w&&current&&!reading){/* folded: stay on list */}render()}});
 addEventListener('online',drawBat);addEventListener('offline',drawBat);
+const markSeen=()=>{prefs.seenAt=Date.now();try{LS.set('prefs',prefs)}catch(e){}};
+addEventListener('pagehide',markSeen);setInterval(()=>{if(!document.hidden)markSeen()},60000);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return markSeen();if(prefs.seenAt&&Date.now()-prefs.seenAt>30*6e4){prefs.since=prefs.seenAt;persist();if(view.name==='home')render()}});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-prefs.last>15*6e4)refresh()});
 
 /* ---------- backup ---------- */
@@ -793,4 +855,5 @@ if(navigator.getBattery)navigator.getBattery().then(b=>{batt=b;drawBat();b.addEv
 if(firstRun){persist();firstRunOpen=true;openModal(false);setTimeout(()=>say(prefs.who==='both'?`Hi! We’re ${prefs.cats[0].name} and ${prefs.cats[1].name}. Pick what you like to read.`:`Hi! I’m ${prefs.cats[+prefs.who].name}. Pick what you like to read.`,5000),400)}
 else if(!items.length||Date.now()-prefs.last>10*6e4)refresh();
 else setTimeout(greet,500);
+setTimeout(()=>{const id=nagId();if(id&&view.name==='home')say(`Psst! You saved “${saved[id].title.slice(0,50)}${saved[id].title.length>50?'…':''}” a while ago.`,5000)},4200);
 }
