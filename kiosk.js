@@ -85,13 +85,15 @@ const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
  p.full=p.full!==false;
  p.listw=Number.isFinite(p.listw)?Math.min(3000,Math.max(200,p.listw)):null;
  p.listOff=p.listOff===true;
- p.catPos=p.catPos&&typeof p.catPos==='object'&&[p.catPos.x,p.catPos.y].every(n=>Number.isFinite(n)&&n>=0&&n<=1)?{x:p.catPos.x,y:p.catPos.y}:null;
+ {const okPos=q=>q&&typeof q==='object'&&[q.x,q.y].every(n=>Number.isFinite(n)&&n>=0&&n<=1)?{x:q.x,y:q.y}:null;
+  if(Array.isArray(p.catPos))p.catPos=[okPos(p.catPos[0]),okPos(p.catPos[1])];
+  else{const o=okPos(p.catPos);p.catPos=o?[o,{x:o.x>.75?o.x-.25:o.x+.25,y:o.y}]:[null,null]}}
  p.muted=Array.isArray(p.muted)?p.muted.filter(w=>typeof w==='string'&&w.trim()).map(w=>w.slice(0,40)):CELEB.slice();
  const dc=[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}];
  p.cats=[0,1].map(i=>{const c=Array.isArray(p.cats)&&p.cats[i]&&typeof p.cats[i]==='object'?p.cats[i]:dc[i];
   return{name:str(c.name,20),fur:typeof c.fur==='string'&&/^[a-z]+$/.test(c.fur)?c.fur:dc[i].fur}})}
 const okItem=i=>i&&typeof i==='object'&&typeof i.id==='string'&&typeof i.title==='string';
-const fixItem=i=>({...i,link:safeLink(i.link),img:safeLink(i.img),feed:str(i.feed,2000),html:str(i.html,15000),text:str(i.text,400),fullHtml:str(i.fullHtml,120000),author:str(i.author,80),date:Number.isFinite(i.date)?i.date:Date.now()});
+const fixItem=i=>({...i,link:safeLink(i.link),img:safeLink(i.img),feed:str(i.feed,2000),html:str(i.html,15000),text:str(i.text,400),fullHtml:str(i.fullHtml,120000),author:str(i.author,80),src:str(i.src,80),date:Number.isFinite(i.date)?i.date:Date.now()});
 feeds=feeds.filter(f=>f&&isWeb(f.url)).map(f=>({url:f.url.trim(),title:str(f.title,200),topic:str(f.topic,60)||'My feeds',err:!!f.err}));
 items=Array.isArray(items)?items.filter(okItem).map(fixItem):[];
 if(!saved||typeof saved!=='object'||Array.isArray(saved))saved={};
@@ -138,8 +140,8 @@ function catSVG(k){const st=Object.entries(lookOf(k)).map(([n,v])=>`--${n}:${v}`
 </svg>`}
 const shownCats=()=>prefs.who==='both'?[0,1]:[+prefs.who||0];
 const nap=()=>`<div class="nap">${shownCats().map(i=>catSVG(prefs.cats[i].fur)).join('')}</div>`;
-function renderCats(){const c=$('#cat');c.querySelectorAll('.kitty').forEach(k=>k.remove());
- for(const i of shownCats()){const b=document.createElement('button');b.className='kitty';b.dataset.cat=i;b.setAttribute('aria-label','Pet '+(prefs.cats[i].name||'cat'));b.innerHTML=catSVG(prefs.cats[i].fur);c.appendChild(b)}
+function renderCats(){const c=$('#cat');c.querySelectorAll('.kitty').forEach(k=>k.remove());const sh=shownCats();
+ sh.forEach((i,n)=>{const b=document.createElement('button');b.className='kitty';b.dataset.cat=i;b.style.setProperty('--ki',n);b.style.setProperty('--kn',sh.length);b.setAttribute('aria-label','Pet '+(prefs.cats[i].name||'cat'));b.innerHTML=catSVG(prefs.cats[i].fur)+'<span class="zz">z</span>';c.appendChild(b)});
  c.classList.toggle('off',!prefs.cat);requestAnimationFrame(placeCats)}
 let hidden=new Set(arr(LS.get('hidden',[])).filter(x=>typeof x==='string'));
 const firstRun=LS.get('feeds',null)===null;
@@ -179,7 +181,7 @@ function ago(ts){const m=Math.round((Date.now()-ts)/6e4);if(m<1)return'just now'
 const fmtDate=ts=>new Date(ts).toLocaleString(undefined,{day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'});
 function label(ts){const d=new Date(ts),now=new Date();if(sameDay(d,now)){const h=d.getHours();return h<5?'Overnight':h<12?'Morning':h<17?'Afternoon':'Evening'}const y=new Date(now);y.setDate(now.getDate()-1);if(sameDay(d,y))return'Yesterday';return d.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'short'})}
 function toast(m){if(prefs.cat)return say(m);const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2400)}
-const byId=id=>items.find(i=>i.id===id)||saved[id];
+const byId=id=>items.find(i=>i.id===id)||saved[id]||web.items.find(i=>i.id===id);
 
 /* ---------- sanitizing feed HTML ---------- */
 const OK=new Set('P A IMG UL OL LI H2 H3 H4 H5 BLOCKQUOTE EM STRONG B I U BR FIGURE FIGCAPTION PRE CODE HR TABLE THEAD TBODY TR TD TH SPAN DIV SMALL SUP SUB PICTURE'.split(' '));
@@ -239,11 +241,15 @@ function parseItem(n,fid){
    if(u&&(t==='media:thumbnail'||/image/.test(ty)||/\.(jpe?g|png|webp|gif)/i.test(u))){img=u;break}}
   if(img)break}
  if(!img){const mm=raw.match(/<img[^>]+src=["']([^"']+)/i);if(mm)img=mm[1].replace(/&amp;/g,'&')}
+ if(!img){const bi=txt(first(n,'News:Image'));if(isWeb(bi))img=bi}
  let title=strip(txt(first(n,'title')));if(/news\.google\.com/.test(fid))title=title.replace(/\s+-\s+[^-]+$/,'');
- link=safeLink(link);
- return{id:guid||link,feed:fid,title,link,date,author:strip(author).slice(0,80),
+ link=safeLink(unwrap(link));
+ const src=strip(txt(first(n,'source'))||txt(first(n,'News:Source'))).slice(0,80);
+ return{id:guid||link,feed:fid,title,link,date,author:strip(author).slice(0,80),src,
   img:safeLink(img),html:raw.slice(0,15000),text:strip(raw).slice(0,400)};
 }
+/* Bing wraps each story link in a click-counter address: use the real article address inside it */
+function unwrap(u){try{const x=new URL(u);if(/(^|\.)bing\.com$/i.test(x.hostname)){const r=x.searchParams.get('url');if(isWeb(r))return r.trim()}}catch(e){}return u}
 function parseFeed(xml,fid){
  const d=new DOMParser().parseFromString(xml.trim().replace(/^﻿/,''),'application/xml');
  if(d.getElementsByTagName('parsererror').length)throw new Error('bad xml');
@@ -295,6 +301,32 @@ async function addFeed(url){
   merge(url,p.items);persist();render();renderSheet();toast('Added '+feedName(url));
  }catch(e){toast('Couldn’t find a feed at that address')}
 }
+
+/* ---------- web search (news search feeds, read through a public relay since they can't be read directly) ---------- */
+let web={q:'',state:'',url:'',items:[]};
+const searchUrls=q=>['https://www.bing.com/news/search?format=rss&q='+encodeURIComponent(q),'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q='+encodeURIComponent(q)];
+const paintHome=()=>{if(view.name==='home'){const b=$('#hbody');if(b)b.innerHTML=hbodyHTML()}};
+async function webSearch(){
+ const q=query.slice(0,120);if(!q)return;if(web.q===q&&web.state==='loading')return;
+ if(!navigator.onLine)return toast('You’re offline, so I can’t search the web.');
+ web={q,state:'loading',url:'',items:[]};paintHome();say('Sniffing around the web…',20000);
+ for(const url of searchUrls(q)){
+  try{const p=parseFeed(await getText(url),url);if(web.q!==q)return;if(p.items.length){web={q,state:'ok',url,items:p.items};break}}catch(e){}
+  if(web.q!==q)return}
+ if(web.state!=='ok')web.state='fail';
+ paintHome();const n=webList().length;
+ toast(web.state==='fail'?'I couldn’t reach the web just now. Try again?':n?`Found ${n} on the web!`:'Nothing on the web for that.');
+}
+function webList(){if(web.q!==query||web.state!=='ok')return[];const mine=new Set(searchList().map(i=>i.id));return web.items.filter(i=>shown(i)&&!mine.has(i.id)).sort((a,b)=>b.date-a.date)}
+function followSearch(){
+ if(web.state!=='ok'||!web.url)return;
+ if(feeds.some(f=>f.url===web.url))return toast('Already following that');
+ feeds.push({url:web.url,title:web.q,topic:'My searches'});
+ if(demo){demo=false;items=items.filter(i=>!i.sample)}
+ merge(web.url,web.items);persist();render();toast(`Following “${web.q}”. New stories will show up under My searches.`);
+}
+/* add the website a story came from (Kiosk looks for its feed) */
+function followSite(it){const l=safeLink(it&&it.link);if(!l)return;try{addFeed(new URL(l).origin)}catch(e){}}
 
 /* ---------- sample stories (only when no feed can be reached) ---------- */
 function loadDemo(){
@@ -368,12 +400,12 @@ function listFor(v){
  return sortIt(a);
 }
 function searchList(){const q=query.toLowerCase();return sortIt(pool().concat(Object.values(saved).filter(s=>!items.some(i=>i.id===s.id))).filter(i=>(i.title+' '+i.text+' '+feedName(i.feed)).toLowerCase().includes(q)))}
-const visible=()=>view.name==='home'?(query?searchList():[]):listFor(view);
+const visible=()=>view.name==='home'?(query?searchList().concat(webList()):[]):listFor(view);
 const viewTitle=()=>view.name==='feed'?feedName(view.feed):view.name==='topic'?view.topic:{today:'Today',unread:'Unread',saved:'Saved'}[view.name];
 
 function rowHTML(it){
  return `<button class="art${readSet.has(it.id)&&view.name!=='saved'?' read':''}${current&&current.id===it.id?' on':''}" data-id="${esc(it.id)}">
- <div><div class="m"><i style="background:${feedColor(it.feed)}"></i>${esc(feedName(it.feed))} · ${ago(it.date)}</div><div class="t">${esc(it.title)}</div></div>
+ <div><div class="m"><i style="background:${feedColor(it.feed)}"></i>${esc(it.src||feedName(it.feed))} · ${ago(it.date)}</div><div class="t">${esc(it.title)}</div></div>
  ${it.img?`<img class="th" src="${esc(it.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}</button>`;
 }
 function groupsHTML(a){
@@ -384,7 +416,7 @@ function groupsHTML(a){
 }
 const updatedText=()=>status||(prefs.last?'Updated '+ago(prefs.last):'Not updated yet');
 function hbodyHTML(){
- if(query){const r=searchList();return`<div class="grp">${r.length} ${r.length==1?'result':'results'}</div>${r.map(rowHTML).join('')||'<p class="none">No stories match that search.</p>'}`}
+ if(query){const r=searchList();return`<div class="grp">In your Kiosk · ${r.length}</div>${r.map(rowHTML).join('')||'<p class="note wnote">None of your stories match.</p>'}${webHTML()}`}
  const c=counts();
  return `<div class="tiles">
  <button class="tile big" data-go="today"><svg class="pm" viewBox="0 0 24 24" aria-hidden="true">${P.paw}</svg><svg class="pm pm2" viewBox="0 0 24 24" aria-hidden="true">${P.paw}</svg>Today<div><b>${c.today}</b>unread today</div></button>
@@ -396,11 +428,21 @@ function hbodyHTML(){
  ${feeds.length?'':'<p class="none">No topics yet. Tap + to choose what you want to read.</p>'}
  <button class="pick" data-act="topics">${ic('plus')} Choose topics and block words</button>`;
 }
+function webHTML(){
+ const q=query,s=web.q===q.slice(0,120)?web:null,hd='<div class="grp">From the web</div>';
+ if(!s||!s.state)return`${hd}<button class="pick wpick" data-act="websearch">${ic('search')} Search the web for “${esc(q)}”</button>`;
+ if(s.state==='loading')return`${hd}<p class="note wnote">Searching the web…</p>`;
+ if(s.state==='fail')return`${hd}<p class="note wnote">Couldn’t reach the web search.</p><button class="pick wpick" data-act="websearch">${ic('refresh')} Try again</button>`;
+ const list=webList(),on=feeds.some(f=>f.url===s.url);
+ return`<div class="grp">From the web · ${list.length}</div>
+ <button class="pick wpick${on?' on':''}" data-act="follow">${ic(on?'check':'plus')} ${on?'Following':'Follow'} “${esc(s.q)}”</button>
+ ${list.map(rowHTML).join('')||'<p class="note wnote">Nothing new on the web for that.</p>'}`;
+}
 function homeHTML(){
  const h=new Date().getHours(),g=h<5?'Good night':h<12?'Good morning':h<17?'Good afternoon':'Good evening';
  return `${demo?'<div class="banner">Showing sample stories: your feeds couldn’t be reached from here. Open Kiosk in Chrome on your phone to load live news.</div>':''}
  <h1 class="hello">${g}${prefs.name?', '+esc(prefs.name):''}</h1>
- <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search feeds and posts" value="${esc(query)}" enterkeyhint="search" autocomplete="off"></label>
+ <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search your stories or the web" value="${esc(query)}" enterkeyhint="search" autocomplete="off"></label>
  <div id="hbody">${hbodyHTML()}</div>`;
 }
 function listHTML(){
@@ -419,10 +461,11 @@ function readerHTML(){
  <button class="ib" data-act="share" aria-label="Share">${ic('share')}</button>
  ${safeLink(it.link)?`<a class="ib" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer" aria-label="Open original">${ic('ext')}</a>`:''}</div>
  <div class="rbody" id="rbody">${hero}<div class="rin">
- <div class="rmeta">${esc(feedName(it.feed))} · ${esc(fmtDate(it.date))}</div>
+ <div class="rmeta">${esc(it.src||feedName(it.feed))} · ${esc(fmtDate(it.date))}</div>
  <h1 class="rt">${esc(it.title)}</h1>${it.author?`<div class="rby">By ${esc(it.author)}</div>`:''}<div class="rule"></div>
  <div class="content" id="content">${html||'<p>'+esc(it.text)+'</p>'}</div>${fullNote(it)}
- ${safeLink(it.link)?`<a class="btn" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer">Read on the site ${ic('ext')}</a>`:''}</div></div>
+ ${safeLink(it.link)?`<a class="btn" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer">Read on the site ${ic('ext')}</a>`:''}
+ ${!it.sample&&safeLink(it.link)&&!feedOf(it.feed)?`<button class="btn ghostbtn" data-act="followsite">${ic('plus')} Add ${esc(it.src||new URL(safeLink(it.link)).hostname.replace(/^www\./,''))} to my feeds</button>`:''}</div></div>
  <div class="rnav"><button class="ib" data-act="prev" aria-label="Previous story"${k<=0?' disabled style="opacity:.35"':''}>${ic('up')}</button>
  <span class="note">${k>=0?(k+1)+' of '+navIds.length:''}</span>
  <button class="ib" data-act="next" aria-label="Next story"${k<0||k>=navIds.length-1?' disabled style="opacity:.35"':''}>${ic('down')}</button></div>`;
@@ -476,8 +519,13 @@ function wake(){$('#cat').classList.remove('sleep');clearTimeout(idle);idle=setT
 let turn=0;
 function say(m,ms=3400,who){if(!prefs.cat)return;wake();const b=$('#bub'),ks=[...document.querySelectorAll('#cat .kitty')];
  const k=who!=null?ks.find(x=>x.dataset.cat==who):ks[(turn++)%Math.max(ks.length,1)];
- b.textContent=m;b.classList.add('show');
- if(k){b.style.setProperty('--bx',Math.max(0,k.offsetLeft+18)+'px');k.classList.remove('talk');void k.offsetWidth;k.classList.add('talk');setTimeout(()=>k.classList.remove('talk'),800)}clearTimeout(bt);bt=setTimeout(()=>b.classList.remove('show'),ms)}
+ b.textContent=m;placeBub(k);b.classList.add('show');
+ if(k){k.classList.remove('talk');void k.offsetWidth;k.classList.add('talk');setTimeout(()=>k.classList.remove('talk'),800)}clearTimeout(bt);bt=setTimeout(()=>b.classList.remove('show'),ms)}
+function placeBub(k){const b=$('#bub');if(!k)return;const r=k.getBoundingClientRect(),w=b.offsetWidth,h=b.offsetHeight,right=r.left+r.width/2>innerWidth/2;
+ const x=Math.max(8,Math.min(innerWidth-w-8,right?r.right-18-w:r.left+18)),below=r.top<h+16;
+ b.style.left=x+'px';if(below){b.style.bottom='auto';b.style.top=(r.bottom+8)+'px'}else{b.style.top='auto';b.style.bottom=(innerHeight-r.top+4)+'px'}
+ b.classList.toggle('r',right);b.classList.toggle('below',below)}
+function hopOne(k){if(!prefs.cat||!k)return;wake();k.classList.remove('hop');void k.offsetWidth;k.classList.add('hop');setTimeout(()=>k.classList.remove('hop'),800)}
 function hop(){if(prefs.cat){wake();anim('hop')}}
 const PUNS=['Purr-fect pick.','Paws for thought.','Meow-velous choice.','This one’s the cat’s whiskers.','Ooh, I’ll read along.','Claw-some story.'];
 const MEOWS=n=>['Meow!','Mrrp?','*purrs*','Pet me later, read now.',`${n} is helping.`,'Is it snack time?','Head boop!',`${n} wants chin scratches.`,`${n} is judging these headlines.`];
@@ -488,7 +536,7 @@ function greet(){const c=counts(),n=prefs.name||'there';let m;
  else if(view.name==='saved')m=c.saved?`Your ${c.saved} saved ${c.saved==1?'story':'stories'}, guarded by me.`:'Nothing saved yet. Bookmark one!';
  else m=`Sniffing out ${viewTitle()}…`;
  hop();say(m);if(view.name==='home'&&!c.unread&&items.length)setTimeout(()=>$('#cat').classList.add('sleep'),3600)}
-$('#cat').addEventListener('click',e=>{const k=e.target.closest('.kitty');if(!k)return;e.stopPropagation();if(catDragged){catDragged=false;return}hop();
+$('#cat').addEventListener('click',e=>{const k=e.target.closest('.kitty');if(!k)return;e.stopPropagation();if(catDragged){catDragged=false;return}hopOne(k);
  const i=+k.dataset.cat,L=MEOWS(prefs.cats[i].name||'Kitty');say(L[Math.floor(Math.random()*L.length)],2200,i);
  const h=document.createElement('span');h.className='heart';h.textContent='♥';k.appendChild(h);setTimeout(()=>h.remove(),1000)});
 
@@ -519,34 +567,33 @@ splitEl.addEventListener('keydown',e=>{
   const w=(prefs.listw||$('#list').getBoundingClientRect().width)+(e.key==='ArrowRight'?32:-32);prefs.listw=clampW(w);applySplit();persist()}});
 
 
-/* ---------- drag the cats anywhere ---------- */
+/* ---------- drag each cat anywhere, on its own ---------- */
 let catDrag=null,catDragged=false;
 function placeCats(){
- const c=$('#cat');if(!c)return;
- c.classList.toggle('moved',!!prefs.catPos);
- if(!prefs.catPos){c.style.left=c.style.top=c.style.bottom='';c.classList.remove('top','right');return}
- const r=c.getBoundingClientRect(),w=r.width||80,h=r.height||80;
- const x=Math.round(prefs.catPos.x*Math.max(0,innerWidth-w)),y=Math.round(prefs.catPos.y*Math.max(0,innerHeight-h));
- c.style.left=x+'px';c.style.top=y+'px';c.style.bottom='auto';
- c.classList.toggle('top',y<innerHeight*0.3);c.classList.toggle('right',x+w/2>innerWidth/2);
+ for(const k of document.querySelectorAll('#cat .kitty')){
+  const pos=prefs.catPos[+k.dataset.cat];k.classList.toggle('moved',!!pos);
+  if(!pos){k.style.left=k.style.top='';continue}
+  const w=k.offsetWidth||78,h=k.offsetHeight||78;
+  k.style.left=Math.round(pos.x*Math.max(0,innerWidth-w))+'px';k.style.top=Math.round(pos.y*Math.max(0,innerHeight-h))+'px';
+ }
 }
 $('#cat').addEventListener('pointerdown',e=>{
- if(!e.target.closest('.kitty')||e.button>0)return;
- const r=$('#cat').getBoundingClientRect();
- catDrag={id:e.pointerId,sx:e.clientX,sy:e.clientY,ox:e.clientX-r.left,oy:e.clientY-r.top,w:r.width,h:r.height,moved:false};
+ const k=e.target.closest('.kitty');if(!k||e.button>0)return;
+ const r=k.getBoundingClientRect();
+ catDrag={k,i:+k.dataset.cat,id:e.pointerId,sx:e.clientX,sy:e.clientY,ox:e.clientX-r.left,oy:e.clientY-r.top,w:r.width,h:r.height,moved:false};
 });
 addEventListener('pointermove',e=>{
  if(!catDrag||e.pointerId!==catDrag.id)return;
- if(!catDrag.moved){if(Math.hypot(e.clientX-catDrag.sx,e.clientY-catDrag.sy)<8)return;catDrag.moved=true;$('#cat').classList.add('dragging');$('#bub').classList.remove('show')}
+ if(!catDrag.moved){if(Math.hypot(e.clientX-catDrag.sx,e.clientY-catDrag.sy)<8)return;catDrag.moved=true;catDrag.k.classList.add('dragging');$('#bub').classList.remove('show')}
  e.preventDefault();
  const maxX=Math.max(1,innerWidth-catDrag.w),maxY=Math.max(1,innerHeight-catDrag.h);
  const x=Math.min(maxX,Math.max(0,e.clientX-catDrag.ox)),y=Math.min(maxY,Math.max(0,e.clientY-catDrag.oy));
- prefs.catPos={x:x/maxX,y:y/maxY};placeCats();
+ prefs.catPos[catDrag.i]={x:x/maxX,y:y/maxY};placeCats();
 },{passive:false});
 function catDrop(e){
  if(!catDrag||(e&&e.pointerId!==catDrag.id))return;
- const moved=catDrag.moved;catDrag=null;$('#cat').classList.remove('dragging');
- if(moved){catDragged=true;setTimeout(()=>catDragged=false,400);persist();wake();say(['Ooh, new spot!','Wheee!','This is comfy.','Purr-fect view.'][Math.floor(Math.random()*4)],1800)}
+ const {moved,k,i}=catDrag;catDrag=null;k.classList.remove('dragging');
+ if(moved){catDragged=true;setTimeout(()=>catDragged=false,400);persist();wake();say(['Ooh, new spot!','Wheee!','This is comfy.','Purr-fect view.','My own spot!'][Math.floor(Math.random()*5)],1800,i)}
 }
 addEventListener('pointerup',catDrop);addEventListener('pointercancel',catDrop);
 
@@ -579,7 +626,7 @@ function renderSheet(){
  <div class="row">${prefs.muted.map((w,k)=>`<span class="mw">${esc(w)}<button data-unmute="${k}" aria-label="Unblock ${esc(w)}">${ic('x')}</button></span>`).join('')||'<span class="note">Nothing blocked.</span>'}</div>
  <form class="row" id="mutef" style="margin-top:10px"><input class="inp" id="mword" placeholder="Block a word or name" autocomplete="off"><button class="go" type="submit">Block</button></form>
  <div class="row" style="margin-top:10px"><button class="ghost" data-act="celeb">${celebOn?'Allow celebrity news again':'Block celebrity & gossip'}</button>${hidden.size?`<button class="ghost" data-act="unhide">Show ${hidden.size} hidden ${hidden.size==1?'story':'stories'}</button>`:''}</div>
- <h3>Cat companions</h3><p class="note" style="margin:-4px 0 10px">Drag the cats anywhere on the screen.${prefs.catPos?' <button class="ghost" data-act="catreset" style="margin-left:6px">Put them back in the corner</button>':''}</p>
+ <h3>Cat companions</h3><p class="note" style="margin:-4px 0 10px">Drag each cat anywhere on the screen. They each keep their own spot.${prefs.catPos.some(Boolean)?' <button class="ghost" data-act="catreset" style="margin-left:6px">Put them back in the corner</button>':''}</p>
  <div class="row">${[['both','Both'],['0',prefs.cats[0].name||'Cat 1'],['1',prefs.cats[1].name||'Cat 2']].map(([v,l])=>`<button class="tp${prefs.cat&&prefs.who===v?' on':''}" data-who="${v}">${esc(l)}</button>`).join('')}<button class="tp${prefs.cat?'':' on'}" data-who="off">No cats</button></div>
  ${prefs.cats.map((c,i)=>`<div class="row" style="margin-top:14px"><input class="inp" data-cn="${i}" value="${esc(c.name)}" placeholder="Cat’s name" autocomplete="off"></div><div class="row" style="margin-top:8px">${Object.entries(FURS).map(([k,v])=>`<button class="sw${c.fur===k?' on':''}" data-fur="${k}" data-ci="${i}" style="background:${v.sw||v.fur}" aria-label="${k} look for ${esc(c.name)}"></button>`).join('')}</div>`).join('')}
  <h3>Your name</h3><input class="inp" id="nm" value="${esc(prefs.name)}" placeholder="Shown in the greeting" autocomplete="off" style="width:100%">
@@ -595,7 +642,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 11 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 12 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
@@ -639,8 +686,11 @@ document.addEventListener('click',e=>{
    prefs.muted=on?prefs.muted.filter(m=>!low.has(m.toLowerCase())):prefs.muted.concat(CELEB.filter(w=>!prefs.muted.some(m=>m.toLowerCase()===w.toLowerCase())));
    buildMute();persist();render();toast(on?'Celebrity news allowed':'Celebrity & gossip blocked');return renderSheet()}
   case'fulltoggle':prefs.full=!prefs.full;persist();renderSheet();if(prefs.full&&current)loadFull(current);else if(current)renderReader();return toast(prefs.full?'Full stories on':'Full stories off: summaries only');
-  case'catreset':prefs.catPos=null;placeCats();persist();renderSheet();return say('Back to our favourite spot!',2400);
+  case'catreset':prefs.catPos=[null,null];placeCats();persist();renderSheet();return say('Back to our favourite spot!',2400);
   case'listtoggle':return toggleList();
+  case'websearch':return webSearch();
+  case'follow':return followSearch();
+  case'followsite':return followSite(current);
   case'unhide':hidden=new Set();persist();render();toast('Hidden stories are back');return renderSheet();
   case'hide':{if(!current)return;const id=current.id,k=navIds.indexOf(id);hidden.add(id);persist();
    const next=navIds.slice(k+1).find(x=>!hidden.has(x))||navIds.slice(0,Math.max(k,0)).reverse().find(x=>!hidden.has(x));
@@ -670,6 +720,7 @@ document.addEventListener('submit',e=>{
   renderSheet();setTimeout(()=>$('#mword').focus(),30)}
 });
 document.addEventListener('keydown',e=>{
+ if(e.key==='Enter'&&e.target.id==='q'){e.preventDefault();query=e.target.value.trim();if(query){e.target.blur();webSearch()}return}
  if(e.key==='Escape'){if($('#modal').classList.contains('open'))closeModal();else if(reading&&!wide())closeReader()}
  if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;
  if(e.key==='j'||e.key==='ArrowDown'&&e.altKey)step(1);
