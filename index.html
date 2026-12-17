@@ -121,7 +121,7 @@ body.reading #reader{display:flex;position:fixed;inset:0;z-index:20;background:v
 .topic{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;padding:14px 4px 4px;text-align:left;font-weight:800;font-size:18px;color:var(--a)}
 .topic .n{margin-left:auto;font-weight:700}.topic .i{width:18px;color:var(--mute)}
 .feed.sub{min-height:52px;font-size:16px;padding-left:14px}
-.pick{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;margin-top:20px;border-radius:12px;border:1.5px dashed var(--line);color:var(--mute);font-weight:600}
+.pick{text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;margin-top:20px;border-radius:12px;border:1.5px dashed var(--line);color:var(--mute);font-weight:600}
 .tp{min-height:46px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:600;font-size:15px}
 .tp.on{background:var(--a);color:var(--ai);border-color:var(--a)}
 .mw{display:inline-flex;align-items:center;gap:4px;min-height:38px;padding:0 6px 0 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px}
@@ -130,8 +130,8 @@ body.reading #reader{display:flex;position:fixed;inset:0;z-index:20;background:v
 .lh{position:sticky;top:-4px;z-index:2;background:color-mix(in srgb,var(--bg2) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);margin:0 -6px;padding:6px 6px 4px}
 @media (min-width:700px){.lh{margin:0 -10px;padding:6px 10px 4px;border-radius:var(--r) var(--r) 0 0}}
 .vt{font-size:28px;font-weight:800;margin:4px 4px 10px;letter-spacing:-.02em}
-.bar{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;background:var(--card);border-radius:12px}
-.bar .c{flex:1;color:var(--mute);font-size:15px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 6px 6px 14px;background:var(--card);border-radius:12px}
+.bar .c{flex:1 0 auto;white-space:nowrap;color:var(--mute);font-size:15px}
 .seg{display:flex;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;flex:none}
 .seg button{padding:0 14px;font-weight:700;font-size:15px;min-height:40px}
 .seg .on{background:var(--ink);color:var(--bg2)}

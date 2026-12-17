@@ -1,0 +1,3 @@
+# My Kiosk topics: one per line, for example a word or a short phrase.
+# Lines starting with # are ignored. This file is public.
+# Add your topics below this line.

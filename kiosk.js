@@ -47,7 +47,7 @@ const TOPICS={
  'Apple':[['https://9to5mac.com/feed/','9to5Mac']],
  'US news':[['https://feeds.npr.org/1003/rss.xml','NPR National']],
  'California':[['https://calmatters.org/feed/','CalMatters']],
- 'Foldables':[['https://www.bing.com/news/search?format=rss&q=%22Galaxy%20Z%20Fold%22%20OR%20%22foldable%20phone%22','Foldable phone news']],
+ 'Foldables':[['https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22Galaxy%20Z%20Fold%22%20OR%20%22foldable%20phone%22','Foldable phone news']],
  'Video news':[['https://www.youtube.com/feeds/videos.xml?channel_id=UC69lYlsiYfZRmMUtJ0Hvq_Q','Interval News']],
  'Lemmy':[['https://lemmy.world/feeds/c/technology.xml?sort=Hot','Lemmy Technology'],['https://lemmy.world/feeds/c/world.xml?sort=Hot','Lemmy World'],['https://lemmy.world/feeds/c/android.xml?sort=Hot','Lemmy Android']]};
 const DEFAULT_TOPICS=['Samsung & Android','Tech','World news','Science','US news','California','Lemmy','Foldables'];
@@ -190,10 +190,10 @@ const feedColor=id=>`hsl(${hue(id||'x')} 60% 66%)`;
 const sameDay=(a,b)=>a.toDateString()===b.toDateString();
 const isToday=ts=>sameDay(new Date(ts),new Date());
 function ago(ts){const m=Math.round((Date.now()-ts)/6e4);if(m<1)return'just now';if(m<60)return m+(m==1?' minute':' minutes')+' ago';const h=Math.round(m/60);if(h<24)return h+(h==1?' hour':' hours')+' ago';const d=Math.round(h/24);return d+(d==1?' day':' days')+' ago'}
-const fmtDate=ts=>new Date(ts).toLocaleString(undefined,{day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'});
+const fmtDate=ts=>new Date(ts).toLocaleString(undefined,{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function label(ts){const d=new Date(ts),now=new Date();if(sameDay(d,now)){const h=d.getHours();return h<5?'Overnight':h<12?'Morning':h<17?'Afternoon':'Evening'}const y=new Date(now);y.setDate(now.getDate()-1);if(sameDay(d,y))return'Yesterday';return d.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'short'})}
 function toast(m){if(prefs.cat)return say(m);const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2400)}
-const byId=id=>items.find(i=>i.id===id)||saved[id]||web.items.find(i=>i.id===id);
+const byId=id=>items.find(i=>i.id===id)||saved[id];
 
 /* ---------- sanitizing feed HTML ---------- */
 const OK=new Set('P A IMG UL OL LI H2 H3 H4 H5 BLOCKQUOTE EM STRONG B I U BR FIGURE FIGCAPTION PRE CODE HR TABLE THEAD TBODY TR TD TH SPAN DIV SMALL SUP SUB PICTURE'.split(' '));
@@ -285,9 +285,18 @@ function merge(fid,arr){
  const keep=[...map.values()].filter(i=>i.date>cutoff).sort((a,b)=>b.date-a.date).slice(0,50);
  items=items.filter(i=>i.feed!==fid&&!i.sample).concat(keep);
 }
+/* My topics: the words in topics.txt, turned into news searches by the GitHub helper */
+async function syncTopics(){
+ let list;
+ try{const r=await fetch('feeds/topics.json',{cache:'no-store'});if(!r.ok)return;list=await r.json()}catch(e){return}
+ if(!Array.isArray(list))return;
+ const want=list.filter(t=>t&&typeof t.url==='string'&&t.url.startsWith('https://news.google.com/rss/search?')&&str(t.title,80).trim()).slice(0,20);
+ feeds=feeds.filter(f=>f.topic!=='My topics'||want.some(t=>t.url===f.url));
+ for(const t of want)if(!feeds.some(f=>f.url===t.url))feeds.push({url:t.url,title:str(t.title,80).trim(),topic:'My topics'});
+}
 async function refresh(){
  if(busy)return;busy=true;let ok=0,done=0;const before=new Set(items.map(i=>i.id));say('Fetching your stories…',60000);status=`Updating 0/${feeds.length}`;renderRail();renderHomeBits();
- await loadIdx();
+ await loadIdx();await syncTopics();
  await eachLimited(feeds,async f=>{
   try{const p=parseFeed(await getText(f.url),f.url);if(!f.title&&p.title)f.title=p.title;merge(f.url,p.items);f.err=false;ok++}
   catch(e){f.err=true}
@@ -325,59 +334,11 @@ async function addFeed(url){
  }catch(e){toast('Couldn’t find a feed at that address')}
 }
 
-/* ---------- web search (news search feeds, read through a public relay since they can't be read directly) ---------- */
-let web={q:'',state:'',url:'',items:[]};
-const searchUrls=q=>['https://www.bing.com/news/search?format=rss&q='+encodeURIComponent(q),'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q='+encodeURIComponent(q)];
-const paintHome=()=>{if(view.name==='home'){const b=$('#hbody');if(b)b.innerHTML=hbodyHTML()}};
-/* GDELT: a free, no-key news search; asked directly (no relay) */
-const gdeltUrl=q=>'https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&sort=datedesc&maxrecords=40&timespan=2w&query='+encodeURIComponent(q+' sourcelang:english');
-function gdate(s){const m=String(s||'').match(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/);return m?Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5],+m[6]):Date.now()}
-async function gdelt(q){
- const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);
- try{const r=await fetch(gdeltUrl(q),{signal:c.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw new Error('error '+r.status);
-  let j;try{j=JSON.parse(await r.text())}catch(e){throw c.signal.aborted?e:new Error('unreadable reply')}
-  const arts=Array.isArray(j&&j.articles)?j.articles:[];
-  const seen=new Set();
-  return arts.map(a=>{const link=safeLink(a.url);const title=str(a.title,300).trim();
-   return{id:link,feed:searchUrls(q)[0],title,link,date:gdate(a.seendate),author:'',src:str(a.domain,80).replace(/^www\./,''),comments:'',img:safeLink(a.socialimage),html:'',text:''}})
-   .filter(i=>i.link&&i.title&&!seen.has(i.title.toLowerCase())&&seen.add(i.title.toLowerCase()));
- }catch(e){throw c.signal.aborted?new Error('timed out'):e}finally{clearTimeout(t)}}
-/* one news feed through one relay, saying why if it fails */
-async function relayFeed(u,url){
- const c=new AbortController(),t=setTimeout(()=>c.abort(),10000);
- try{const r=await fetch(u,{signal:c.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw new Error('error '+r.status);
-  const x=await r.text();try{return parseFeed(x,url)}catch(e){throw new Error('unreadable reply')}
- }catch(e){throw c.signal.aborted?new Error('timed out'):e}finally{clearTimeout(t)}}
-const why=e=>e&&e.name==='TypeError'?'blocked or unreachable':(e&&e.message)||'failed';
-/* GDELT and Bing/Google News (through every relay) all at once. The first answer with stories wins.
-   If there are none but somebody did answer, that is "no results", not "couldn't reach". */
-async function searchAll(q){
- let answered=false;const fails=[],tries=[];
- const run=(name,job)=>tries.push(job().then(a=>{answered=true;if(!a.length)throw 0;return a},e=>{fails.push(name+': '+why(e));throw e}));
- run('GDELT',()=>gdelt(q));
- searchUrls(q).forEach((url,i)=>RELAYS.forEach(p=>run((i?'Google News':'Bing')+' via '+new URL(p('')).hostname.replace(/^api\./,''),
-  async()=>(await relayFeed(p(url),url)).items.map(it=>({...it,feed:searchUrls(q)[0]})))));
- try{return{ok:true,items:await Promise.any(tries)}}catch(e){return{ok:answered,items:[],fails}}
-}
-/* ---------- news channel search: the built-in outlets (instant), then Feedly's public feed directory ---------- */
-let chan={q:'',state:'',items:[]};
+/* ---------- web search: opens Google News in the browser ---------- */
+const newsSearchUrl=q=>'https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q='+encodeURIComponent(q.slice(0,120));
+/* ---------- news channel search: feeds you follow and the built-in outlets ---------- */
 const builtIn=()=>Object.entries(TOPICS).filter(([t])=>t!=='Foldables').flatMap(([,a])=>a.map(([url,title])=>({url,title,site:''})));
 const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return''}};
-async function chanSearch(q){
- const mine=chan={q,state:'loading',items:[]};paintHome();
- const api='https://cloud.feedly.com/v3/search/feeds?count=20&query='+encodeURIComponent(q);
- for(const u of [api,...RELAYS.map(p=>p(api))]){
-  const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);
-  try{const r=await fetch(u,{signal:c.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw 0;
-   const j=JSON.parse(await r.text());if(!Array.isArray(j.results))throw 0;
-   mine.items=j.results.filter(x=>x&&x.state!=='dormant'&&(!x.language||x.language==='en'))
-    .map(x=>({url:safeLink(str(x.feedId,500).replace(/^feed\//,'')),title:str(x.title,80).trim(),site:hostOf(str(x.website,300)),subs:+x.subscribers||0}))
-    .filter(x=>x.url&&x.title).slice(0,6);
-   mine.state='ok';break}
-  catch(e){mine.state='fail'}finally{clearTimeout(t)}
- }
- if(chan===mine)paintHome();
-}
 function chanHTML(){
  const q=query.toLowerCase();if(q.length<2)return'';
  const seen=new Set(),list=[];
@@ -385,39 +346,16 @@ function chanHTML(){
  feeds.filter(f=>(f.title||f.url).toLowerCase().includes(q)).forEach(f=>add({url:f.url,title:f.title||f.url,site:'',mine:f.url}));
  const have=x=>{const f=feeds.find(f=>normU(f.url)===normU(x.url));return f?{...x,mine:f.url}:x};
  builtIn().filter(x=>x.title.toLowerCase().includes(q)).forEach(x=>add(have(x)));
- const online=chan.q===query.slice(0,120)?chan:null;
- if(online)online.items.forEach(x=>add(have(x)));
  const rows=list.map(x=>x.mine
   ?`<button class="feed" data-feed="${esc(x.mine)}"><span>${esc(x.title)}</span><small>following</small>${ic('chev')}</button>`
-  :`<button class="feed" data-act="addchan" data-url="${esc(x.url)}"><span>${esc(x.title)}</span><small>${esc(x.site||hostOf(x.url))}${x.subs?' · '+x.subs+' readers':''}</small>${ic('plus')}</button>`).join('');
- const note=!online?'Press search to look for more channels online.':online.state==='loading'?'Looking for channels…':online.state==='fail'?'Couldn’t reach the online channel directory, so only channels Kiosk already knows are listed.':list.length?'':'No channels by that name.';
- return`<div class="grp">News channels</div>${rows}${note?`<p class="note wnote">${note}</p>`:''}`;
+  :`<button class="feed" data-act="addchan" data-url="${esc(x.url)}"><span>${esc(x.title)}</span><small>${esc(x.site||hostOf(x.url))}</small>${ic('plus')}</button>`).join('');
+ return rows?`<div class="grp">News channels</div>${rows}`:'';
 }
-async function webSearch(){
- const q=query.slice(0,120);if(!q)return;if(web.q===q&&web.state==='loading')return;
- if(!navigator.onLine)return toast('You’re offline, so I can’t search the web.');
- chanSearch(q);
- const mine=web={q,state:'loading',url:searchUrls(q)[0],items:[]};paintHome();say('Sniffing around the web…',12000);
- const res=await searchAll(q);
- if(web!==mine)return;
- web.state=res.ok?'ok':'fail';web.items=res.items;web.fails=res.fails||[];
- paintHome();const n=webList().length;
- toast(web.state==='fail'?'I couldn’t reach the web just now. Try again?':n?`Found ${n} on the web!`:'Nothing on the web for that.');
-}
-/* outlets known for straight news reporting: their web results are listed first */
+/* outlets known for straight news reporting get a badge on stories saved from earlier web searches */
 const TRUSTED_SITES=['npr.org','apnews.com','reuters.com','bbc.com','bbc.co.uk','pbs.org','calmatters.org'];
 const TRUSTED_NAMES=/\b(NPR|Associated Press|AP News|Reuters|BBC|PBS|CalMatters)\b/i;
 function trusted(it){let h='';try{h=new URL(it.link).hostname.toLowerCase()}catch(e){}
  return TRUSTED_SITES.some(d=>h===d||h.endsWith('.'+d))||TRUSTED_NAMES.test(it.src||'')}
-function webList(){if(web.q!==query||web.state!=='ok')return[];const mine=new Set(searchList().map(i=>i.id));
- return web.items.filter(i=>shown(i)&&!mine.has(i.id)).sort((a,b)=>(trusted(b)-trusted(a))||(b.date-a.date))}
-function followSearch(){
- if(web.state!=='ok'||!web.url)return;
- if(feeds.some(f=>f.url===web.url))return toast('Already following that');
- feeds.push({url:web.url,title:web.q,topic:'My searches'});
- if(demo){demo=false;items=items.filter(i=>!i.sample)}
- merge(web.url,web.items);persist();render();toast(`Following “${web.q}”. New stories will show up under My searches.`);
-}
 /* add the website a story came from (Kiosk looks for its feed) */
 function followSite(it){const l=safeLink(it&&it.link);if(!l)return;try{addFeed(new URL(l).origin)}catch(e){}}
 
@@ -438,10 +376,12 @@ function loadDemo(){
 
 
 /* ---------- full stories (reader view, done on this phone) ---------- */
+/* videos and Google News redirect links have no article page Kiosk can read */
+const noFull=u=>/^https?:\/\/((www\.)?youtube\.com|news\.google\.com)\//i.test(u);
 const full=new Map();
 const bodyOf=it=>{const f=full.get(it.id);const h=f&&f.state==='ok'?f.html:it.fullHtml||it.html;return clean(h)};
 function fullNote(it){
- if(!prefs.full||it.sample||it.fullHtml||!safeLink(it.link))return'';
+ if(!prefs.full||it.sample||it.fullHtml||!safeLink(it.link)||noFull(it.link))return'';
  const f=full.get(it.id);
  if(!f||f.state==='loading')return'<p class="note fullnote" id="fullnote">Fetching the full story…</p>';
  if(f.state==='fail')return'<p class="note fullnote" id="fullnote">Only the summary is available here. Tap “Read on the site” for the rest.</p>';
@@ -454,7 +394,7 @@ async function fetchArticle(url){
  return s;
 }
 async function loadFull(it){
- if(!it||!prefs.full||it.sample||it.fullHtml||!safeLink(it.link)||/^https?:\/\/(www\.)?youtube\.com\//i.test(it.link))return;
+ if(!it||!prefs.full||it.sample||it.fullHtml||!safeLink(it.link)||noFull(it.link))return;
  const id=it.id,f0=full.get(id);if(f0&&f0.state!=='fail')return;
  full.set(id,{state:'loading'});
  let res={state:'fail'};
@@ -496,7 +436,7 @@ function listFor(v){
  return sortIt(a);
 }
 function searchList(){const q=query.toLowerCase();return sortIt(pool().concat(Object.values(saved).filter(s=>!items.some(i=>i.id===s.id))).filter(i=>(i.title+' '+i.text+' '+feedName(i.feed)).toLowerCase().includes(q)))}
-const visible=()=>view.name==='home'?(query?searchList().concat(webList()):[]):listFor(view);
+const visible=()=>view.name==='home'?(query?searchList():[]):listFor(view);
 const viewTitle=()=>view.name==='feed'?feedName(view.feed):view.name==='topic'?view.topic:{today:'Today',unread:'Unread',saved:'Saved',catchup:'Catch up'}[view.name];
 
 function rowHTML(it){
@@ -512,7 +452,7 @@ function groupsHTML(a){
 }
 const updatedText=()=>status||(prefs.last?'Updated '+ago(prefs.last):'Not updated yet');
 function hbodyHTML(){
- if(query){const r=searchList();return`${chanHTML()}<div class="grp">In your Kiosk · ${r.length}</div>${r.map(rowHTML).join('')||'<p class="note wnote">None of your stories match.</p>'}${webHTML()}`}
+ if(query){const r=searchList();return`${chanHTML()}${webHTML()}<div class="grp">In your Kiosk · ${r.length}</div>${r.map(rowHTML).join('')||'<p class="note wnote">None of your stories match.</p>'}`}
  const c=counts();
  return `<div class="tiles">
  <button class="tile big" data-go="today"><svg class="pm" viewBox="0 0 24 24" aria-hidden="true">${P.paw}</svg><svg class="pm pm2" viewBox="0 0 24 24" aria-hidden="true">${P.paw}</svg>Today<div><b>${c.today}</b>unread today</div></button>
@@ -526,14 +466,7 @@ function hbodyHTML(){
  <button class="pick" data-act="topics">${ic('plus')} Choose topics and block words</button>`;
 }
 function webHTML(){
- const q=query,s=web.q===q.slice(0,120)?web:null,hd='<div class="grp">From the web</div>';
- if(!s||!s.state)return`${hd}<button class="pick wpick" data-act="websearch">${ic('search')} Search the web for “${esc(q)}”</button>`;
- if(s.state==='loading')return`${hd}<p class="note wnote">Searching the web…</p>`;
- if(s.state==='fail')return`${hd}<p class="note wnote">Couldn’t reach the web search.</p><p class="note wnote">${s.fails.map(esc).join('<br>')}</p><button class="pick wpick" data-act="websearch">${ic('refresh')} Try again</button>`;
- const list=webList(),on=feeds.some(f=>f.url===s.url);
- return`<div class="grp">From the web · ${list.length}</div>
- <button class="pick wpick${on?' on':''}" data-act="follow">${ic(on?'check':'plus')} ${on?'Following':'Follow'} “${esc(s.q)}”</button>
- ${list.map(rowHTML).join('')||'<p class="note wnote">Nothing new on the web for that.</p>'}`;
+ return`<div class="grp">From the web</div><a class="pick wpick" href="${esc(newsSearchUrl(query))}" target="_blank" rel="noopener noreferrer">${ic('search')} Search Google News for “${esc(query)}” ${ic('ext')}</a>`;
 }
 /* a saved story you haven't gone back to after 3 days (asked about once every 3 days at most) */
 const DAY=864e5;
@@ -544,7 +477,7 @@ function homeHTML(){
  const h=new Date().getHours(),g=h<5?'Good night':h<12?'Good morning':h<17?'Good afternoon':'Good evening';
  return `${demo?'<div class="banner">Showing sample stories: your feeds couldn’t be reached from here. Open Kiosk in Chrome on your phone to load live news.</div>':''}
  <h1 class="hello">${g}${prefs.name?', '+esc(prefs.name):''}</h1>
- <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search stories, channels or the web" value="${esc(query)}" enterkeyhint="search" autocomplete="off"></label>
+ <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search stories and channels" value="${esc(query)}" enterkeyhint="search" autocomplete="off"></label>
  ${query?'':nagHTML()}<div id="hbody">${hbodyHTML()}</div>`;
 }
 function listHTML(){
@@ -730,6 +663,7 @@ function renderSheet(){
  $('#sheet').innerHTML=`<div class="row"><h2>${firstRunOpen?'What do you want to read?':'Settings'}</h2><button class="ib" data-act="closemodal" aria-label="Close">${ic('x')}</button></div>
  <h3>Topics: tap to turn on or off</h3>
  <div class="row">${Object.keys(TOPICS).map(t=>`<button class="tp${topicActive(t)?' on':''}" data-tp="${esc(t)}" aria-pressed="${topicActive(t)}">${esc(t)}</button>`).join('')}</div>
+ <p class="note">Your own topics: add one per line to topics.txt on GitHub. They show up under My topics a few minutes later, after a refresh.</p>
  <h3>Blocked words: stories that mention these are hidden</h3>
  <div class="row">${prefs.muted.map((w,k)=>`<span class="mw">${esc(w)}<button data-unmute="${k}" aria-label="Unblock ${esc(w)}">${ic('x')}</button></span>`).join('')||'<span class="note">Nothing blocked.</span>'}</div>
  <form class="row" id="mutef" style="margin-top:10px"><input class="inp" id="mword" placeholder="Block a word or name" autocomplete="off"><button class="go" type="submit">Block</button></form>
@@ -750,7 +684,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 16 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 19 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
@@ -796,10 +730,8 @@ document.addEventListener('click',e=>{
   case'fulltoggle':prefs.full=!prefs.full;persist();renderSheet();if(prefs.full&&current)loadFull(current);else if(current)renderReader();return toast(prefs.full?'Full stories on':'Full stories off: summaries only');
   case'catreset':prefs.catPos=[null,null];placeCats();persist();renderSheet();return say('Back to our favourite spot!',2400);
   case'listtoggle':return toggleList();
-  case'websearch':return webSearch();
   case'addchan':return addFeed(d.url);
   case'snooze':{const s=saved[d.sid];if(s){s.nagAt=Date.now();persist()}render();return toast('Okay, I’ll ask again in a few days.')}
-  case'follow':return followSearch();
   case'followsite':return followSite(current);
   case'unhide':hidden=new Set();persist();render();toast('Hidden stories are back');return renderSheet();
   case'hide':{if(!current)return;const id=current.id,k=navIds.indexOf(id);hidden.add(id);persist();
@@ -830,7 +762,7 @@ document.addEventListener('submit',e=>{
   renderSheet();setTimeout(()=>$('#mword').focus(),30)}
 });
 document.addEventListener('keydown',e=>{
- if(e.key==='Enter'&&e.target.id==='q'){e.preventDefault();query=e.target.value.trim();if(query){e.target.blur();webSearch()}return}
+ if(e.key==='Enter'&&e.target.id==='q'){e.preventDefault();query=e.target.value.trim();e.target.blur();return}
  if(e.key==='Escape'){if($('#modal').classList.contains('open'))closeModal();else if(reading&&!wide())closeReader()}
  if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;
  if(e.key==='j'||e.key==='ArrowDown'&&e.altKey)step(1);
