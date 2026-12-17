@@ -48,6 +48,7 @@ const TOPICS={
  'US news':[['https://feeds.npr.org/1003/rss.xml','NPR National']],
  'California':[['https://calmatters.org/feed/','CalMatters']],
  'Foldables':[['https://www.bing.com/news/search?format=rss&q=%22Galaxy%20Z%20Fold%22%20OR%20%22foldable%20phone%22','Foldable phone news']],
+ 'Video news':[['https://www.youtube.com/feeds/videos.xml?channel_id=UC69lYlsiYfZRmMUtJ0Hvq_Q','Interval News']],
  'Lemmy':[['https://lemmy.world/feeds/c/technology.xml?sort=Hot','Lemmy Technology'],['https://lemmy.world/feeds/c/world.xml?sort=Hot','Lemmy World'],['https://lemmy.world/feeds/c/android.xml?sort=Hot','Lemmy Android']]};
 const DEFAULT_TOPICS=['Samsung & Android','Tech','World news','Science','US news','California','Lemmy','Foldables'];
 const topicFeeds=t=>(TOPICS[t]||[]).map(([url,title])=>({url,title,topic:t}));
@@ -389,7 +390,7 @@ function chanHTML(){
  const rows=list.map(x=>x.mine
   ?`<button class="feed" data-feed="${esc(x.mine)}"><span>${esc(x.title)}</span><small>following</small>${ic('chev')}</button>`
   :`<button class="feed" data-act="addchan" data-url="${esc(x.url)}"><span>${esc(x.title)}</span><small>${esc(x.site||hostOf(x.url))}${x.subs?' · '+x.subs+' readers':''}</small>${ic('plus')}</button>`).join('');
- const note=!online?'Press search to look for more channels online.':online.state==='loading'?'Looking for channels…':online.state==='fail'?'Couldn’t reach the channel directory.':list.length?'':'No channels by that name.';
+ const note=!online?'Press search to look for more channels online.':online.state==='loading'?'Looking for channels…':online.state==='fail'?'Couldn’t reach the online channel directory, so only channels Kiosk already knows are listed.':list.length?'':'No channels by that name.';
  return`<div class="grp">News channels</div>${rows}${note?`<p class="note wnote">${note}</p>`:''}`;
 }
 async function webSearch(){
@@ -453,7 +454,7 @@ async function fetchArticle(url){
  return s;
 }
 async function loadFull(it){
- if(!it||!prefs.full||it.sample||it.fullHtml||!safeLink(it.link))return;
+ if(!it||!prefs.full||it.sample||it.fullHtml||!safeLink(it.link)||/^https?:\/\/(www\.)?youtube\.com\//i.test(it.link))return;
  const id=it.id,f0=full.get(id);if(f0&&f0.state!=='fail')return;
  full.set(id,{state:'loading'});
  let res={state:'fail'};
@@ -746,7 +747,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 14 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 15 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
