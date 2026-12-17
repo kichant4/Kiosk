@@ -333,27 +333,73 @@ const gdeltUrl=q=>'https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&form
 function gdate(s){const m=String(s||'').match(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/);return m?Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5],+m[6]):Date.now()}
 async function gdelt(q){
  const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);
- try{const r=await fetch(gdeltUrl(q),{signal:c.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw 0;
-  const j=JSON.parse(await r.text());const arts=Array.isArray(j&&j.articles)?j.articles:[];
+ try{const r=await fetch(gdeltUrl(q),{signal:c.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw new Error('error '+r.status);
+  let j;try{j=JSON.parse(await r.text())}catch(e){throw c.signal.aborted?e:new Error('unreadable reply')}
+  const arts=Array.isArray(j&&j.articles)?j.articles:[];
   const seen=new Set();
   return arts.map(a=>{const link=safeLink(a.url);const title=str(a.title,300).trim();
    return{id:link,feed:searchUrls(q)[0],title,link,date:gdate(a.seendate),author:'',src:str(a.domain,80).replace(/^www\./,''),comments:'',img:safeLink(a.socialimage),html:'',text:''}})
    .filter(i=>i.link&&i.title&&!seen.has(i.title.toLowerCase())&&seen.add(i.title.toLowerCase()));
- }finally{clearTimeout(t)}}
-/* Bing or Google News through every relay at once; the first good answer wins */
-async function viaRelays(q){
- const tries=[];
- for(const url of searchUrls(q))for(const p of RELAYS)tries.push((async()=>{const x=await tryFetch(p(url));if(!x)throw 0;const f=parseFeed(x,url);if(!f.items.length)throw 0;return f.items.map(i=>({...i,feed:searchUrls(q)[0]}))})());
- return Promise.any(tries)}
+ }catch(e){throw c.signal.aborted?new Error('timed out'):e}finally{clearTimeout(t)}}
+/* one news feed through one relay, saying why if it fails */
+async function relayFeed(u,url){
+ const c=new AbortController(),t=setTimeout(()=>c.abort(),10000);
+ try{const r=await fetch(u,{signal:c.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw new Error('error '+r.status);
+  const x=await r.text();try{return parseFeed(x,url)}catch(e){throw new Error('unreadable reply')}
+ }catch(e){throw c.signal.aborted?new Error('timed out'):e}finally{clearTimeout(t)}}
+const why=e=>e&&e.name==='TypeError'?'blocked or unreachable':(e&&e.message)||'failed';
+/* GDELT and Bing/Google News (through every relay) all at once. The first answer with stories wins.
+   If there are none but somebody did answer, that is "no results", not "couldn't reach". */
+async function searchAll(q){
+ let answered=false;const fails=[],tries=[];
+ const run=(name,job)=>tries.push(job().then(a=>{answered=true;if(!a.length)throw 0;return a},e=>{fails.push(name+': '+why(e));throw e}));
+ run('GDELT',()=>gdelt(q));
+ searchUrls(q).forEach((url,i)=>RELAYS.forEach(p=>run((i?'Google News':'Bing')+' via '+new URL(p('')).hostname.replace(/^api\./,''),
+  async()=>(await relayFeed(p(url),url)).items.map(it=>({...it,feed:searchUrls(q)[0]})))));
+ try{return{ok:true,items:await Promise.any(tries)}}catch(e){return{ok:answered,items:[],fails}}
+}
+/* ---------- news channel search: the built-in outlets (instant), then Feedly's public feed directory ---------- */
+let chan={q:'',state:'',items:[]};
+const builtIn=()=>Object.entries(TOPICS).filter(([t])=>t!=='Foldables').flatMap(([,a])=>a.map(([url,title])=>({url,title,site:''})));
+const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return''}};
+async function chanSearch(q){
+ const mine=chan={q,state:'loading',items:[]};paintHome();
+ const api='https://cloud.feedly.com/v3/search/feeds?count=20&query='+encodeURIComponent(q);
+ for(const u of [api,...RELAYS.map(p=>p(api))]){
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);
+  try{const r=await fetch(u,{signal:c.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw 0;
+   const j=JSON.parse(await r.text());if(!Array.isArray(j.results))throw 0;
+   mine.items=j.results.filter(x=>x&&x.state!=='dormant'&&(!x.language||x.language==='en'))
+    .map(x=>({url:safeLink(str(x.feedId,500).replace(/^feed\//,'')),title:str(x.title,80).trim(),site:hostOf(str(x.website,300)),subs:+x.subscribers||0}))
+    .filter(x=>x.url&&x.title).slice(0,6);
+   mine.state='ok';break}
+  catch(e){mine.state='fail'}finally{clearTimeout(t)}
+ }
+ if(chan===mine)paintHome();
+}
+function chanHTML(){
+ const q=query.toLowerCase();if(q.length<2)return'';
+ const seen=new Set(),list=[];
+ const add=x=>{const k=normU(x.url);if(!seen.has(k)){seen.add(k);list.push(x)}};
+ feeds.filter(f=>(f.title||f.url).toLowerCase().includes(q)).forEach(f=>add({url:f.url,title:f.title||f.url,site:'',mine:f.url}));
+ const have=x=>{const f=feeds.find(f=>normU(f.url)===normU(x.url));return f?{...x,mine:f.url}:x};
+ builtIn().filter(x=>x.title.toLowerCase().includes(q)).forEach(x=>add(have(x)));
+ const online=chan.q===query.slice(0,120)?chan:null;
+ if(online)online.items.forEach(x=>add(have(x)));
+ const rows=list.map(x=>x.mine
+  ?`<button class="feed" data-feed="${esc(x.mine)}"><span>${esc(x.title)}</span><small>following</small>${ic('chev')}</button>`
+  :`<button class="feed" data-act="addchan" data-url="${esc(x.url)}"><span>${esc(x.title)}</span><small>${esc(x.site||hostOf(x.url))}${x.subs?' · '+x.subs+' readers':''}</small>${ic('plus')}</button>`).join('');
+ const note=!online?'Press search to look for more channels online.':online.state==='loading'?'Looking for channels…':online.state==='fail'?'Couldn’t reach the channel directory.':list.length?'':'No channels by that name.';
+ return`<div class="grp">News channels</div>${rows}${note?`<p class="note wnote">${note}</p>`:''}`;
+}
 async function webSearch(){
  const q=query.slice(0,120);if(!q)return;if(web.q===q&&web.state==='loading')return;
  if(!navigator.onLine)return toast('You’re offline, so I can’t search the web.');
- web={q,state:'loading',url:searchUrls(q)[0],items:[]};paintHome();say('Sniffing around the web…',12000);
- const g=gdelt(q).then(a=>{if(!a.length)throw 0;return a});
- let found=null;
- try{found=await Promise.any([g,viaRelays(q)])}catch(e){}
- if(web.q!==q)return;
- web.state=found?'ok':'fail';web.items=found||[];
+ chanSearch(q);
+ const mine=web={q,state:'loading',url:searchUrls(q)[0],items:[]};paintHome();say('Sniffing around the web…',12000);
+ const res=await searchAll(q);
+ if(web!==mine)return;
+ web.state=res.ok?'ok':'fail';web.items=res.items;web.fails=res.fails||[];
  paintHome();const n=webList().length;
  toast(web.state==='fail'?'I couldn’t reach the web just now. Try again?':n?`Found ${n} on the web!`:'Nothing on the web for that.');
 }
@@ -465,7 +511,7 @@ function groupsHTML(a){
 }
 const updatedText=()=>status||(prefs.last?'Updated '+ago(prefs.last):'Not updated yet');
 function hbodyHTML(){
- if(query){const r=searchList();return`<div class="grp">In your Kiosk · ${r.length}</div>${r.map(rowHTML).join('')||'<p class="note wnote">None of your stories match.</p>'}${webHTML()}`}
+ if(query){const r=searchList();return`${chanHTML()}<div class="grp">In your Kiosk · ${r.length}</div>${r.map(rowHTML).join('')||'<p class="note wnote">None of your stories match.</p>'}${webHTML()}`}
  const c=counts();
  return `<div class="tiles">
  <button class="tile big" data-go="today"><svg class="pm" viewBox="0 0 24 24" aria-hidden="true">${P.paw}</svg><svg class="pm pm2" viewBox="0 0 24 24" aria-hidden="true">${P.paw}</svg>Today<div><b>${c.today}</b>unread today</div></button>
@@ -482,7 +528,7 @@ function webHTML(){
  const q=query,s=web.q===q.slice(0,120)?web:null,hd='<div class="grp">From the web</div>';
  if(!s||!s.state)return`${hd}<button class="pick wpick" data-act="websearch">${ic('search')} Search the web for “${esc(q)}”</button>`;
  if(s.state==='loading')return`${hd}<p class="note wnote">Searching the web…</p>`;
- if(s.state==='fail')return`${hd}<p class="note wnote">Couldn’t reach the web search.</p><button class="pick wpick" data-act="websearch">${ic('refresh')} Try again</button>`;
+ if(s.state==='fail')return`${hd}<p class="note wnote">Couldn’t reach the web search.</p><p class="note wnote">${s.fails.map(esc).join('<br>')}</p><button class="pick wpick" data-act="websearch">${ic('refresh')} Try again</button>`;
  const list=webList(),on=feeds.some(f=>f.url===s.url);
  return`<div class="grp">From the web · ${list.length}</div>
  <button class="pick wpick${on?' on':''}" data-act="follow">${ic(on?'check':'plus')} ${on?'Following':'Follow'} “${esc(s.q)}”</button>
@@ -497,7 +543,7 @@ function homeHTML(){
  const h=new Date().getHours(),g=h<5?'Good night':h<12?'Good morning':h<17?'Good afternoon':'Good evening';
  return `${demo?'<div class="banner">Showing sample stories: your feeds couldn’t be reached from here. Open Kiosk in Chrome on your phone to load live news.</div>':''}
  <h1 class="hello">${g}${prefs.name?', '+esc(prefs.name):''}</h1>
- <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search stories or the web" value="${esc(query)}" enterkeyhint="search" autocomplete="off"></label>
+ <label class="search">${ic('search')}<input id="q" type="search" placeholder="Search stories, channels or the web" value="${esc(query)}" enterkeyhint="search" autocomplete="off"></label>
  ${query?'':nagHTML()}<div id="hbody">${hbodyHTML()}</div>`;
 }
 function listHTML(){
@@ -700,7 +746,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 12 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 14 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
@@ -747,6 +793,7 @@ document.addEventListener('click',e=>{
   case'catreset':prefs.catPos=[null,null];placeCats();persist();renderSheet();return say('Back to our favourite spot!',2400);
   case'listtoggle':return toggleList();
   case'websearch':return webSearch();
+  case'addchan':return addFeed(d.url);
   case'snooze':{const s=saved[d.sid];if(s){s.nagAt=Date.now();persist()}render();return toast('Okay, I’ll ask again in a few days.')}
   case'follow':return followSearch();
   case'followsite':return followSite(current);
