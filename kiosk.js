@@ -100,6 +100,7 @@ const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
  {const okPos=q=>q&&typeof q==='object'&&[q.x,q.y].every(n=>Number.isFinite(n)&&n>=0&&n<=1)?{x:q.x,y:q.y}:null;
   if(Array.isArray(p.catPos))p.catPos=[okPos(p.catPos[0]),okPos(p.catPos[1])];
   else{const o=okPos(p.catPos);p.catPos=o?[o,{x:o.x>.75?o.x-.25:o.x+.25,y:o.y}]:[null,null]}}
+ p.order=Array.isArray(p.order)?p.order.filter(t=>typeof t==='string').slice(0,60):[];
  p.muted=Array.isArray(p.muted)?p.muted.filter(w=>typeof w==='string'&&w.trim()).map(w=>w.slice(0,40)):CELEB.slice();
  const dc=[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}];
  p.cats=[0,1].map(i=>{const c=Array.isArray(p.cats)&&p.cats[i]&&typeof p.cats[i]==='object'?p.cats[i]:dc[i];
@@ -162,7 +163,13 @@ function buildMute(){const w=prefs.muted.filter(Boolean).map(s=>s.replace(/[.*+?
 const shown=i=>!hidden.has(i.id)&&!(muteRe&&muteRe.test(i.title+' '+i.text+' '+i.link));
 const pool=()=>items.filter(shown);
 const topicOf=fid=>(feedOf(fid)||{}).topic||'My feeds';
-const topicsOn=()=>[...new Set(feeds.map(f=>f.topic||'My feeds'))];
+/* your own topic order; topics you haven't moved keep their usual place after the moved ones */
+const rank=t=>{const i=prefs.order.indexOf(t);return i<0?prefs.order.length:i};
+const topicsOn=()=>[...new Set(feeds.map(f=>f.topic||'My feeds'))].sort((a,b)=>rank(a)-rank(b));
+let reorder=false;
+function moveTopic(t,d){const a=topicsOn(),i=a.indexOf(t),j=i+d;if(i<0||j<0||j>=a.length)return;
+ [a[i],a[j]]=[a[j],a[i]];prefs.order=a.concat(prefs.order.filter(x=>!a.includes(x)));persist();paintOrder();renderChips()}
+function paintOrder(){const b=$('#hbody');if(b&&view.name==='home')b.innerHTML=hbodyHTML()}
 const topicActive=t=>(TOPICS[t]||[]).every(([u])=>feeds.some(f=>f.url===u));
 let view={name:'home'},current=null,reading=false,query='',busy=false,status='',demo=false,navIds=[],seen=new Set();
 const wide=()=>innerWidth>=700;
@@ -282,7 +289,7 @@ function merge(fid,arr){
  const map=new Map(items.filter(i=>i.feed===fid&&!i.sample).map(i=>[i.id,i]));
  for(const it of arr)map.set(it.id,it);
  const cutoff=Date.now()-21*864e5;
- const keep=[...map.values()].filter(i=>i.date>cutoff).sort((a,b)=>b.date-a.date).slice(0,50);
+ const keep=[...map.values()].filter(i=>i.date>cutoff).sort((a,b)=>b.date-a.date).slice(0,(feedOf(fid)||{}).topic==='My topics'?15:50);
  items=items.filter(i=>i.feed!==fid&&!i.sample).concat(keep);
 }
 /* My topics: the words in topics.txt, turned into news searches by the GitHub helper */
@@ -290,9 +297,13 @@ async function syncTopics(){
  let list;
  try{const r=await fetch('feeds/topics.json',{cache:'no-store'});if(!r.ok)return;list=await r.json()}catch(e){return}
  if(!Array.isArray(list))return;
- const want=list.filter(t=>t&&typeof t.url==='string'&&t.url.startsWith('https://news.google.com/rss/search?')&&str(t.title,80).trim()).slice(0,20);
+ const want=list.filter(t=>t&&typeof t.url==='string'&&t.url.startsWith('https://news.google.com/rss/search?')&&str(t.title,80).trim()).slice(0,40);
  feeds=feeds.filter(f=>f.topic!=='My topics'||want.some(t=>t.url===f.url));
  for(const t of want)if(!feeds.some(f=>f.url===t.url))feeds.push({url:t.url,title:str(t.title,80).trim(),topic:'My topics'});
+ /* same order as the lines in topics.txt */
+ const line=u=>want.findIndex(t=>t.url===u);
+ const mine=feeds.filter(f=>f.topic==='My topics').sort((x,y)=>line(x.url)-line(y.url));let n=0;
+ feeds=feeds.map(f=>f.topic==='My topics'?mine[n++]:f);
 }
 async function refresh(){
  if(busy)return;busy=true;let ok=0,done=0;const before=new Set(items.map(i=>i.id));say('Fetching your stories…',60000);status=`Updating 0/${feeds.length}`;renderRail();renderHomeBits();
@@ -459,8 +470,8 @@ function hbodyHTML(){
  <button class="tile" data-go="unread">Unread<b>${c.unread}</b></button>
  <button class="tile" data-go="saved">Saved<b>${c.saved}</b></button>
  <button class="tile wide" data-go="catchup"><span>Catch up<small>${prefs.since?'since you were last here, '+ago(prefs.since):'from the last day'}</small></span><b>${c.fresh}</b></button></div>
- <div class="sec"><h2>Your topics</h2><small id="upd">${feeds.length} feeds · ${esc(updatedText())}</small></div>
- ${topicsOn().map(t=>`<button class="topic" data-topic="${esc(t)}"><span>${esc(t)}</span><span class="n">${unreadTopic(t)||''}</span>${ic('chev')}</button>
+ <div class="sec"><h2>Your topics</h2><small id="upd">${feeds.length} feeds · ${esc(updatedText())}</small><button class="reo" data-act="reorder" aria-pressed="${reorder}">${reorder?'Done':'Reorder'}</button></div>
+ ${reorder?topicsOn().map((t,i,a)=>`<div class="mvrow"><span>${esc(t)}</span><button class="ib" data-mv="${esc(t)}" data-d="-1" aria-label="Move ${esc(t)} up"${i?'':' disabled'}>${ic('up')}</button><button class="ib" data-mv="${esc(t)}" data-d="1" aria-label="Move ${esc(t)} down"${i<a.length-1?'':' disabled'}>${ic('down')}</button></div>`).join(''):topicsOn().map(t=>`<button class="topic" data-topic="${esc(t)}"><span>${esc(t)}</span><span class="n">${unreadTopic(t)||''}</span>${ic('chev')}</button>
   ${feeds.filter(f=>(f.topic||'My feeds')===t).map(f=>`<button class="feed sub" data-feed="${esc(f.url)}"><span>${esc(f.title||f.url)}</span>${f.err?'<small class="err">couldn’t load</small>':''}<span class="n">${unreadIn(f.url)||''}</span>${ic('chev')}</button>`).join('')}`).join('')}
  ${feeds.length?'':'<p class="none">No topics yet. Tap + to choose what you want to read.</p>'}
  <button class="pick" data-act="topics">${ic('plus')} Choose topics and block words</button>`;
@@ -525,7 +536,7 @@ function renderRail(){
  tick();
 }
 function renderChips(){
- $('#chips').innerHTML=feeds.map(f=>{const n=unreadIn(f.url);return`<button data-feed="${esc(f.url)}" class="${view.name==='feed'&&view.feed===f.url?'on':''}">${esc(f.title||f.url)}${n?`<b>${n}</b>`:''}</button>`}).join('');
+ $('#chips').innerHTML=feeds.slice().sort((a,b)=>topicsOn().indexOf(a.topic||'My feeds')-topicsOn().indexOf(b.topic||'My feeds')).map(f=>{const n=unreadIn(f.url);return`<button data-feed="${esc(f.url)}" class="${view.name==='feed'&&view.feed===f.url?'on':''}">${esc(f.title||f.url)}${n?`<b>${n}</b>`:''}</button>`}).join('');
 }
 function tick(){const el=$('#clock');if(el)el.textContent=new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',hour12:false})}
 let batt=null;
@@ -639,7 +650,7 @@ addEventListener('pointerup',catDrop);addEventListener('pointercancel',catDrop);
 
 /* ---------- navigation ---------- */
 function go(v){
- view=v;seen=new Set();if(v.name!=='home')query='';peek=true;
+ view=v;reorder=false;seen=new Set();if(v.name!=='home')query='';peek=true;
  if(!wide())reading=false;
  history.pushState({v},'');render();$('#list').scrollTop=0;greet();
 }
@@ -684,7 +695,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 19 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 20 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
@@ -694,8 +705,9 @@ function closeModal(fromPop){const m=$('#modal');if(!m.classList.contains('open'
 document.addEventListener('click',e=>{
  if(e.target.id==='modal')return closeModal();
  wake();
- const t=e.target.closest('[data-go],[data-feed],[data-id],[data-act],[data-filter],[data-acc],[data-rm],[data-sug],[data-topic],[data-tp],[data-unmute],[data-fur],[data-who]');if(!t)return;
+ const t=e.target.closest('[data-go],[data-feed],[data-id],[data-act],[data-filter],[data-acc],[data-rm],[data-sug],[data-topic],[data-tp],[data-unmute],[data-fur],[data-who],[data-mv]');if(!t)return;
  const d=t.dataset;
+ if(d.mv)return moveTopic(d.mv,+d.d);
  if(d.go)return go({name:d.go});
  if(d.topic)return go({name:'topic',topic:d.topic});
  if(d.tp){const tp=d.tp;
@@ -723,6 +735,7 @@ document.addEventListener('click',e=>{
   case'import':return importBackup();
   case'unsaveall':saved={};persist();render();return toast('Saved list cleared');
   case'topics':return openModal(false);
+  case'reorder':reorder=!reorder;return paintOrder();
   case'cattoggle':prefs.cat=!prefs.cat;applyPrefs();persist();renderSheet();return;
   case'celeb':{const on=CELEB.every(w=>prefs.muted.some(m=>m.toLowerCase()===w.toLowerCase()));const low=new Set(CELEB.map(w=>w.toLowerCase()));
    prefs.muted=on?prefs.muted.filter(m=>!low.has(m.toLowerCase())):prefs.muted.concat(CELEB.filter(w=>!prefs.muted.some(m=>m.toLowerCase()===w.toLowerCase())));

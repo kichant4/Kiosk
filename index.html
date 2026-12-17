@@ -111,7 +111,11 @@ body.reading #reader{display:flex;position:fixed;inset:0;z-index:20;background:v
 .tile.big .pm2{right:52px;bottom:52px;width:30px;height:30px;transform:rotate(-20deg)}
 .tile.big b{font-size:clamp(64px,18vw,84px);color:var(--ai);display:block;margin-bottom:6px}
 .sec{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:2px solid var(--ink);padding:0 2px 8px;margin:0 2px}
-.sec h2{margin:0;font-size:22px;font-weight:800}
+.sec h2{margin:0;font-size:22px;font-weight:800;margin-right:auto}
+.sec{flex-wrap:wrap;align-items:center!important}
+.reo{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;font-size:14px}
+.mvrow{display:flex;align-items:center;gap:8px;min-height:60px;border-bottom:1px solid var(--line);padding:0 4px;font-weight:800;font-size:18px;color:var(--a)}
+.mvrow span{flex:1;overflow-wrap:anywhere}.mvrow .ib{color:var(--ink)}.mvrow .ib:disabled{opacity:.3}
 .sec small{color:var(--mute);font-size:14px;text-align:right}
 .feed{display:flex;align-items:center;width:100%;padding:0 4px;min-height:62px;border-bottom:1px solid var(--line);text-align:left;gap:10px;font-size:17px}
 .feed span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
