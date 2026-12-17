@@ -101,12 +101,14 @@ const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
   if(Array.isArray(p.catPos))p.catPos=[okPos(p.catPos[0]),okPos(p.catPos[1])];
   else{const o=okPos(p.catPos);p.catPos=o?[o,{x:o.x>.75?o.x-.25:o.x+.25,y:o.y}]:[null,null]}}
  p.order=Array.isArray(p.order)?p.order.filter(t=>typeof t==='string').slice(0,60):[];
+ p.freeOnly=p.freeOnly!==false;
+ p.blocked=Array.isArray(p.blocked)?p.blocked.filter(t=>typeof t==='string'&&t).slice(0,300):[];
  p.muted=Array.isArray(p.muted)?p.muted.filter(w=>typeof w==='string'&&w.trim()).map(w=>w.slice(0,40)):CELEB.slice();
  const dc=[{name:'Alexander',fur:'alexander'},{name:'Matilda',fur:'matilda'}];
  p.cats=[0,1].map(i=>{const c=Array.isArray(p.cats)&&p.cats[i]&&typeof p.cats[i]==='object'?p.cats[i]:dc[i];
   return{name:str(c.name,20),fur:typeof c.fur==='string'&&/^[a-z]+$/.test(c.fur)?c.fur:dc[i].fur}})}
 const okItem=i=>i&&typeof i==='object'&&typeof i.id==='string'&&typeof i.title==='string';
-const fixItem=i=>({...i,link:safeLink(i.link),img:safeLink(i.img),feed:str(i.feed,2000),html:str(i.html,15000),text:str(i.text,400),fullHtml:str(i.fullHtml,120000),author:str(i.author,80),src:str(i.src,80),comments:safeLink(i.comments),savedAt:Number.isFinite(i.savedAt)?i.savedAt:0,openedAt:Number.isFinite(i.openedAt)?i.openedAt:0,nagAt:Number.isFinite(i.nagAt)?i.nagAt:0,date:Number.isFinite(i.date)?i.date:Date.now()});
+const fixItem=i=>({...i,link:safeLink(i.link),img:safeLink(i.img),feed:str(i.feed,2000),html:str(i.html,15000),text:str(i.text,400),fullHtml:str(i.fullHtml,120000),author:str(i.author,80),src:str(i.src,80),srcUrl:safeLink(i.srcUrl),comments:safeLink(i.comments),savedAt:Number.isFinite(i.savedAt)?i.savedAt:0,openedAt:Number.isFinite(i.openedAt)?i.openedAt:0,nagAt:Number.isFinite(i.nagAt)?i.nagAt:0,date:Number.isFinite(i.date)?i.date:Date.now()});
 feeds=feeds.filter(f=>f&&isWeb(f.url)).map(f=>({url:f.url.trim(),title:str(f.title,200),topic:str(f.topic,60)||'My feeds',err:!!f.err}));
 items=Array.isArray(items)?items.filter(okItem).map(fixItem):[];
 if(!saved||typeof saved!=='object'||Array.isArray(saved))saved={};
@@ -160,7 +162,26 @@ let hidden=new Set(arr(LS.get('hidden',[])).filter(x=>typeof x==='string'));
 const firstRun=LS.get('feeds',null)===null;
 let muteRe=null;
 function buildMute(){const w=prefs.muted.filter(Boolean).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));muteRe=w.length?new RegExp('(^|[^a-z0-9])('+w.join('|')+')','i'):null}
-const shown=i=>!hidden.has(i.id)&&!(muteRe&&muteRe.test(i.title+' '+i.text+' '+i.link));
+/* sites that mostly ask you to pay or sign up. Not every paywall can be spotted, so there is also a Block button */
+const PAYWALLED=('law360.com nytimes.com wsj.com washingtonpost.com bloomberg.com ft.com economist.com theatlantic.com newyorker.com wired.com businessinsider.com theinformation.com '
+ +'barrons.com marketwatch.com latimes.com bostonglobe.com sfchronicle.com seattletimes.com chicagotribune.com nydailynews.com mercurynews.com denverpost.com telegraph.co.uk thetimes.com thetimes.co.uk '
+ +'foreignpolicy.com foreignaffairs.com hbr.org statnews.com nytimes.com puck.news politicopro.com haaretz.com scmp.com asia.nikkei.com theglobeandmail.com afr.com theaustralian.com.au seekingalpha.com bizjournals.com forbes.com medium.com').split(' ');
+/* topic searches (Google News) show only these outlets while "Only free sources" is on */
+const FREE=('apnews.com npr.org pbs.org bbc.com bbc.co.uk theguardian.com aljazeera.com abcnews.com abcnews.go.com cbsnews.com nbcnews.com cnbc.com axios.com thehill.com politico.com '
+ +'propublica.org calmatters.org c-span.org usnews.com upi.com dw.com france24.com euronews.com cbc.ca yahoo.com '
+ +'arstechnica.com techcrunch.com engadget.com 9to5google.com 9to5mac.com androidauthority.com androidcentral.com sammobile.com gsmarena.com tomsguide.com techradar.com zdnet.com theregister.com bleepingcomputer.com therecord.media eff.org '
+ +'nasa.gov phys.org sciencedaily.com livescience.com space.com catster.com thedodo.com deadline.com tvline.com tvinsider.com ew.com').split(' ');
+const onList=(list,h)=>list.some(d=>h===d||h.endsWith('.'+d));
+const PAY_NAMES=/^(law360|the new york times|the washington post|the wall street journal|wsj|bloomberg(\.com| law)?|financial times|the economist|the atlantic|business insider|barron's|the information)\b/i;
+const srcHost=i=>{try{return new URL(i.srcUrl||i.link).hostname.toLowerCase().replace(/^www\./,'')}catch(e){return''}};
+const srcKey=i=>{const h=srcHost(i);return h&&h!=='news.google.com'?h:str0(i.src).toLowerCase()};
+const str0=v=>typeof v==='string'?v:'';
+function sourceBlocked(i){const h=srcHost(i),k=srcKey(i);
+ if(k&&prefs.blocked.includes(k))return true;
+ if(!prefs.freeOnly)return false;
+ if(str0(i.feed).startsWith('https://news.google.com/')&&!onList(FREE,h))return true;
+ return onList(PAYWALLED,h)||PAY_NAMES.test(str0(i.src))}
+const shown=i=>!sourceBlocked(i)&&!hidden.has(i.id)&&!(muteRe&&muteRe.test(i.title+' '+i.text+' '+i.link));
 const pool=()=>items.filter(shown);
 const topicOf=fid=>(feedOf(fid)||{}).topic||'My feeds';
 /* your own topic order; topics you haven't moved keep their usual place after the moved ones */
@@ -270,7 +291,8 @@ function parseItem(n,fid){
   if(link===comments)comments='';
  }
  const src=strip(txt(first(n,'source'))||txt(first(n,'News:Source'))).slice(0,80);
- return{id:guid||link,feed:fid,title,link,date,author:strip(author).slice(0,80),src,comments,
+ const srcUrl=safeLink((first(n,'source')||{getAttribute:()=>''}).getAttribute('url')||'');
+ return{id:guid||link,feed:fid,title,link,date,author:strip(author).slice(0,80),src,srcUrl,comments,
   img:safeLink(img),html:raw.slice(0,15000),text:strip(raw).slice(0,400)};
 }
 /* Bing wraps each story link in a click-counter address: use the real article address inside it */
@@ -283,13 +305,13 @@ function parseFeed(xml,fid){
  if(!nodes.length&&!/rss|feed|rdf/.test(root))throw new Error('not a feed');
  const ch=first(d,'channel')||d.documentElement;
  const tn=[...ch.children].find(c=>c.nodeName==='title');
- return{title:strip(txt(tn)),items:nodes.slice(0,50).map(n=>parseItem(n,fid)).filter(i=>i.title&&i.id)};
+ return{title:strip(txt(tn)),items:nodes.slice(0,fid.startsWith('https://news.google.com/')?100:50).map(n=>parseItem(n,fid)).filter(i=>i.title&&i.id)};
 }
 function merge(fid,arr){
  const map=new Map(items.filter(i=>i.feed===fid&&!i.sample).map(i=>[i.id,i]));
  for(const it of arr)map.set(it.id,it);
  const cutoff=Date.now()-21*864e5;
- const keep=[...map.values()].filter(i=>i.date>cutoff).sort((a,b)=>b.date-a.date).slice(0,(feedOf(fid)||{}).topic==='My topics'?15:50);
+ const keep=[...map.values()].filter(i=>i.date>cutoff&&!sourceBlocked(i)).sort((a,b)=>b.date-a.date).slice(0,(feedOf(fid)||{}).topic==='My topics'?15:50);
  items=items.filter(i=>i.feed!==fid&&!i.sample).concat(keep);
 }
 /* My topics: the words in topics.txt, turned into news searches by the GitHub helper */
@@ -515,6 +537,7 @@ function readerHTML(){
  ${player}<div class="content" id="content">${html||'<p>'+esc(it.text)+'</p>'}</div>${fullNote(it)}
  ${safeLink(it.link)?`<a class="btn" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer">${vid?'Open in YouTube':'Read on the site'} ${ic('ext')}</a>`:''}
  ${safeLink(it.comments)?`<a class="btn ghostbtn" href="${esc(safeLink(it.comments))}" target="_blank" rel="noopener noreferrer">Comments on Lemmy ${ic('ext')}</a>`:''}
+ ${!it.sample&&srcKey(it)?`<button class="btn ghostbtn" data-act="blocksrc">${ic('eyeoff')} Block ${esc(it.src||feedName(it.feed))}</button>`:''}
  ${!it.sample&&safeLink(it.link)&&!feedOf(it.feed)?`<button class="btn ghostbtn" data-act="followsite">${ic('plus')} Add ${esc(it.src||new URL(safeLink(it.link)).hostname.replace(/^www\./,''))} to my feeds</button>`:''}</div></div>
  <div class="rnav"><button class="ib" data-act="prev" aria-label="Previous story"${k<=0?' disabled style="opacity:.35"':''}>${ic('up')}</button>
  <span class="note">${k>=0?(k+1)+' of '+navIds.length:''}</span>
@@ -679,6 +702,9 @@ function renderSheet(){
  <div class="row">${prefs.muted.map((w,k)=>`<span class="mw">${esc(w)}<button data-unmute="${k}" aria-label="Unblock ${esc(w)}">${ic('x')}</button></span>`).join('')||'<span class="note">Nothing blocked.</span>'}</div>
  <form class="row" id="mutef" style="margin-top:10px"><input class="inp" id="mword" placeholder="Block a word or name" autocomplete="off"><button class="go" type="submit">Block</button></form>
  <div class="row" style="margin-top:10px"><button class="ghost" data-act="celeb">${celebOn?'Allow celebrity news again':'Block celebrity & gossip'}</button>${hidden.size?`<button class="ghost" data-act="unhide">Show ${hidden.size} hidden ${hidden.size==1?'story':'stories'}</button>`:''}</div>
+ <h3>Sources</h3><div class="row"><button class="tp${prefs.freeOnly?' on':''}" data-act="freetoggle" aria-pressed="${prefs.freeOnly}">Only free sources</button></div>
+ <p class="note">Topic searches show only well-known free news sites. Turn this off to see every source.</p>
+ <div class="row" style="margin-top:10px">${prefs.blocked.map((w,k)=>`<span class="mw">${esc(w)}<button data-unblock="${k}" aria-label="Unblock ${esc(w)}">${ic('x')}</button></span>`).join('')||'<span class="note">No sources blocked by you.</span>'}</div>
  <h3>Cat companions</h3><p class="note" style="margin:-4px 0 10px">Drag each cat anywhere on the screen. They each keep their own spot.${prefs.catPos.some(Boolean)?' <button class="ghost" data-act="catreset" style="margin-left:6px">Put them back in the corner</button>':''}</p>
  <div class="row">${[['both','Both'],['0',prefs.cats[0].name||'Cat 1'],['1',prefs.cats[1].name||'Cat 2']].map(([v,l])=>`<button class="tp${prefs.cat&&prefs.who===v?' on':''}" data-who="${v}">${esc(l)}</button>`).join('')}<button class="tp${prefs.cat?'':' on'}" data-who="off">No cats</button></div>
  ${prefs.cats.map((c,i)=>`<div class="row" style="margin-top:14px"><input class="inp" data-cn="${i}" value="${esc(c.name)}" placeholder="Cat’s name" autocomplete="off"></div><div class="row" style="margin-top:8px">${Object.entries(FURS).map(([k,v])=>`<button class="sw${c.fur===k?' on':''}" data-fur="${k}" data-ci="${i}" style="background:${v.sw||v.fur}" aria-label="${k} look for ${esc(c.name)}"></button>`).join('')}</div>`).join('')}
@@ -695,7 +721,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 20 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 22 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
@@ -705,9 +731,10 @@ function closeModal(fromPop){const m=$('#modal');if(!m.classList.contains('open'
 document.addEventListener('click',e=>{
  if(e.target.id==='modal')return closeModal();
  wake();
- const t=e.target.closest('[data-go],[data-feed],[data-id],[data-act],[data-filter],[data-acc],[data-rm],[data-sug],[data-topic],[data-tp],[data-unmute],[data-fur],[data-who],[data-mv]');if(!t)return;
+ const t=e.target.closest('[data-go],[data-feed],[data-id],[data-act],[data-filter],[data-acc],[data-rm],[data-sug],[data-topic],[data-tp],[data-unmute],[data-fur],[data-who],[data-mv],[data-unblock]');if(!t)return;
  const d=t.dataset;
  if(d.mv)return moveTopic(d.mv,+d.d);
+ if(d.unblock){prefs.blocked.splice(+d.unblock,1);persist();render();renderSheet();return refresh()}
  if(d.go)return go({name:d.go});
  if(d.topic)return go({name:'topic',topic:d.topic});
  if(d.tp){const tp=d.tp;
@@ -735,6 +762,9 @@ document.addEventListener('click',e=>{
   case'import':return importBackup();
   case'unsaveall':saved={};persist();render();return toast('Saved list cleared');
   case'topics':return openModal(false);
+  case'freetoggle':prefs.freeOnly=!prefs.freeOnly;persist();render();renderSheet();return refresh();
+  case'blocksrc':{if(!current)return;const k=srcKey(current);if(!k||prefs.blocked.includes(k))return;prefs.blocked.push(k);persist();
+   toast('Blocked '+(current.src||k)+'. Undo in Settings.');navIds=navIds.filter(x=>{const i=byId(x);return i&&!sourceBlocked(i)});current=null;if(reading&&!wide())return closeReader();return render()}
   case'reorder':reorder=!reorder;return paintOrder();
   case'cattoggle':prefs.cat=!prefs.cat;applyPrefs();persist();renderSheet();return;
   case'celeb':{const on=CELEB.every(w=>prefs.muted.some(m=>m.toLowerCase()===w.toLowerCase()));const low=new Set(CELEB.map(w=>w.toLowerCase()));
