@@ -552,10 +552,13 @@ function listHTML(){
  const seg=view.name==='today'||view.name==='feed'||view.name==='topic'?`<div class="seg"><button data-filter="unread" class="${prefs.filter==='unread'?'on':''}">Unread</button><button data-filter="all" class="${prefs.filter==='all'?'on':''}">All</button></div>`:'';
  return `<div class="lh"><div class="vt">${esc(viewTitle())}</div><div class="bar"><span class="c">${view.name==='saved'?a.length+' saved':un+' unread'}</span>${seg}${view.name!=='saved'?`<button class="ib" data-act="markall" aria-label="Mark all as read">${ic('paw')}</button>`:''}</div></div>${groupsHTML(a)}`;
 }
+/* YouTube stories play in the reader */
+const ytId=u=>{const m=String(u||'').match(/^https?:\/\/(?:www\.)?youtube\.com\/(?:watch\?v=|shorts\/)([A-Za-z0-9_-]{6,20})/);return m?m[1]:''};
 function readerHTML(){
  if(!current)return`<div class="empty"><div>${ic('book')}<p>Pick a story to read it here.</p></div></div>`;
  const it=current,s=!!saved[it.id],k=navIds.indexOf(it.id),html=bodyOf(it);
- const hero=it.img&&!html.includes(it.img.split('?')[0])?`<img class="hero" src="${esc(it.img)}" alt="" referrerpolicy="no-referrer">`:'';
+ const vid=ytId(it.link),player=vid?`<iframe class="yt" data-v="${vid}" src="https://www.youtube-nocookie.com/embed/${vid}?playsinline=1" title="Video player" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:'';
+ const hero=!vid&&it.img&&!html.includes(it.img.split('?')[0])?`<img class="hero" src="${esc(it.img)}" alt="" referrerpolicy="no-referrer">`:'';
  return `<div class="rtop"><button class="ib back" data-act="close" aria-label="Back">${ic('back')}</button><button class="ib wonly${prefs.listOff?' on':''}" data-act="listtoggle" id="listbtn" aria-pressed="${prefs.listOff}" aria-label="${prefs.listOff?'Show story list':'Hide story list'}" title="${prefs.listOff?'Show story list':'Hide story list'}">${ic('panel')}</button><span class="sp"></span>
  <button class="ib" data-act="hide" aria-label="Hide this story" title="Not interested">${ic('eyeoff')}</button>
  <button class="ib" data-act="size" aria-label="Text size">Aa</button>
@@ -565,8 +568,8 @@ function readerHTML(){
  <div class="rbody" id="rbody">${hero}<div class="rin">
  <div class="rmeta">${esc(it.src||feedName(it.feed))} · ${esc(fmtDate(it.date))}</div>
  <h1 class="rt">${esc(it.title)}</h1>${it.author?`<div class="rby">By ${esc(it.author)}</div>`:''}<div class="rule"></div>
- <div class="content" id="content">${html||'<p>'+esc(it.text)+'</p>'}</div>${fullNote(it)}
- ${safeLink(it.link)?`<a class="btn" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer">Read on the site ${ic('ext')}</a>`:''}
+ ${player}<div class="content" id="content">${html||'<p>'+esc(it.text)+'</p>'}</div>${fullNote(it)}
+ ${safeLink(it.link)?`<a class="btn" href="${esc(safeLink(it.link))}" target="_blank" rel="noopener noreferrer">${vid?'Open in YouTube':'Read on the site'} ${ic('ext')}</a>`:''}
  ${safeLink(it.comments)?`<a class="btn ghostbtn" href="${esc(safeLink(it.comments))}" target="_blank" rel="noopener noreferrer">Comments on Lemmy ${ic('ext')}</a>`:''}
  ${!it.sample&&safeLink(it.link)&&!feedOf(it.feed)?`<button class="btn ghostbtn" data-act="followsite">${ic('plus')} Add ${esc(it.src||new URL(safeLink(it.link)).hostname.replace(/^www\./,''))} to my feeds</button>`:''}</div></div>
  <div class="rnav"><button class="ib" data-act="prev" aria-label="Previous story"${k<=0?' disabled style="opacity:.35"':''}>${ic('up')}</button>
@@ -610,7 +613,7 @@ function render(){
  L.scrollTop=st;
  renderReader();renderRail();renderChips();applySplit();
 }
-function renderReader(){$('#reader').innerHTML=readerHTML();$('#reader').style.setProperty('--fs',prefs.size+'px');const b=$('#rbody');if(b)b.scrollTop=0}
+function renderReader(){const v=$('#reader iframe');if(v&&current&&(wide()||reading)&&v.dataset.v===ytId(current.link))return;/* don't restart a playing video */$('#reader').innerHTML=readerHTML();$('#reader').style.setProperty('--fs',prefs.size+'px');const b=$('#rbody');if(b)b.scrollTop=0}
 function renderHomeBits(){const u=$('#upd');if(u)u.textContent=feeds.length+' · '+updatedText();const b=$('.rb[data-act=refresh]');if(b)b.classList.toggle('busy',busy)}
 function applyPrefs(){const a=ACCENTS[prefs.accent]||ACCENTS.sage,s=document.documentElement.style;
  renderCats();s.setProperty('--a',a.a);s.setProperty('--ai',a.ai);s.setProperty('--bg1',a.bg1);s.setProperty('--bg2',a.bg2);document.querySelector('meta[name=theme-color]').content=a.bg2}
@@ -747,7 +750,7 @@ function renderSheet(){
  <p class="note">The backup holds your feeds, saved stories, read list, blocked words and cat settings. Use it to move Kiosk to a new link or a new phone.</p>
  <h3>Reading</h3><div class="row"><button class="ghost" data-act="readall">Mark everything read</button><button class="ghost" data-act="unsaveall">Clear saved</button></div>
  <p class="note" style="margin-top:22px">Feeds come from Kiosk’s own GitHub copies or straight from the news site. A public relay service is only used as a last resort, when neither answers. Everything you save stays on this phone.</p>
- <p class="note">Kiosk version 15 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
+ <p class="note">Kiosk version 16 · ${cacheIdx&&Object.keys(cacheIdx).length?Object.keys(cacheIdx).length+' feeds ready from GitHub':'GitHub feed copies not found'}</p>`;
 }
 let firstRunOpen=false;
 function openModal(focusAdd){renderSheet();$('#modal').classList.add('open');history.pushState({v:view,r:reading,m:true},'');setTimeout(()=>(focusAdd?$('#furl'):$('#sheet button')).focus(),50)}
