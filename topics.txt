@@ -1,3 +1,32 @@
 # My Kiosk topics: one per line, for example a word or a short phrase.
 # Lines starting with # are ignored. This file is public.
 # Add your topics below this line.
+cute cats
+foldable phones
+jensan huang 
+reddit
+fraiser
+99 day fiance
+TLC
+Supreme Court 
+MAGA
+Feminest 
+Trump
+Elon Musk 
+Youtube 
+privacy law 
+Ai data 
+online security 
+AI
+war
+palestine
+isreal
+ecomnomy
+inflation
+employment 
+what to do next 
+future 
+decisions 
+future decisions 
+technology 
+new tech 
