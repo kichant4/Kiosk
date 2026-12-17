@@ -25,7 +25,7 @@ jobs:
       - name: Fetch the news feeds
         run: |
           python3 - <<'PY'
-          import json, os, re, time, urllib.request
+          import json, os, re, time, urllib.parse, urllib.request
           from concurrent.futures import ThreadPoolExecutor
           html = open('kiosk.js', encoding='utf-8').read()
           block = html[html.index('const TOPICS='):html.index('const DEFAULT_TOPICS')]
@@ -33,6 +33,16 @@ jobs:
           if os.path.exists('feeds.txt'):
               urls |= {l.strip() for l in open('feeds.txt') if l.strip().startswith('http')}
           os.makedirs('feeds', exist_ok=True)
+          mine = []
+          if os.path.exists('topics.txt'):
+              for line in open('topics.txt', encoding='utf-8-sig'):
+                  t = line.strip()[:80]
+                  if t and not t.startswith('#'):
+                      u = 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + urllib.parse.quote(t, safe='')
+                      mine.append({'title': t, 'url': u})
+          mine = mine[:20]
+          urls |= {m['url'] for m in mine}
+          json.dump(mine, open('feeds/topics.json', 'w'))
           def slug(u):
               return re.sub(r'[^A-Za-z0-9]+', '_', u).strip('_')[:150] + '.txt'
           def get(u):
