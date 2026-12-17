@@ -40,7 +40,7 @@ jobs:
                   if t and not t.startswith('#'):
                       u = 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + urllib.parse.quote(t, safe='')
                       mine.append({'title': t, 'url': u})
-          mine = mine[:20]
+          mine = mine[:40]
           urls |= {m['url'] for m in mine}
           json.dump(mine, open('feeds/topics.json', 'w'))
           def slug(u):
