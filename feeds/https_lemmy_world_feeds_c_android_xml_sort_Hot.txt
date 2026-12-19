@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>Lemmy.World - android</title><link>https://lemmy.world/c/android</link><description>&lt;h2&gt;DROID DOES&lt;/h2&gt;
+&lt;p&gt;Welcome to the Android community on Lemmy. Here you can participate in amazing discussions and events relating to all things Android.&lt;/p&gt;
+&lt;p&gt;The rules for posting and commenting, besides &lt;a href=&quot;https://mastodon.world/about&quot; rel=&quot;nofollow&quot;&gt;the rules defined here for lemmy.world&lt;/a&gt;, are as follows:&lt;/p&gt;
+&lt;h2&gt;Rules&lt;/h2&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;1. All posts must be relevant to Android devices/operating system.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;2. Posts cannot be illegal or NSFW material.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;3. No spam, self promotion, or upvote farming. Sources engaging in these behavior will be added to &lt;a href=&quot;https://lemmy.world/post/2070273&quot; rel=&quot;nofollow&quot;&gt;the Blacklist&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;4. Non-&lt;a href=&quot;https://lemmy.world/post/2070887&quot; rel=&quot;nofollow&quot;&gt;whitelisted&lt;/a&gt; bots will be banned.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;5. Engage respectfully: Harassment, flamebaiting, bad faith engagement, or agenda posting will result in your posts being removed. Excessive violations will result in temporary or permanent ban, depending on severity.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;6. Memes are not allowed to be posts, but are allowed in the comments.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;7. Posts from clickbait sources are heavily discouraged. Please de-clickbait titles if it needs to be submitted.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;8. Submission statements of any length composed of your own thoughts inside the post text field are mandatory for any microblog posts, and are optional but recommended for article/image/video posts.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;Community Resources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://lemmy.world/post/4846313&quot; rel=&quot;nofollow&quot;&gt;Buying Guide: Low End&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://lemmy.world/post/4021671&quot; rel=&quot;nofollow&quot;&gt;Buying Guide: Midrange&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://lemmy.world/post/5720634&quot; rel=&quot;nofollow&quot;&gt;Buying Guide: High End&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+</description><item><title>Niche but cool: Android 16 ROM for Surface Duo</title><link>https://lemmy.world/post/55918933</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/subtex">subtex</a> to <a href="https://lemmy.world/c/android">android</a><br>4 points | <a href="https://lemmy.world/post/55918933">0 comments</a><br><a href="https://github.com/Archfx/duo-de">https://github.com/Archfx/duo-de</a><p>I know that only all 8 of us in the world who actually bought a Surface Duo years ago will care about this but it’s neat nonetheless.</p>
+<p>There’s a ROM for flashing android 16 on Surface Duo devices (supports both 1 and 2).</p>
+<p>My Duo had been collecting dust for a while but I pulled it out and flashed this just to see. And it’s actually pretty well done!</p>
+<p>My Duo isn’t ever going to be a daily driver, but I do like using it as my bed web browsing device.</p>
+<p>If anyone out there had a Duo laying around and wants a weekend project, this one is good.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55918933</comments><enclosure url="https://github.com/Archfx/duo-de" length="0" type="text/html; charset=utf-8"/><guid>https://lemmy.world/post/55918933</guid><pubDate>Sat, 19 Dec 2026 18:05:11 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/2a4e066b-5529-4a01-9541-814208090158.png"></media:content><dc:creator>https://lemmy.world/u/subtex</dc:creator></item><item><title>anyone here used a red magic device</title><link>https://lemmy.world/post/55912725</link><description><![CDATA[submitted by <a href="https://lemmy.zip/u/Revan">Revan</a> to <a href="https://lemmy.world/c/android">android</a><br>10 points | <a href="https://lemmy.world/post/55912725">7 comments</a><p>Hey all! As the title says just wondering if anyone has experience with redmahic devices, I prefer android and I really want something similar to the iPad mini so I was looking at the astra 2, thank you!</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55912725</comments><guid>https://lemmy.world/post/55912725</guid><pubDate>Sat, 19 Dec 2026 14:40:30 +0000</pubDate><dc:creator>https://lemmy.zip/u/Revan</dc:creator></item><item><title>Lawnchair says Google permanently blocked access to the Google Launcher &quot;feed&quot;</title><link>https://lemmy.world/post/55843992</link><description><![CDATA[submitted by <a href="https://piefed.social/u/artyom">artyom</a> to <a href="https://lemmy.world/c/android">android</a><br>551 points | <a href="https://lemmy.world/post/55843992">110 comments</a><br><a href="https://media.piefed.social/posts/hv/RX/hvRXr6EJ1fomLEf.png"><img src="https://media.piefed.social/posts/hv/RX/hvRXr6EJ1fomLEf.png"/></a><p>Shouldn’t really be surprised. Google clearly regrets ever creating an “open” ecosystem. We’re all probably better off for it.</p>
+<p>E: just realized they’re on the Fedi</p>
+<p><a href="https://mastodon.social/@lawnchairapp/117797839745835028">mastodon.social/@lawnchairapp/117797839745835028</a></p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55843992</comments><enclosure url="https://media.piefed.social/posts/hv/RX/hvRXr6EJ1fomLEf.png" length="0" type="image/png"/><guid>https://lemmy.world/post/55843992</guid><pubDate>Fri, 18 Dec 2026 02:19:41 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/5b0442f6-24db-4966-85d4-8fe8e2720d18.png"></media:content><dc:creator>https://piefed.social/u/artyom</dc:creator></item><item><title>Try Linux on Android - Termux XFCE Installation (for beginners)</title><link>https://lemmy.world/post/55847295</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/flossdroid">flossdroid</a> to <a href="https://lemmy.world/c/android">android</a><br>24 points | <a href="https://lemmy.world/post/55847295">0 comments</a><br><a href="https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png"><img src="https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png"/></a><p>cross-posted from:  <a href="https://lemmy.world/post/55846844">lemmy.world/post/55846844</a></p>
+<blockquote>
+<p>Install Termux &amp; X11 from Github or F-Droid</p>
+<p><img src="https://lemmy.world/pictrs/image/3d006046-8fc3-45e3-9096-14ffccfb43a4.png" alt="" /></p>
+<p>Recommended Requirements</p>
+<table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RAM</td>
+<td>4GB</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>3GB</td>
+</tr>
+<tr>
+<td>Internet Data</td>
+<td>450MB</td>
+</tr>
+</tbody>
+</table>
+<p>APK</p>
+<ul>
+<li>Termux: <a href="https://github.com/termux/termux-app">github.com/termux/termux-app</a></li>
+<li>Termux X11: <a href="https://github.com/termux/termux-x11">github.com/termux/termux-x11</a></li>
+</ul>
+<p>Permissions</p>
+<ul>
+<li>Notification: important to edit preferences and to stop the app</li>
+<li>Storage: necessary to read-write files</li>
+</ul>
+<p>Installation</p>
+<p><img src="https://lemmy.world/pictrs/image/0c66551a-c8ae-4752-9402-679e61ef2e59.png" alt="" /></p>
+<p><img src="https://lemmy.world/pictrs/image/f957b9ec-a55e-4562-858f-0f3fa45c98c7.png" alt="" /></p>
+<ol>
+<li>
+<p>Open Termux, then allow storage access:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">termux-setup-storage
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/40623d82-ef57-43ab-a18a-859bdf18206f.png" alt="" /></p>
+<p><img src="https://lemmy.world/pictrs/image/db220ff3-09d8-4241-80f9-674c68e8dbce.png" alt="" /></p>
+<p><img src="https://lemmy.world/pictrs/image/2cb3a153-8d4e-41ab-8320-32f40e105aee.png" alt="" /></p>
+<ol start="2">
+<li>
+<p>Change repository:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">termux-change-repo
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/3f0d448b-b490-4e64-a85e-b72091d1095e.png" alt="" /></p>
+<ol start="3">
+<li>
+<p>Update &amp; Upgrade:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">pkg update -y &amp;&amp; pkg upgrade -y
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/9c7ff46d-21cd-4ec3-963c-b42f8e03cdc7.png" alt="" /></p>
+<ol start="4">
+<li>
+<p>Hide welcome message:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">touch ~/.hushlogin
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/e102f710-edb8-418d-b345-880d243a1a4b.png" alt="" /></p>
+<ol start="5">
+<li>
+<p>Add repositories:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">pkg in tur-repo x11-repo &amp;&amp; pkg in termux-x11-nightly
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/57a491d4-9460-448b-ac92-c98b39a0fa8a.png" alt="" /></p>
+<ol start="6">
+<li>
+<p>Install the essentials:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">pkg in xfce4 ffmpeg ffmpegthumbnailer mousepad ristretto neofetch firefox vlc-qt xfce4-whiskermenu-plugin
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/ef5c1cfa-545a-4308-869b-8590f0074276.png" alt="" /></p>
+<ol start="7">
+<li>
+<p>Start the desktop:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">termux-x11 :0 -xstartup &quot;dbus-launch --exit-with-session xfce4-session&quot;
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/e265f7c7-5c9b-4d3a-8065-542056d820c3.png" alt="" /></p>
+<ol start="8">
+<li>Open Termux X11</li>
+</ol>
+<p>Enjoy Linux!</p>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55847295</comments><enclosure url="https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png" length="0" type="image/png"/><guid>https://lemmy.world/post/55847295</guid><pubDate>Fri, 18 Dec 2026 04:35:44 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/986a023a-60e4-4b08-8203-54e486e6ed8d.png"></media:content><dc:creator>https://lemmy.world/u/flossdroid</dc:creator></item><item><title>The Own Your Phone Initiative seeks to ban Google Play Integrity in the EU</title><link>https://lemmy.world/post/55788257</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/Zak">Zak</a> to <a href="https://lemmy.world/c/android">android</a><br>422 points | <a href="https://lemmy.world/post/55788257">22 comments</a><br><a href="https://www.ownyourphone.org/">https://www.ownyourphone.org/</a>]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55788257</comments><enclosure url="https://www.ownyourphone.org/" length="0" type="text/html; charset=utf-8"/><guid>https://lemmy.world/post/55788257</guid><pubDate>Wed, 16 Dec 2026 22:11:57 +0000</pubDate><dc:creator>https://lemmy.world/u/Zak</dc:creator></item><item><title>Which lemmy client do you use on android?</title><link>https://lemmy.world/post/55807623</link><description><![CDATA[submitted by <a href="https://lemmy.zip/u/karthik">karthik</a> to <a href="https://lemmy.world/c/android">android</a><br>59 points | <a href="https://lemmy.world/post/55807623">83 comments</a>]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55807623</comments><guid>https://lemmy.world/post/55807623</guid><pubDate>Thu, 17 Dec 2026 09:31:18 +0000</pubDate><dc:creator>https://lemmy.zip/u/karthik</dc:creator></item><item><title>It took 15 hours for GrapheneOS to begin harassing a brand new European initiative aimed at restoring device ownership.</title><link>https://lemmy.world/post/55846736</link><description><![CDATA[submitted by <a href="https://piefed.social/u/artyom">artyom</a> to <a href="https://lemmy.world/c/android">android</a><br>-16 points | <a href="https://lemmy.world/post/55846736">35 comments</a><br><a href="https://grapheneos.social/@GrapheneOS/117798671651417035">https://grapheneos.social/@GrapheneOS/117798671651417035</a><blockquote>
+<p>@ownyourphone@mastodon.social This site is spreading inaccurate information about security. It wrongly claims end-of-life devices with LineageOS are secure and safe to use. Those devices lack updates to the firmware, kernel, kernel drivers, userspace drivers, HALs and other components. LineageOS also doesn’t keep up with standard security updates or protections on any device. We won’t support an initiative which is misleading users and governments about security in a very harmful way.</p>
+</blockquote>
+<p>FYI security is not a binary concept, and Lineage is ~100x more secure than a fucking abandoned operating system. Everyone doesn’t have to adhere to GOS’s obscene security standards, but they seem intent on demanding it.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55846736</comments><enclosure url="https://grapheneos.social/@GrapheneOS/117798671651417035" length="0" type="text/html; charset=utf-8"/><guid>https://lemmy.world/post/55846736</guid><pubDate>Fri, 18 Dec 2026 04:20:10 +0000</pubDate><dc:creator>https://piefed.social/u/artyom</dc:creator></item><item><title>FOSS Android OS</title><link>https://lemmy.world/post/55605257</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/flossdroid">flossdroid</a> to <a href="https://lemmy.world/c/android">android</a><br>133 points | <a href="https://lemmy.world/post/55605257">20 comments</a><br><a href="https://lemmy.world/pictrs/image/d9efcc64-edf6-4f5f-a1c7-c7deb9af691b.png"><img src="https://lemmy.world/pictrs/image/d9efcc64-edf6-4f5f-a1c7-c7deb9af691b.png"/></a><p>cross-posted from:  <a href="https://lemmy.world/post/55605127">lemmy.world/post/55605127</a></p>
+<blockquote>
+<p><img src="https://lemmy.world/pictrs/image/a0d02ecb-177b-4a7a-b5f9-a92ba16f7d26.png" alt="" /></p>
+<p>1 ) LineageOS - Open-source AOSP-based OS and successor to CyanogenMod, supporting 400+ devices across 35+ brands. Focus: Reducing e-waste by extending the life of older phones with continued security updates. <a href="https://lineageos.org/">lineageos.org</a></p>
+<p><img src="https://lemmy.world/pictrs/image/b5fb29b5-9342-401e-a019-3eda0841eb24.png" alt="" /></p>
+<p>2 ) GrapheneOS - Privacy and security-focused mobile OS with Android app compatibility, developed as a non-profit open-source project. Focus: Maximum security hardening (exploit mitigations, hardened allocator, verified boot). <a href="https://grapheneos.org/">grapheneos.org</a></p>
+<p><img src="https://lemmy.world/pictrs/image/9c50cffd-cfec-49d3-b07f-a6da19d0880f.png" alt="" /></p>
+<p>3 ) /e/OS - Complete “deGoogled” mobile ecosystem paired with privacy-enabled apps and online services (cloud, mail, search). Focus: Privacy / de-Googling with full app compatibility via microG. <a href="https://e.foundation/e-os/">e.foundation/e-os/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/f334c89d-aea0-4d3c-bccc-54bf8c39ac9c.png" alt="" /></p>
+<p>4 ) crDroid - Highly customized Android ROM based on LineageOS, emphasizing fast system performance, reliability, and deep user customization. Focus: Performance &amp; customization. <a href="https://crdroid.net/">crdroid.net</a></p>
+<p><img src="https://lemmy.world/pictrs/image/9c15bafe-a263-4fbc-87f2-1316f2ad2336.png" alt="" /></p>
+<p>5 ) CalyxOS - Android mobile OS that puts privacy and security into the hands of everyday users, with automatic updates and proactive security recommendations. Focus: Privacy with everyday usability (tracker-blocking browser, optional microG, relockable bootloader). <a href="https://calyxos.org/">calyxos.org</a></p>
+<p><img src="https://lemmy.world/pictrs/image/2e81cd62-bdbc-4dab-a2d6-31879f7c6bf9.png" alt="" /></p>
+<p>6 ) iodéOS - Android-based OS by French company iodé, forked from LineageOS, with a built-in system-level blocker for ads, trackers, and telemetry. Focus: Privacy / tracker blocking at the network level. <a href="https://iode.tech/">iode.tech</a></p>
+<p><img src="https://lemmy.world/pictrs/image/801980d6-8e2d-499e-a92d-0c59c2436af6.png" alt="" /></p>
+<p>7 ) BlissOS - Open-source Android OS for x86/x86_64 PCs, laptops, and Chromebooks, with desktop-oriented UI (taskbar, start menu) and expanded device support. Focus: Reducing e-waste by reviving old PC hardware. <a href="https://blissos.org/">blissos.org</a></p>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55605257</comments><enclosure url="https://lemmy.world/pictrs/image/d9efcc64-edf6-4f5f-a1c7-c7deb9af691b.png" length="0" type="image/png"/><guid>https://lemmy.world/post/55605257</guid><pubDate>Sun, 13 Dec 2026 06:44:15 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/4d866976-62c8-46c5-9e06-2dc2a7e60ef0.png"></media:content><dc:creator>https://lemmy.world/u/flossdroid</dc:creator></item><item><title>is it possible to temp root this phone?</title><link>https://lemmy.world/post/55665638</link><description><![CDATA[submitted by <a href="https://lemmy.ml/u/Fine_City2781">Fine_City2781</a> to <a href="https://lemmy.world/c/android">android</a><br>12 points | <a href="https://lemmy.world/post/55665638">15 comments</a><br><a href="https://lemmy.ml/pictrs/image/6edc065d-11eb-4d8c-a266-739244a10157.jpeg"><img src="https://lemmy.ml/pictrs/image/6edc065d-11eb-4d8c-a266-739244a10157.jpeg"/></a><p>This is begonia (Redmi note 8 pro). I have photos in it, so I don’t want to open bootloader lock.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55665638</comments><enclosure url="https://lemmy.ml/pictrs/image/6edc065d-11eb-4d8c-a266-739244a10157.jpeg" length="0" type="image/jpeg"/><guid>https://lemmy.world/post/55665638</guid><pubDate>Mon, 14 Dec 2026 13:32:38 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/3b437563-b998-44a3-a690-5347508b2342.jpeg"></media:content><dc:creator>https://lemmy.ml/u/Fine_City2781</dc:creator></item><item><title>Canta doesn&apos;t remove Mi Video</title><link>https://lemmy.world/post/55722990</link><description><![CDATA[submitted by <a href="https://lemmy.ml/u/Fine_City2781">Fine_City2781</a> to <a href="https://lemmy.world/c/android">android</a><br>3 points | <a href="https://lemmy.world/post/55722990">2 comments</a><br><a href="https://lemmy.ml/pictrs/image/5d5908af-68c1-461b-81fc-2bebdfa7565c.jpeg"><img src="https://lemmy.ml/pictrs/image/5d5908af-68c1-461b-81fc-2bebdfa7565c.jpeg"/></a><p>I remove Mi Video from canta. It says it’s successfully removed. But I can open Mi Video and when I reopen canta and search Mi Video, it says it’s not removed. I can remove it again</p>
+<p><img src="https://lemmy.ml/pictrs/image/924d606a-507b-4d7d-8738-3815e4daaaaf.jpeg" alt="" /></p>
+<p><img src="https://lemmy.ml/pictrs/image/d3a58950-919d-4df3-ad90-970edaefd47a.jpeg" alt="" /></p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55722990</comments><enclosure url="https://lemmy.ml/pictrs/image/5d5908af-68c1-461b-81fc-2bebdfa7565c.jpeg" length="0" type="image/jpeg"/><guid>https://lemmy.world/post/55722990</guid><pubDate>Tue, 15 Dec 2026 17:00:42 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/066d093d-7440-4e9f-b06c-d1a0de351f67.jpeg"></media:content><dc:creator>https://lemmy.ml/u/Fine_City2781</dc:creator></item><item><title>I hate the new emojis. How can I get the old ones back?</title><link>https://lemmy.world/post/55565646</link><description><![CDATA[submitted by <a href="https://feddit.org/u/helix">helix</a> to <a href="https://lemmy.world/c/android">android</a><br>35 points | <a href="https://lemmy.world/post/55565646">13 comments</a><p>My GrapheneOS auto updated to Android 17.</p>
+<p>Everything is round. Everything has kilometers of white space around it.</p>
+<p>I think the Google engineers start to become old and have bad vision.</p>
+<p>But the last straw is the uncanny valley skeuomorphic Emojis. The Emojis in question:</p>
+<p><img src="https://feddit.org/pictrs/image/31eb25b0-3c7b-418c-b504-2de0a33315f0.png" alt="screenshot of the first few lines of the emoji picker on an Android 17 smartphone" /></p>
+<p>How do I get the old ones back? There’s no Emoji pack or similar in F-Droid that I could find.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55565646</comments><guid>https://lemmy.world/post/55565646</guid><pubDate>Sat, 12 Dec 2026 10:40:40 +0000</pubDate><dc:creator>https://feddit.org/u/helix</dc:creator></item><item><title>FOSS File Managers for Android</title><link>https://lemmy.world/post/55447731</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/flossdroid">flossdroid</a> to <a href="https://lemmy.world/c/android">android</a><br>110 points | <a href="https://lemmy.world/post/55447731">32 comments</a><br><a href="https://lemmy.world/pictrs/image/0f44a553-e381-4643-bdac-9fb6b23948a8.png"><img src="https://lemmy.world/pictrs/image/0f44a553-e381-4643-bdac-9fb6b23948a8.png"/></a><p>cross-posted from:  <a href="https://lemmy.world/post/55410758">lemmy.world/post/55410758</a></p>
+<blockquote>
+<p><img src="https://lemmy.world/pictrs/image/2dcf4294-e8f2-45e9-8a98-bfa7ecf19618.png" alt="" /></p>
+<ol>
+<li>Material Files - file manager with root/Shizuku support, archives, and FTP/SFTP/SMB/WebDAV NAS. <a href="https://github.com/zhanghai/MaterialFiles">github.com/zhanghai/MaterialFiles</a></li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/2e41e512-c304-45cd-ae3b-0d2afcafb53c.png" alt="" /></p>
+<ol start="2">
+<li>Fossify File Manager - lightweight, ad-free, fully offline file manager. <a href="https://github.com/FossifyOrg/File-Manager">github.com/FossifyOrg/File-Manager</a></li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/945ad8da-ddbe-425d-9c95-05b81100dfee.png" alt="" /></p>
+<ol start="3">
+<li>Prism File Explorer Plus - file manager that includes a text editor with syntax highlighting, batch rename, checksums, and built-in media viewers. <a href="https://github.com/techflyers/Prism-File-Explorer">github.com/techflyers/Prism-File-Explorer</a></li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/e19bcba4-0378-47ec-8d4b-4c0d4c400949.png" alt="" /></p>
+<ol start="4">
+<li>Voyager - file manager with SFTP, FTP, SMB, and WebDAV. supports root/Shizuku, Android TV, 20+ themes, and archive creation/extraction. <a href="https://github.com/AlanHuang99/Voyager">github.com/AlanHuang99/Voyager</a></li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/8787de80-1859-4859-b931-44ef58090fe6.png" alt="" /></p>
+<ol start="5">
+<li>Twig - dual-pane file manager where all storage sources expand in one tree. <a href="https://github.com/dev2ex/twig">github.com/dev2ex/twig</a></li>
+</ol>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55447731</comments><enclosure url="https://lemmy.world/pictrs/image/0f44a553-e381-4643-bdac-9fb6b23948a8.png" length="0" type="image/png"/><guid>https://lemmy.world/post/55447731</guid><pubDate>Wed, 9 Dec 2026 22:31:15 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/957da636-a28a-4571-805d-e0d50d73c1d6.png"></media:content><dc:creator>https://lemmy.world/u/flossdroid</dc:creator></item><item><title>What Android phone should I move to?</title><link>https://lemmy.world/post/55446873</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/Slimness0073">Slimness0073</a> to <a href="https://lemmy.world/c/android">android</a><br>21 points | <a href="https://lemmy.world/post/55446873">44 comments</a><p>I want to switch from iPhone to Android. I’m not sure where to begin, but I’m sure I don’t want a top device anymore. I have a few things that I find important:</p>
+<ul>
+<li>I don’t want a Samsung!</li>
+<li>I don’t want to pay more than €600</li>
+<li>I want at least 256gb storage</li>
+</ul>
+<p>I don’t mind mainstream Chinese devices like Xiaomi, Poco or OnePlus.</p>
+<p>What can you guys suggest to me?</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55446873</comments><guid>https://lemmy.world/post/55446873</guid><pubDate>Wed, 9 Dec 2026 22:20:20 +0000</pubDate><dc:creator>https://lemmy.world/u/Slimness0073</dc:creator></item><item><title>Web Browsers on Google Pixels</title><link>https://lemmy.world/post/55387965</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/atmur">atmur</a> to <a href="https://lemmy.world/c/android">android</a><br>37 points | <a href="https://lemmy.world/post/55387965">44 comments</a><p>This post is half rant and half asking for opinions. This topic has been beaten to death on every other forum out there, but I value the average Lemmy user’s opinion slightly more than a Reddit user’s opinion. Plus it’s a fun discussion.</p>
+<p>I’ve been using GrapheneOS for years now, love it, it’s great. The only problem I have consistently faced is the state of web browsers on Android. I feel like I switch web browsers every month or two as I keep hitting my limit of irritation with one after another.</p>
+<p><strong>Firefox, IronFox, Fennec, etc</strong></p>
+<p>I already use Firefox and LibreWolf on desktop, I’d love to just use them on mobile, but Gecko browsers are just dogs on Android. They’re slow, buggy, and burn through battery. This might be due to the fact that I’m on a Pixel, and Google’s Tensor chips are godawful. I’m pretty sure I could put some sand in a hydraulic press and end up with a faster chip than what’s in this phone.</p>
+<p>All I want is a basic, efficient web browser with ad block. Background playback is a nice bonus.</p>
+<p><strong>Chrome, Opera, Edge, etc</strong></p>
+<p>No.</p>
+<p><strong>Cromite, Bromite, Titanium, Bare</strong></p>
+<p>Great in theory, but Bromite and Cromite are already dead, and while Titanium seems to be chugging along right now, it’s a tiny team that could lose interest at any time. Bare is another similar option that’s been recommended so often in Reddit comments that I suspect it’s astroturfing.</p>
+<p><strong>Vanadium</strong></p>
+<p>The internet isn’t usable without ad block. If/when they implement a better ad blocking solution, I’d love to come back to this.</p>
+<p><strong>Brave</strong></p>
+<p>Ugghhhhh</p>
+<p>I’ve come back to Brave several times. Good ad block,  good performance, recommended by Privacy Guides… But it’s insanely bloated and everything about this company gives me the ick. I really don’t want to use Brave.</p>
+<p><strong>Vivaldi</strong></p>
+<p>Has a couple closed source components, otherwise it checks every box…</p>
+<p>I guess I’m using Vivaldi? I don’t love that parts of it are closed, but unlike Brave they haven’t had major controversies (that I’m aware of). It feels like this is the wrong conclusion but I don’t see a better option.</p>
+<p>What do you all use? Are you happy with it?</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55387965</comments><guid>https://lemmy.world/post/55387965</guid><pubDate>Tue, 8 Dec 2026 20:50:18 +0000</pubDate><dc:creator>https://lemmy.world/u/atmur</dc:creator></item><item><title>Suggestions for a good looking, rugged, Men&apos;s smart watch?</title><link>https://lemmy.world/post/55370705</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/MedicPigBabySaver">MedicPigBabySaver</a> to <a href="https://lemmy.world/c/android">android</a><br>4 points | <a href="https://lemmy.world/post/55370705">3 comments</a><p>Howdy folks!</p>
+<p>I don’t need anything fancy. Texts and alerts when walking away from phone. That option has saved me from leaving phone in my work truck.</p>
+<p>Obviously Android. My Gear3 finally quit. I have a G2 that I had gotten for free a couple years ago. But, it’s too plain and seems delicate.</p>
+<p>Thx for any input.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55370705</comments><guid>https://lemmy.world/post/55370705</guid><pubDate>Tue, 8 Dec 2026 14:59:45 +0000</pubDate><dc:creator>https://lemmy.world/u/MedicPigBabySaver</dc:creator></item><item><title>Any email client suggestion with UI like outlook?</title><link>https://lemmy.world/post/55024933</link><description><![CDATA[submitted by <a href="https://programming.dev/u/alexdeathway">alexdeathway</a> to <a href="https://lemmy.world/c/android">android</a><br>11 points | <a href="https://lemmy.world/post/55024933">1 comments</a>]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55024933</comments><guid>https://lemmy.world/post/55024933</guid><pubDate>Mon, 30 Nov 2026 07:31:46 +0000</pubDate><dc:creator>https://programming.dev/u/alexdeathway</dc:creator></item><item><title>How many of you are actually switching away from android due to the upcoming &quot;sideloading&quot; restrictions? If not, how would your relation to android change?</title><link>https://lemmy.world/post/54948846</link><description><![CDATA[submitted by <a href="https://piefed.ca/u/WongKaKui">WongKaKui</a> to <a href="https://lemmy.world/c/android">android</a><br>213 points | <a href="https://lemmy.world/post/54948846">195 comments</a><p>Using of the term “sideloading” for purposes of simplicity of wording, not intended to endose corporate framing on non-official installs</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/54948846</comments><guid>https://lemmy.world/post/54948846</guid><pubDate>Sat, 28 Nov 2026 11:02:08 +0000</pubDate><dc:creator>https://piefed.ca/u/WongKaKui</dc:creator></item><item><title>A comparison of the major Android brands in crappiness, by a nerd who has too much time on my hands</title><link>https://lemmy.world/post/54911480</link><description><![CDATA[submitted by <a href="https://retrofed.com/u/scallisto">scallisto</a> to <a href="https://lemmy.world/c/android">android</a><br>62 points | <a href="https://lemmy.world/post/54911480">9 comments</a><p>cross-posted from: <a href="https://retrofed.com/c/android@lemdro.id/p/2529114/a-comparison-of-the-major-android-brands-in-crappiness-by-a-nerd-who-has-too-much-time-o">retrofed.com/…/a-comparison-of-the-major-android-…</a></p>
+<blockquote>
+<p>As a nerd who is (or perhaps was) very much interested in Android phones, it infuriates me that so many brands have leaned very hard in generative AI, closed software, and most have been really lacking in innovation in recent times (no, AI does not count). I used to watch the live streams of phone launches all the time, but now it’s almost all AI gobbledygook.</p>
+<p>This list will be ordered from best to worst <em>in my subjective opinion</em>, primarily focusing on how much crap they are shoving in, the ability to run custom firmware, and a bit about the actually cool things they do or have done in the recent past. I’ll also have flags for where they are based (though all are manufactured in China 🇨🇳, with chips from Taiwan 🇹🇼 and maybe South Korea 🇰🇷 if you are unlucky enough to get an Exynos)</p>
+<p><strong>Fairphone</strong> 🇳🇱: the GOAT, their devices have unlockable bootloaders, microSD expansion, and excellent custom ROM support. They can also run mobile Linux, and there has been a push to make Nura daily-drivable for the 5. There is also (mostly AI-assisted, but still amazing) Linux development for the 6.</p>
+<p>I believe they are one of the last phone brands to <em>almost</em> never mention AI in their release videos/livestreams (I think they have discussed it in one, but it was mostly in opposition to the idea), so they are the only new phone announcements that I directly follow :P. Incredibly repairable devices, supporting sustainable and ethical production and mining! My main complaint with them is the lack of a headphone jack, but at least they offer earbuds with replaceable batteries.</p>
+<p>Another downside is that, unless you live in the Europe, it is not super available. The Fairphone 6+ is available in the United States though, but no luck if you live in Canada or somewhere else.</p>
+<p><strong>Sony Xperia</strong> 🇯🇵: One of the last brands to retain the beloved headphone jack!</p>
+<p>Their devices also have no notch/cutout, proper stereo speakers, and microSD expansion too. They also have decent custom ROM support, and they simply look pretty unique too! They have a shutter button on all their devices, and Sony did it first (and arguably better than Apple, being a lot less finicky).</p>
+<p>They have devices in additional sizes and price ranges compared to the Fairphone, from the compact 10 series to the larger and more expensive 1 series. Naming scheme is a bit silly, Sony can’t name anything other than a console. The 1 V and older have the beautiful, but battery draining, 4K display, while the VI onwards switched to a 1080p one with massive battery gains.</p>
+<p>Sony is another brand with minimal bloat and AI crap in their software for the most part, though they have advertised AI processing for their cameras, and their newest 1 VIII apparently has an assistant that helps with composition? Don’t like it, go for an older device if you can (will save you a lot of money too! The 1 series is expensive!)</p>
+<p>In the future, I would like to get an Xperia 10 VIII (plastic fantastic!) once it has good custom ROM support and goes down in price. The older 10 VII is literally the exact same device but with a slightly dimmer display, but I really like the lilac colour on the VIII :&gt;</p>
+<p><strong>Motorola</strong> 🇺🇲 (owned by Lenovo 🇨🇳): Their stock OS is pretty bloated with AI crap as well on their newer devices, but they have a LOT of devices and are very accessible to most people.</p>
+<p>They generally have good custom ROM support too, and their future devices will support GrapheneOS! Many of their devices retain the headphone jack too, as well as microSD expansion. Nura, a distribution of mobile Linux, is also working on supporting the Moto Edge 30 towards a daily drivable state, so that is very exciting too!</p>
+<p>This is the main strength of Moto phones, at least to me, a bit like how Anbernic retro handhelds become excellent value once you install one of the many custom firmwares.</p>
+<p><strong>Pixel</strong> 🇺🇲: They do not perform well for the price, they have awful battery life, and their cameras aren’t even that good compared to the competition. Plus, there is sooo much AI crap with <s>Assistant</s> <s>Bard</s> <s>Google Gemini</s> Gemini Intelligence that is literally everywhere. So why are Pixels so high up then?</p>
+<p>Custom ROM support. Their devices (except the 11, avoid those, their only unique feature is the stupid Gemini light that somehow ruins the sought after notification light. Why did they do it like this???) have very good custom ROM support, and GrapheneOS works on them too.</p>
+<p>They are nice devices once you have GrapheneOS (or another custom ROM) installed, awful stock. Just because the preinstalled apps and services are all the Google ones doesn’t make any less bloaty!!</p>
+<p><em>throwing some of the more niche devices here</em></p>
+<p><strong>Volla</strong> 🇩🇪: They make sleek devices that supports custom ROMs well, and they can also run Ubuntu Touch. They are pretty expensive though, and if you want a Linux phone there are better options <em>in my opinion</em></p>
+<p><strong>Shiftphone</strong> 🇩🇪: Similar to Fairphone where they emphasise repairability and sustainability, and their devices share the same universal battery pack. Their newest device uses the same SoC as the Fairphone 5 (and priced quite a bit more) and has poor battery life too, and they do not have nearly the same kind of custom OS support. They do have hardware killswitches, which is pretty neat, but apart from that there isn’t much of a reason to go for this over a Fairphone.</p>
+<p><strong>Redmagic</strong> 🇨🇳: Gaming phones that perform very well, good battery life, everything else is pretty terrible. If you’re a mobile gaming enthusiast, it is a fun option, but not much other reason to get one of these. Like the other Chinese brands, the software is bloaty and lots of spyware is preinstalled.</p>
+<p>They do really interesting stuff too, like putting a tiny fan, removing the camera bump entirely (albeit with ass camera quality in exchange),</p>
+<p><em>land of the horrible below…</em></p>
+<p><strong>Nothing</strong> 🇬🇧: They make some awesome looking phones that are unique, however, they have leaned very heavily into AI and vibe coding. Recent Nothing phones also have fewer custom ROM options, and the fun designs also mean they are a bit less repairable. Not to mention the whole mess where they advertised photos taken with a DSLR as from their own phones.</p>
+<p>If you want a Nothing phone, I would highly recommend for you to get a used Phone 1 or 2, maybe the 2a. Those have decent custom ROM support and are still fantastic looking devices, especially if you can snag the community edition of the 2a.</p>
+<p><strong>Xiaomi</strong> 🇨🇳: They produce a vast number of devices that are usually very good in terms of value as well. Their HyperOS is very bloated, but you can fix some of that with ADB. They are genuinely pretty innovative, they make cool stuff that is different, and camera quality is excellent. Lots of spyware and adware though, so it is still ranked low because of this.</p>
+<p>Some of their older devices have decent custom OS support, but none of their newer devices do. Their devices generally use Snapdragon chips, though some lower end models end up with Mediatek or others, and they have that China-only device with the custom Xring chip.</p>
+<p>Another reason why Xiaomi is ranked higher than the other two “big three” Chinese Android brands is the fact that they produced lots of tech besides phones. Tablets, smartwatches, smart home stuff, TVs, and even EVs that are usually good value and generally well loved by lots of people.</p>
+<p><strong>Vivo</strong> 🇨🇳: Camera quality is usually on par or a bit better than Xiaomi’s, they are very similar in terms of the amount of crap and spyware that is preinstalled on your device. Lots of weird AI stuff too that I am not a fan of, but they can be disabled.</p>
+<p>I am currently using a Vivo device, and I very much love and hate it. Awesome camera quality, iffy stock software experience (better than Xiaomi, but that’s a low bar), amazing battery life, weird restrictions that annoy me greatly (cannot use an alternative SMS app, but using an alternative launcher, browser, app stores, etc. is ok for some reason? I rarely use SMS anyways, so it’s a small annoyance. There is also a pop up whenever you install an app from F-Droid for fake “security checks” that always fail, it’s stupid but tolerable)</p>
+<p>If you love phone photography, Vivo is definitely very good, but if you have a dedicated camera, it’s better to get a different device with a better overall experience. Vivo is also not as ubiquitous as Xiaomi, especially outside of Asia.</p>
+<p>Something of note, I believe Vivo kills background apps less aggressively than either Xiaomi or Oppo.</p>
+<p><strong>Oppo</strong> 🇨🇳: Generally good value devices with excellent cameras and battery life, but god damn do they parade around AI. The few livestreams I tried to check out were all talking about AI this, AI that, it is insanity. From just the press releases, Oppo is worse than Xiaomi and Vivo in this respect. Again, very bloated software that isn’t nice to use.</p>
+<p>As for OnePlus, they are on a similar level <em>now</em>, with bloated software, but they ya support for LineageOS! If you want to try out Nura, the OP6 (not the 16, the <em>6</em>) is amazing with great support, as is the OP6T. It’s not daily drivable for most people, but it’s certainly a lot of fun, and the chip + build quality + the OLED screen especially still holds up!</p>
+<p><strong>Samsung</strong> 🇰🇷: Like the Chinese brands, they have very poor software experience that is bloaty out of the box, with lots of generative AI “features” that nobody asked for. They have a very wide range of devices, like Xiaomi, but unlike Xiaomi, they are all boring and often times poor value.</p>
+<p>Their midrangers and budget devices do not have brilliant cameras, they are not gaming champs, and they don’t do anything unique. Why would they? Samsung has a huge share of the market, so they don’t have to innovate as much. They generally have poor custom ROM support as well, and they also have lots of preinstalled crap, and lots of their devices turned out to have Israeli spyware.</p>
+<p>They make other stuff too, like Xiaomi, but most of those aren’t as good value. Avoid their TVs, like LG’s, they are full of spyware (no, disconnecting it to the internet does not solve it! They record data in the background and send it off should the next owner connect to the internet, and apparently smart TVs can also search for public networks to sell of your data). Samsung SSDs and tablets are pretty good though. I have heard the S Pen is very accurate for art folks, but it’s ridiculous that there are so many non-interchangeable variants for their different devices.</p>
+<p><strong>HMD</strong> 🇫🇮: Booted down to the near bottom, again, as I’ve been told that their support is poor and software is buggy. They have locked bootloaders, unfortunately, so no custom ROMs :/.</p>
+<p>I originally ranked them higher because of the Skyline’s reported repairability, but most of their other devices (incl. the Nokia branded ones) are not very repairable with glued in parts. If you want a repairable device, go for Fairphone (or even Shiftphone), and if you want an accessible device price-wise, Motorola is a safer bet in terms of custom ROM support (it is not great stock though). Used Google Pixels could also be a nice alternative with excellent custom ROM support.</p>
+<p><strong>Asus</strong> 🇹🇼: You get the whole lot: awful hardware, limited devices, poor custom ROM support, poor value, terrible cameras, and tons of AI crap too. Plus, the support of Asus is very poor (speaking from experience, I have a laptop from them)</p>
+<p>They make some decent laptops, but their phones are not good at all. There are better options elsewhere.</p>
+<p>Honorary mentions:</p>
+<p>The new Jolla Phone 🇫🇮 looks awesome, is relatively affordable (not often you see that in more niche devices), and it runs SailfishOS (so not Android, but it can run most Android apps!). If you like SailfishOS, it’s a very nice option.</p>
+<p>The Commodore Callback 8020 🇺🇲 has amazing retro vibes with the translucent shell option, fun colourful LEDs, and the proper flip phone form factor. It also has removeable batteries, yay! It runs SailfishOS, but the main drawback is the restriction of social media apps and browsers (so not really as open). I’m not sure what the list of blocked apps are though (messengers like Signal can be used though)</p>
+<p>The Minimal Phone 2 🇺🇲 runs a spin of Android called Minimal OS, which is very keyboard centric. It looks kind if neat, and it is way better than the Clicks Communicator in my opinion (confirmed unlockable bootloader, smaller size, less influencer marketing, more transparency in specifications in general, etc.), but it does use the iPhone-like glass sandwich design with metal rails (better build quality, but glass will crack, while plastic dents). Not my cup of tea, but I know lots of people are interested in something like this! (edit: Also, there is <strong>no microSD slot</strong>, while the Clicks does have one! You probably aren’t going to store lots of files in these sorts of phones, but it’s still a downside!)</p>
+<p>I think that’s it! You have some Indian brands as well as a few other niche options, but I don’t have experience or exposure with any of them.</p>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/54911480</comments><guid>https://lemmy.world/post/54911480</guid><pubDate>Fri, 27 Nov 2026 11:55:04 +0000</pubDate><dc:creator>https://retrofed.com/u/scallisto</dc:creator></item><item><title>Shadow Fight 2 on Android: combat, weapons and progression for new players</title><link>https://lemmy.world/post/54751814</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/apkmuse">apkmuse</a> to <a href="https://lemmy.world/c/android">android</a><br>8 points | <a href="https://lemmy.world/post/54751814">0 comments</a><p>Disclosure: I run the guide site APKMuse. I wrote this post to help new players get started, and I have a longer version of the same guide there: <a href="https://apkmuse.com/shadow-fight-2-mod-apk/" rel="nofollow">Shadow Fight 2 APK</a></p>
+<p>Shadow Fight 2 is a fighting and role-playing game by Nekki, and the latest version is 2.46.0. You play a shadow fighter who moves through a series of fights, tournaments and story stages, learning new moves and collecting better equipment as you go. The game is easy to start but takes time to master, so a little patience in the first few hours makes a big difference.</p>
+<p>Combat basics
+The core of the game is timing and distance. Punches are quick and useful at close range, while kicks reach further and can keep an opponent away from you. Blocking reduces the damage you take, and moving back or rolling away gives you space to recover after a missed attack. Try not to press buttons without a plan, because a missed heavy attack can leave you open. Instead, watch your opponent, wait for them to attack and miss, and then answer with a short combination of your own. Practise the basic punches and kicks first, then add jumps, sweeps and throws once you are comfortable with the rhythm of a fight.</p>
+<p>Weapons and equipment
+Your weapon changes how you fight. A short, fast weapon suits quick attacks, while a longer weapon gives you more reach but is often slower to swing. Try several types before you settle on one, and pay attention to how each one feels in a real fight, not only in the shop description. Armour and helmets can also help you survive longer, and small upgrades to your main weapon are usually a better use of your early resources than buying a new weapon every time one appears. Keep the equipment that matches the way you like to fight, and upgrade it steadily rather than changing your whole set after every loss.</p>
+<p>Bosses
+Boss fights are harder than normal fights, and they reward patience. A boss will often use the same moves in a pattern, so spend the first part of the fight learning when it attacks, when it blocks and when it leaves an opening. Do not try to win with one long combination. Land a few safe hits, move away, and wait for the next opening. If you keep losing to the same boss, go back to earlier fights, earn more rewards, improve your weapon and armour, and return when you are stronger. That is a normal part of the game, not a sign that you are playing it wrong.</p>
+<p>Progression for new players
+Progress in Shadow Fight 2 comes from winning fights, completing stages and taking part in the extra modes the game offers. Focus first on learning the controls and finishing the early stages, then work through tournaments and other fights to earn coins and other rewards. Spend those rewards on upgrades that help your current weapon and armour, and save some for the next stage, because the difficulty rises as you move forward. Play a few fights at a time, learn from each loss, and change one thing at a time, such as your timing, your weapon or your distance, so you can see what is helping. With steady practice, the early bosses become much easier, and you will build a fighter that suits your own style.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/54751814</comments><guid>https://lemmy.world/post/54751814</guid><pubDate>Mon, 23 Nov 2026 11:28:37 +0000</pubDate><dc:creator>https://lemmy.world/u/apkmuse</dc:creator></item><item><title>Samsung DeX Gets a Cleaner Interface and Better Multitasking With One UI 9.5</title><link>https://lemmy.world/post/54736619</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/antiR">antiR</a> to <a href="https://lemmy.world/c/android">android</a><br>49 points | <a href="https://lemmy.world/post/54736619">18 comments</a><br><a href="https://sammyguru.com/one-ui-9-5-samsung-dex-new-ui-multitasking/">https://sammyguru.com/one-ui-9-5-samsung-dex-new-ui-multitasking/</a>]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/54736619</comments><enclosure url="https://sammyguru.com/one-ui-9-5-samsung-dex-new-ui-multitasking/" length="0" type="text/html; charset=utf-8"/><guid>https://lemmy.world/post/54736619</guid><pubDate>Sun, 22 Nov 2026 23:59:12 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/b0fc59e0-9c0b-4b83-9538-858936258657.jpeg"></media:content><dc:creator>https://lemmy.world/u/antiR</dc:creator></item></channel></rss>

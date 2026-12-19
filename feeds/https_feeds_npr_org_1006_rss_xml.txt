@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:npr="https://www.npr.org/rss/" xmlns:nprml="https://api.npr.org/nprml" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>NPR Topics: Business</title>
+    <link>https://www.npr.org/templates/story/story.php?storyId=1006</link>
+    <description>Reporting on the money that flows through our economy, from Wall Street financial firms to Silicon Valley tech giants, small businesses, consumers, employers and workers. Plus podcast episodes of Planet Money and The Indicator.</description>
+    <language>en</language>
+    <copyright>Copyright 2024 NPR - For Personal Use Only</copyright>
+    <generator>Story API Shim 1.2.24</generator>
+    <lastBuildDate>Sat, 19 Dec 2026 14:37:57 -0500</lastBuildDate>
+    <image>
+      <url>https://media.npr.org/images/podcasts/primary/npr_generic_image_300.jpg?s=200</url>
+      <title>NPR Topics: Business</title>
+      <link>https://www.npr.org/sections/business/</link>
+    </image>
+    <item>
+      <title>Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing</title>
+      <description>Nike once soared but has now lost its footing. NPR&apos;s Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.</description>
+      <pubDate>Sat, 19 Dec 2026 07:37:30 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing</link>
+      <guid>https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing</guid>
+      <content:encoded><![CDATA[<p>Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6083869' />]]></content:encoded>
+      <dc:creator>Alina Selyukh</dc:creator>
+    </item>
+    <item>
+      <title>Consumer expert Katie Thomas on what holiday spending says about the economy</title>
+      <description>NPR&apos;s Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.</description>
+      <pubDate>Sat, 19 Dec 2026 07:37:28 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy</link>
+      <guid>https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy</guid>
+      <content:encoded><![CDATA[<p>NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081459' />]]></content:encoded>
+      <dc:creator>Alina Selyukh</dc:creator>
+    </item>
+    <item>
+      <title>Is cheaper gasoline on the way? Congress votes to make E15 legal year-round</title>
+      <description>The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it&apos;s also a boost for the agricultural sector.</description>
+      <pubDate>Fri, 18 Dec 2026 10:52:14 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg' alt='A higher blend of ethanol fuel known as E15 is sold at a gas station In Rio Rancho, N.M., Wednesday, Dec. 9, 2026.'/><p>The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.</p><p>(Image credit: Susan Montoya Bryan)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5823849' />]]></content:encoded>
+      <dc:creator>Camila Domonoske</dc:creator>
+    </item>
+    <item>
+      <title>How does parental leave affect consumption habits?</title>
+      <description>How do babies change their parent&apos;s consumption habits? A new paper takes a look at what their baby might mean for their spending.</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 -0500</pubDate>
+      <link>https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits</link>
+      <guid>https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits</guid>
+      <content:encoded><![CDATA[<img src='undefined' alt='Academics studied how consumption habits change after having a baby<br>'/><p>How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.</p><p>(Image credit: AP Illustration /  Peter Hamlin/AP Photo/AP Illustration /  Pete)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081713' />]]></content:encoded>
+      <dc:creator>Cooper Katz McKim</dc:creator>
+    </item>
+    <item>
+      <title>The EU fines TikTok $2 billion over its &apos;addictive&apos; design</title>
+      <description>European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.</description>
+      <pubDate>Thu, 17 Dec 2026 17:09:22 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok</link>
+      <guid>https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg' alt='A visitor passes the TikTok exhibition stands at the Gamescom computer gaming fair in Cologne, Germany, on Aug. 25, 2022.'/><p>European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.</p><p>(Image credit: Martin Meissner)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-160040' />]]></content:encoded>
+      <dc:creator>The Associated Press</dc:creator>
+    </item>
+    <item>
+      <title>In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia</title>
+      <description>Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant&apos;s chips subverting export controls.</description>
+      <pubDate>Thu, 17 Dec 2026 13:25:13 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia</link>
+      <guid>https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg' alt='Secretary of Commerce Howard Lutnick testifies during a Senate Banking Committee hearing on oversight of U.S. export controls, on Capitol Hill in Washington, D.C., on Dec. 17, 2026.'/><p>Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.</p><p>(Image credit: Jim Watson)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078568' />]]></content:encoded>
+      <dc:creator>Shannon Bond</dc:creator>
+    </item>
+    <item>
+      <title>Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal</title>
+      <description>Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.</description>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia</link>
+      <guid>https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7587x5058+0+0/resize/7587x5058!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F80%2Fe4%2F21d9274b4a9cbc5f40e1f67c0e98%2Fgettyimages-2309642087.jpg' alt='Secretary of Commerce Howard Lutnick testifies during a Senate Banking Committee hearing on oversight of U.S. export controls in Washington, D.C., on Dec. 17.'/><p>Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.</p><p>(Image credit: Jim Watson)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071882' />]]></content:encoded>
+      <dc:creator>Shannon Bond</dc:creator>
+    </item>
+    <item>
+      <title>Who&apos;s behind a firm profiting from U.S. rare earth investments? Not even Congress knows</title>
+      <description>Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.</description>
+      <pubDate>Wed, 16 Dec 2026 17:50:52 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows</link>
+      <guid>https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows</guid>
+      <content:encoded><![CDATA[<p>Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081054' />]]></content:encoded>
+      <dc:creator>Michael Copley</dc:creator>
+    </item>
+    <item>
+      <title>A blue 5-gallon bucket went viral over the weekend. Yep, a bucket</title>
+      <description>When&lt;strong&gt; &lt;/strong&gt;26-year-old Carter Nelson&apos;s dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can&apos;t get enough.</description>
+      <pubDate>Wed, 16 Dec 2026 13:37:36 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail</link>
+      <guid>https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5101x6608+0+0/resize/5101x6608!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5b%2Fe5%2F5c8383e74123966b326a5543470b%2Fphoto-apr-29-2026-8-47-01-am.jpg' alt='The MultiPail bucket went viral on Bluesky over the weekend.'/><p>When<strong> </strong>26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.</p><p>(Image credit: Carter Nelson)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079958' />]]></content:encoded>
+      <dc:creator>Ava Berger</dc:creator>
+    </item>
+    <item>
+      <title>What creates a successful entrepreneur? Early work experience may matter more than startup money</title>
+      <description>A sweeping study of nearly &lt;em&gt;10 million&lt;/em&gt; American founders suggests early-career experience may matter more than financing in determining who starts a successful business.</description>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <link>https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money</link>
+      <guid>https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6251x4168+0+0/resize/6251x4168!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fad%2F93b6ff644feb8f8710300c8697fd%2Fgettyimages-1312281262.jpg' alt='undefined'/><p>A sweeping study of nearly <em>10 million</em> American founders suggests early-career experience may matter more than financing in determining who starts a successful business.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-158956' />]]></content:encoded>
+      <dc:creator>Greg Rosalsky</dc:creator>
+    </item>
+  </channel>
+</rss>

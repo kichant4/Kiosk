@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:npr="https://www.npr.org/rss/" xmlns:nprml="https://api.npr.org/nprml" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>NPR Topics: National</title>
+    <link>https://www.npr.org/templates/story/story.php?storyId=1003</link>
+    <description>Follow NPR National News for reporting across the United States. Explore coverage of economic affordability, immigration, climate, environmental policy, justice and social trends.</description>
+    <language>en</language>
+    <copyright>Copyright 2024 NPR - For Personal Use Only</copyright>
+    <generator>Story API Shim 1.2.24</generator>
+    <lastBuildDate>Sat, 19 Dec 2026 14:33:10 -0500</lastBuildDate>
+    <image>
+      <url>https://media.npr.org/images/podcasts/primary/npr_generic_image_300.jpg?s=200</url>
+      <title>NPR Topics: National</title>
+      <link>https://www.npr.org/sections/national/</link>
+    </image>
+    <item>
+      <title>Congress passes first farm bill in eight years, updating subsidies for farmers</title>
+      <description>Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.</description>
+      <pubDate>Sat, 19 Dec 2026 07:37:34 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers</link>
+      <guid>https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers</guid>
+      <content:encoded><![CDATA[<p>Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085592' />]]></content:encoded>
+      <dc:creator>Alina Selyukh</dc:creator>
+    </item>
+    <item>
+      <title>High fuel costs are eating into city budgets, which has a domino effect</title>
+      <description>Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.</description>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities</link>
+      <guid>https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/6000x3375!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2Ff3%2Fd48328d341429e8243e5b5017aa0%2Fap26104735491384.jpg' alt='Fuel drips as a driver finishes up buying gas at a filling station in Fort Worth, Texas, Tuesday, April 14, 2026.'/><p>Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.</p><p>(Image credit: LM Otero)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6047805' />]]></content:encoded>
+      <dc:creator>Natalie Weber</dc:creator>
+    </item>
+    <item>
+      <title>House ethics panel refers Rep. Cory Mills for criminal investigation</title>
+      <description>The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. </description>
+      <pubDate>Fri, 18 Dec 2026 18:47:40 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5572x3714+0+0/resize/5572x3714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fc4%2F4759928d42b3b2fca6f40c33cc9e%2Fgettyimages-2272586695.jpg' alt='U.S. Rep. Cory Mills, R-Fla., talks to reporters at the U.S. Capitol on April 22 in Washington, D.C.'/><p>The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. </p><p>(Image credit: Kevin Dietsch)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085720' />]]></content:encoded>
+      <dc:creator>Matthew Brown</dc:creator>
+    </item>
+    <item>
+      <title>Hundreds of mourners remember Jacky Liang at his funeral in Brooklyn</title>
+      <description>Chinese immigrant and chef Liang Jie Cai, 42,was laid to rest Friday after a public funeral service attended by hundreds in Brooklyn. He died after being brutally beaten by three teenagers.</description>
+      <pubDate>Fri, 18 Dec 2026 18:09:49 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6081493/hundreds-of-mourners-remember-jacky-liang-at-his-funeral-in-brooklyn</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6081493/hundreds-of-mourners-remember-jacky-liang-at-his-funeral-in-brooklyn</guid>
+      <content:encoded><![CDATA[<p>Chinese immigrant and chef Liang Jie Cai, 42,was laid to rest Friday after a public funeral service attended by hundreds in Brooklyn. He died after being brutally beaten by three teenagers.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081493' />]]></content:encoded>
+      <dc:creator>Kat Lonsdorf</dc:creator>
+    </item>
+    <item>
+      <title>A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise</title>
+      <description>Orphines are a class of drug roughly ten times as potent as fentanyl. NPR&apos;s Scott Detrow talks with freelance reporter Jonathan Moens about his new report that details its rise.</description>
+      <pubDate>Fri, 18 Dec 2026 17:03:54 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise</guid>
+      <content:encoded><![CDATA[<p>Orphines are a class of drug roughly ten times as potent as fentanyl. NPR's Scott Detrow talks with freelance reporter Jonathan Moens about his new report that details its rise.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079886' />]]></content:encoded>
+      <dc:creator>Kathryn Fink</dc:creator>
+    </item>
+    <item>
+      <title>Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts</title>
+      <description>The legislation includes several other SNAP-related provisions, such as  allowing recipients to purchase hot rotisserie chickens using their food benefits.</description>
+      <pubDate>Fri, 18 Dec 2026 10:53:15 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5487x3658+0+0/resize/5487x3658!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F8b%2F1ae6e89644f38796ea6672b7629e%2Fgettyimages-2309933353.jpg' alt='Heavy rain falls over the U.S. Capitol on Dec. 14 in Washington, DC.'/><p>The legislation includes several other SNAP-related provisions, such as  allowing recipients to purchase hot rotisserie chickens using their food benefits.</p><p>(Image credit: Finn Gomez)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076328' />]]></content:encoded>
+      <dc:creator>Juliana Kim</dc:creator>
+    </item>
+    <item>
+      <title>Is cheaper gasoline on the way? Congress votes to make E15 legal year-round</title>
+      <description>The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it&apos;s also a boost for the agricultural sector.</description>
+      <pubDate>Fri, 18 Dec 2026 10:52:14 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg' alt='A higher blend of ethanol fuel known as E15 is sold at a gas station In Rio Rancho, N.M., Wednesday, Dec. 9, 2026.'/><p>The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.</p><p>(Image credit: Susan Montoya Bryan)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5823849' />]]></content:encoded>
+      <dc:creator>Camila Domonoske</dc:creator>
+    </item>
+    <item>
+      <title>Whistleblower warns FAA&apos;s &apos;hasty&apos; rollout of AI tool puts flying public at risk</title>
+      <description>A longtime air traffic controller alleges the FAA&apos;s rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.</description>
+      <pubDate>Fri, 18 Dec 2026 09:15:36 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg' alt='An airplane takes off past an air traffic control tower at Ronald Reagan Washington National Airport in Arlington, Virginia in November, 2026.'/><p>A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.</p><p>(Image credit: Anna Moneymaker)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6082261' />]]></content:encoded>
+      <dc:creator>Joel Rose</dc:creator>
+    </item>
+    <item>
+      <title>Large states say they won&apos;t enforce the federal hemp THC ban. How will that work?</title>
+      <description>The states&apos; actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.</description>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5064x3376+0+0/resize/5064x3376!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2F6a%2Fcbcb57734549972ce95ec8930eca%2Fgettyimages-2283702093.jpg' alt='A bottle of Willie's Remedy THC-infused drink is part of the lineup in a kitchen in Morehead City, N.C., in June. The drink-maker's CEO says a new federal ban will force many makers of hemp-derived THC drinks out of business. North Carolina is among the states not enforcing the new federal ban.'/><p>The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.</p><p>(Image credit: Paul Blake)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079811' />]]></content:encoded>
+      <dc:creator>Bill Chappell</dc:creator>
+    </item>
+    <item>
+      <title>Lobster salads, famous Justins and a bucket — it&apos;s 2026&apos;s last news quiz!</title>
+      <description>Plus: How well do you know the Ten Commandments?</description>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket</link>
+      <guid>https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F50%2Fddae77b049119770ab92fb0232e0%2Faiko-nicky-james.jpg' alt='From left: Princess Aiko, Nicky Hilton, James Talarico.'/><p>Plus: How well do you know the Ten Commandments?</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-159716' />]]></content:encoded>
+      <dc:creator>Holly J. Morris</dc:creator>
+    </item>
+  </channel>
+</rss>

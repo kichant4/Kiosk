@@ -1,0 +1,1696 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>CalMatters</title>
+	<atom:link href="https://calmatters.org/feed/" rel="self" type="application/rss+xml" />
+	<link>https://calmatters.org/</link>
+	<description>California, explained</description>
+	<lastBuildDate>Sat, 19 Dec 2026 15:40:15 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://calmatters.org/wp-content/uploads/2025/12/cropped-calmatters-favicon-32x32.png</url>
+	<title>CalMatters</title>
+	<link>https://calmatters.org/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">163013142</site>	<item>
+		<title>California’s minimum wage is climbing above $17 an hour. It’s even more in these cities</title>
+		<link>https://calmatters.org/politics/2026/12/new-law-california-minimum-wage/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Nadia Lathan]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Economy]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Health Care]]></category>
+		<category><![CDATA[minimum wage]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518154</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An employee stocks refrigerated items at a Grocery Outlet store in Pleasanton on Sept. 15, 2022. Photo by Terry Chea, AP Photo" decoding="async" fetchpriority="high" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>The minimum wage will be $17.40 next year thanks to annual adjustments for inflation. Fast food workers already earn $20 an hour.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An employee stocks refrigerated items at a Grocery Outlet store in Pleasanton on Sept. 15, 2022. Photo by Terry Chea, AP Photo" decoding="async" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/10/091522-Grocery-Store-Employee-AP-CM.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">The minimum wage will be $17.40 next year thanks to annual adjustments for inflation. Fast food workers already earn $20 an hour.</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph"><a href="https://calmatters.org/tag/minimum-wage/">Minimum-wage</a> workers on Jan. 1 will see a 50 cent raise to $17.40 an hour, rivaling Washington and Connecticut for the nation’s highest rate. That’s thanks to adjustments California <a href="https://calmatters.org/economy/2025/12/what-is-california-new-minimum-wage/">makes every year</a> for inflation.</p>
+
+
+
+<p class="wp-block-paragraph">It&#8217;s a big difference from just 10 years ago when the state’s lowest-paid employees were earning $10 an hour before then-Gov. Jerry Brown signed a bill to raise it to $15, with annual increases.</p>
+
+
+
+<p class="wp-block-paragraph">The boost will affect about 3 million workers, or 15% of the overall workforce, who earn at or near the current $16.90 wage, according to the left-leaning Economic Policy Institute. Most are in the healthcare industry as caregivers or working in restaurants and retail.</p>
+
+
+
+<p class="wp-block-paragraph">Lawmakers agreed to cap increases at the rate of inflation at the time, 2%, which translates to 50 cents.</p>
+
+
+
+<p class="wp-block-paragraph">But inflation has risen by about 3% in recent years, UC Berkeley economist Michael Reich said, which is why <a href="https://laborcenter.berkeley.edu/inventory-of-us-city-and-county-minimum-wage-ordinances/#s-3">many cities have increased their wages</a> at a higher rate than the state. Voters <a href="https://calmatters.org/politics/elections/2024/11/california-election-result-prop32-minimum-wage/">narrowly rejected</a> a 2024 ballot measure to raise the minimum to $18 statewide.</p>
+
+
+
+<p class="wp-block-paragraph">Big cities in Northern and Southern California offer the highest floor wages, with West Hollywood topping the list at $20.94. In San Francisco and Berkeley, workers will earn at least $19.61 starting in 2027, while in Los Angeles the minimum wage will be $18.42.</p>
+
+
+
+<p class="wp-block-paragraph">Oakland is considering a $30 rate for companies with over 100 workers, to phase in over several years under a 2028 ballot initiative.</p>
+
+
+
+<p class="wp-block-paragraph">The new minimum wage won’t affect fast food workers who already earn at least $20 an hour under a 2023 law. Healthcare employees are paid a minimum of $25.</p>
+
+
+
+<p class="wp-block-paragraph">So will the new bump affect restaurant prices and the price of goods in California? Not much, Reich said. It’s expected to raise food sale prices by just a few pennies for every $10.</p>
+
+
+
+<p class="wp-block-paragraph">Reich said he expects similar results from <a href="https://irle.berkeley.edu/publications/working-papers/sectoral-wage-setting-in-california/">his study</a> of California’s $20 minimum wage for fast food workers, which found prices rose by 1.5% for every 20% increase in the minimum wage. For a 2% increase, that means just a penny and a half increase on a $10 purchase, Reich said.</p>
+
+
+
+<p class="wp-block-paragraph">But while most economists agree that small annual bumps don’t mean much for burger prices, how much minimum wage increases affect overall employment is more contested.</p>
+
+
+
+<p class="wp-block-paragraph">Reich and other experts argue that the automatic 2% increase in California and other states doesn’t have much impact on who gets hired or laid off.</p>
+
+
+
+<p class="wp-block-paragraph">“What a minimum wage does is it makes it easier to attract workers to minimum-wage jobs,” he said. High turnover plagues low-wage retail and food service jobs. Raises help draw and retain low-skilled workers to those jobs. “It doesn’t kill jobs, it kills minimum-wage vacancies.”</p>
+
+
+
+<p class="wp-block-paragraph">UC Irvine economics professor David Neumark disagrees. While small, 50-cent increases won’t affect employment much on a year-by-year basis, they result in fewer low-wage jobs overall, Neumark said.</p>
+
+
+
+<p class="wp-block-paragraph">The rise in costs eventually catches up to restaurants, which then pass it on in the form of higher prices, which reduces demand for goods and therefore employment, Neumark said.</p>
+
+
+
+<p class="wp-block-paragraph">“It doesn’t mean nobody’s helped, it just means there’s winners and losers,” he said.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518154</post-id><dc:modified>Wed, 16 Dec 2026 10:31:41 -0800</dc:modified>	</item>
+		<item>
+		<title>The cost of going to college came down during the Newsom era. Here’s how</title>
+		<link>https://calmatters.org/education/higher-education/2026/12/college-cost-newsom/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Mikhail Zinshteyn]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Education]]></category>
+		<category><![CDATA[Higher Education]]></category>
+		<category><![CDATA[cost-of-college]]></category>
+		<category><![CDATA[education]]></category>
+		<category><![CDATA[Gavin Newsom]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518498</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="681" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?fit=1024%2C681&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="The UCLA campus in Los Angeles on Feb. 18, 2022. Photo by Raquel Natalicchio for CalMatters" decoding="async" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=1024%2C681&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=768%2C511&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=1536%2C1022&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=1200%2C799&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=1568%2C1044&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=400%2C266&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?fit=1024%2C681&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Gov. Gavin Newsom and lawmakers led a state spending spree that upped student financial aid eligibility and grant support by about $1.5 billion since he took office. ]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="681" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?fit=1024%2C681&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="The UCLA campus in Los Angeles on Feb. 18, 2022. Photo by Raquel Natalicchio for CalMatters" decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=1024%2C681&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=768%2C511&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=1536%2C1022&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=1200%2C799&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=1568%2C1044&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?resize=400%2C266&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/071222-UCLA-Campus-File-RN-47-CM.jpg?fit=1024%2C681&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">Gov. Gavin Newsom and lawmakers led a state spending spree that upped student financial aid eligibility and grant support by about $1.5 billion since he took office. </p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">Since Gavin Newsom took office in 2019, California’s public universities became more affordable for most low- and middle-income freshmen, underscoring how potent the state’s financial aid system is at blunting rising costs, a CalMatters analysis reveals.</p>
+
+
+
+<p class="wp-block-paragraph">The findings indicate that California has continued to stand out nationally for holding the line on university costs, including tuition and living expenses, even during budget deficits and forecasts of impending fiscal doom.<br><br>And Newsom, whose eight-year tenure as California’s 40th governor concludes in a few weeks, shares credit with the Legislature for substantially expanding the state’s spending on financial aid grants and tuition subsidies.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">He and lawmakers led a state spending spree that upped student financial aid eligibility and grant support by about $1.5 billion <a href="https://ebudget.ca.gov/2018-19/pdf/Enacted/GovernorsBudget/6000/6980.pdf">since</a> he took <a href="https://ebudget.ca.gov/2026-27/pdf/Enacted/GovernorsBudget/6000/6980.pdf">office</a>. Now more students are taking advantage of that public generosity, aided in part by a law requiring high schools to give seniors an opportunity to apply for state and federal college grants.</p>
+
+
+
+<p class="wp-block-paragraph">“Over the past eight years, California has made meaningful strides in college affordability under Gov. Newsom’s leadership,” said Jessie Ryan, president of the nonprofit Campaign for College Opportunity. “These investments have expanded educational opportunity for hundreds of thousands of Californians.”</p>
+
+
+
+<p class="wp-block-paragraph">Low-income parents and students know that a college degree often leads to higher wages, but they have significant anxiety about <a href="https://calmatters.org/education/higher-education/2024/06/financial-aid-campaign/#:~:text=Core%20to%20the%20research%20insights%20is%20that%20low%2Dincome%20parents%20and%20students%20know%20that%20a%20college%20degree%20often%20leads%20to%20higher%20wages%2C%20but%20they%20have%20significant%20anxiety%20about%20paying%20for%20that%20education.">paying for that education</a>, according to 2024 state-commissioned research.</p>
+
+
+
+<h2 id="h-net-price-down-for-most-income-groups-in-california" class="wp-block-heading">Net price down for most income groups in California</h2>
+
+
+
+<p class="wp-block-paragraph">The CalMatters analysis reveals that among freshmen with the lowest family incomes, net prices fell at every UC campus and most Cal State campuses. In the rest of the U.S., the average net price for public universities rose by around $600, though there was variation, with just under half of the campuses seeing declining net prices. The analysis doesn’t adjust dollars for inflation. The data spans from 2018-19, the last school year before Newsom&#8217;s first negotiated budget took effect, to 2024-25, the latest for which federal figures are available.</p>
+
+
+
+<div style="min-height:767px" id="datawrapper-vis-1foEd"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/1foEd/embed.js" charset="utf-8" data-target="#datawrapper-vis-1foEd"></script><noscript><img data-recalc-dims="1" decoding="async" src="https://i0.wp.com/datawrapper.dwcdn.net/1foEd/full.png?w=780&#038;ssl=1" alt="Average prices low-income families paid for UC and Cal State declined during Newsom's tenure (Small multiple line chart)" /></noscript></div>
+
+
+
+<p class="wp-block-paragraph">A summary of the findings for in-state freshmen receiving federal aid from families earning less than $30,000 shows that:</p>
+
+
+
+<ul class="wp-block-list">
+<li>At the University of California, students paid an average of $9,455 in net price in 2018-19 and $7,889 in 2024-25, a drop of nearly $1,600.</li>
+
+
+
+<li>At California State University, the average net price for these lowest-income students in those years dropped from $6,356 to $5,559, a reduction of nearly $800.</li>
+
+
+
+<li>Net price is what students pay for tuition, housing, food, books and other expenses after  counting the financial aid grants they were awarded.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">But for the highest earning families, those with incomes exceeding $110,000, a UC education became more expensive. The trend matches the growing net price nationally for students in that higher income group. At Cal State, students in this group paid about the same on average in 2024-25 as they did in 2018-19.<br><br>Christopher Nellum, executive director of the advocacy nonprofit EdTrust-West, said the drop in what students pay is real and worth crediting Newsom and lawmakers, but it’s still true that the lowest income students have to find thousands of dollars to pay for school. “We would like to see that come down,” he said.</p>
+
+
+
+<p class="wp-block-paragraph">Another indicator of growing affordability is the declining reliance on loans to graduate between 2018-19 and 2024-25. At Cal State, the share of students earning a bachelor&#8217;s degree without  debt rose from <a href="https://www.calstate.edu/impact-of-the-csu/government/Advocacy-and-State-Relations/legislativereports1/2018-19%20Institutional%20Financial%20Aid%20Programs%20and%20the%20California%20State%20University.pdf">53%</a> to <a href="https://www.calstate.edu/impact-of-the-csu/government/Advocacy-and-State-Relations/legislativereports1/Institutional-Financial-Aid-Report-signed-2026.pdf">66</a>%; at the UC, the share rose from <a href="https://accountability.universityofcalifornia.edu/2020/chapters/chapter-2.html">54</a>% to <a href="https://accountability.universityofcalifornia.edu/2026/chapters/chapter-3.html">68%</a>.</p>
+
+
+
+<h2 id="h-more-spending-to-drive-down-costs-but-some-student-setbacks" class="wp-block-heading">More spending to drive down costs, but some student setbacks</h2>
+
+
+
+<p class="wp-block-paragraph">Newsom worked with the Legislature so that more community college students could benefit from the state’s expanding financial aid pot. In 2021 he and lawmakers passed a budget that removed age barriers for community college students seeking the state’s signature tuition waiver program, the Cal Grant. By 2025-26, almost 100,000 more community college students were getting $1,648 a year compared to when the benefit began, plus free tuition at a UC or Cal State if they transfer. Another early affordability move of Newsom’s was championing additional grants for <a href="https://lao.ca.gov/Publications/Report/5127#Cal_Grants:~:text=State%20Also%20Increased%20and%20Expanded%20Access%20Awards%20for%20Student%20Parents.">college students who are parents to minors</a>.<br><br>He and the Legislature also allocated about $2 billion to the <a href="https://calmatters.org/education/higher-education/2023/09/student-housing-3/">public colleges</a> and <a href="https://calmatters.org/education/higher-education/2023/05/california-student-housing/">universities</a> to&nbsp; build dorm rooms for low-income students they could rent at far lower prices than traditional rooms. Some of those dorms are complete and now house students.</p>
+
+
+
+<p class="wp-block-paragraph">But he and lawmakers didn’t always see eye to eye.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom <a href="https://calmatters.org/newsletter/university-of-california-students-weapons-jobs/#:~:text=The%20UC%20board%20shot%20down%20the%20idea%20in%20January%2C%20citing%20fear%20of%20federal%20government%20reprisal.%20Students%20in%20the%20regents%20meeting%20space%20sobbed%3B%20they%20have%20few%20options%20to%20afford%20the%20full%20cost%20of%20college%20without%20jobs%20because%20they%E2%80%99re%20ineligible%20for%20federal%20financial%20aid%20(but%20get%20state%20support).">twice</a> vetoed <a href="https://calmatters.org/education/higher-education/2026/09/newsom-veto-students-wtihout-legal-status/">bills</a> that would have allowed students without legal status to work on public college campuses, money they say they sorely need since they’re ineligible for federal grants and loans. He also <a href="https://calmatters.org/education/higher-education/2021/10/cal-grant-expansion-veto/">vetoed in 2021 an additional expansion</a> of the Cal Grant; the bill sought to remove certain GPA barriers that would have allowed 110,000 more community college students to qualify for the aid.<br><br>“For undocumented and immigrant students, Governor Newsom’s record has been disappointing,” said Aditi Hariharan, who earned a bachelor’s at UC Davis last year and served for two years as president of the University of California Student Association, the undergraduate government body of the UC. “This is extremely problematic, as Trump is currently <a href="https://calmatters.org/education/higher-education/2025/11/immigrant-students-california/#:~:text=In%20the%20lawsuit,the%20same%20rate.">attacking in-state tuition</a> for undocumented students.”</p>
+
+
+
+<h2 id="h-expanded-program-to-help-the-state-s-middle-class" class="wp-block-heading">Expanded program to help the state’s middle class</h2>
+
+
+
+<p class="wp-block-paragraph">A new force in bringing down California’s net price for a college education is the <a href="https://calmatters.org/education/2022/04/uc-cal-state-middle-class-scholarship/">revamped</a> Middle Class Scholarship, a grant program approved by Newsom and the Legislature that debuted in the 2022-23 academic year. The state grant pumped nearly $600 million into the accounts of almost 300,000 UC and Cal State students that year.</p>
+
+
+
+<div style="min-height:866px" id="datawrapper-vis-NDEnV"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/NDEnV/embed.js" charset="utf-8" data-target="#datawrapper-vis-NDEnV"></script><noscript><img data-recalc-dims="1" decoding="async" src="https://i0.wp.com/datawrapper.dwcdn.net/NDEnV/full.png?w=780&#038;ssl=1" alt="Average prices at Cal State and UC dropped considerably for middle-class households during Newsom's tenure (Small multiple line chart)" /></noscript></div>
+
+
+
+<p class="wp-block-paragraph">Between 2021-22 and 2024-25, net price fell by about $4,000 at UC and Cal State for families earning $75,000 to $110,000, a larger drop than at public universities in other states. At both California systems, the prices fell by smaller amounts for families in the lower income groups.</p>
+
+
+
+<p class="wp-block-paragraph">There were other sources of public dollars driving down costs for many California families at various stages of Newsom’s tenure. The UC began raising tuition annually and routing more than a third of the new revenue to low-income students. That buttressed the UC’s significant jump in how much of <a href="https://www.universityofcalifornia.edu/about-uc/information-center/undergraduate-affordability">its own money it spends on aid</a>, from around $770 million in 2018-19 to nearly $1.1 billion in 2025-26.</p>
+
+
+
+<p class="wp-block-paragraph">Federal <a href="https://calmatters.org/education/higher-education/2021/04/california-college-students-relief-money/">COVID-19 relief dollars</a> provided a vital lifeline for students whose families were hurt by job losses, illness or other pandemic hardships. And the federal Pell Grant <a href="https://www.nasfaa.org/issue_brief_double_pell">grew modestly during that time</a>, as well.</p>
+
+
+
+<p class="wp-block-paragraph">Since the 2022 expansion, Middle Class Scholarship award amounts per student have averaged about $2,000 to $3,000, though the amounts vary by income level and how much lawmakers and Newsom agree to spend on the program annually.<br><br>“The biggest winners were the folks in the $75K to $110K bands, and we would still like to see low-income students paying less,” said Nellum. <a href="https://calmatters.org/education/higher-education/2023/10/cal-grant-2/">For several years</a>, advocates and policymakers were at odds over whether the state should drive down costs for low-income students before expanding aid to the middle class.</p>
+
+
+
+<h2 id="h-middle-class-scholarship-funding-challenges" class="wp-block-heading">Middle Class Scholarship funding challenges</h2>
+
+
+
+<p class="wp-block-paragraph">But Newsom has sought to route less money to the scholarship than the Legislature wanted to for the past three years. In May 2024 he proposed slashing funding to $100 million for the 2024-25 academic year, when the state was battling a projected $28 billion deficit, Newsom’s office reported then. That would have meant students accustomed to an average grant of $2,900 would receive roughly $300.</p>
+
+
+
+<p class="wp-block-paragraph">The Legislature pushed back, however, and the two sides agreed to fund the program at more than $900 million. He and lawmakers did agree to pare back the program <a href="https://www.lao.ca.gov/Education/EdBudget/Details/1120">by nearly $270 million</a> this year, though Newsom wanted deeper cuts, again to combat the state’s projected deficit. That drives the average grant amount down from roughly <a href="https://calmatters.org/education/higher-education/2026/07/newsom-uc-cal-state-billion-dollars-more/#:~:text=Still%2C%20the%20smaller%20Middle%20Class%20Scholarship%2C%20which%20last%20year%20awarded%20recipients%20an%20average%20of%20%243%2C000%20in%20aid%20to%20cover%20school%20expenses%2C%20will%20decrease%20to%20an%20average%20of%20%242%2C000%20this%20year.">$3,000 to $2,000</a>.</p>
+
+
+
+<p class="wp-block-paragraph">A related challenge to the program is that students can’t readily rely on it because the amount they get changes every year. That makes it difficult for families planning at least four years of costs for a bachelor’s degree as they weigh net prices when deciding which universities students will attend.</p>
+
+
+
+<p class="wp-block-paragraph">Analysts for the Assembly’s budget committee <a href="https://abgt.assembly.ca.gov/system/files/2026-02/sub-3-march-3-2025-csac-csl.pdf">noted in March</a> that many families cannot afford a setback of several hundred dollars. That’s because “recent wealth surveys found that nearly 40 percent of American households lack even a $400 emergency fund for unexpected expenses,” they observed.</p>
+
+
+
+<p class="wp-block-paragraph">Though the Middle Class Scholarship has helped more students afford college, it’s less protected from the vagaries of spending cuts if the state were to encounter sizable deficits. Already, state analysts warn that a cooled-down stock market could result in <a href="https://calmatters.org/politics/2026/11/california-budget-economic-outlook/">annual $15 billion deficits for California</a> by 2028-29. While the Cal Grant is an entitlement program that promises tuition subsidies for any eligible student, the Middle Class Scholarship has no guaranteed award: its size is set in each year&#8217;s budget. That leaves it ripe for cuts going forward — the very kind Newsom sought.</p>
+
+
+
+<h2 id="h-looking-ahead" class="wp-block-heading">Looking ahead</h2>
+
+
+
+<p class="wp-block-paragraph">The incoming governor, Xavier Becerra, has an opportunity to overhaul financial aid so it’s clearer to students and helps the poorest ones, said Ryan of the Campaign for College Opportunity. “Students are not concerned with which financial aid program serves them,” she said. “They are asking whether they can afford to pursue their educational aspirations, meet their basic needs, support their families, and secure a pathway to a family-sustaining career.”<br><br>The California Student Aid Commission is holding regional meetings on how to further expand the Cal Grant. Its next meeting is in Madera in January.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518498</post-id><dc:modified>Fri, 18 Dec 2026 13:06:15 -0800</dc:modified>	</item>
+		<item>
+		<title>Buckle up: What to know about CA’s new booster seat law</title>
+		<link>https://calmatters.org/newsletter/booster-seat-new-law/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Lynn La]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Newsletters]]></category>
+		<category><![CDATA[WhatMatters]]></category>
+		<category><![CDATA[California Legislature]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?post_type=newspack_nl_cpt&#038;p=518426</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Close up of a child sitting on a booster car seat as an adult helps put on their seatbelt." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Open up social media and there’s a fair chance you’ll see a post mocking California’s new seatbelt law for tweens. Check out our story to learn about what it calls for, and how to tell if the young person who means the world to you is buckled in safely. Gavin Newsom will be your governor [&#8230;]]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Close up of a child sitting on a booster car seat as an adult helps put on their seatbelt." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="height:16px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=780%2C519&#038;ssl=1" alt="Close up of a child sitting on a booster car seat as an adult helps put on their seatbelt." class="wp-image-518399" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Booster-Seat_ISTOCK_CM_02-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Photo via iStock</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph"><em>Open up social media and there’s a fair chance you’ll see a post mocking California’s new seatbelt law for tweens. Check out our story to learn about what it calls for, and how to tell if the young person who means the world to you is buckled in safely.</em></p>
+
+
+
+<p class="wp-block-paragraph"><em>Gavin Newsom will be your governor for less than three weeks. On Thursday he urged the California Supreme Court to fill a couple vacancies before it makes a final judgment on his death penalty commutations. And we’re bringing you a look at a homeless camp clean-up program that just kind of ended without anyone noticing.</em></p>
+
+
+
+<p class="wp-block-paragraph"><em>We have news for you on dollars and cents in higher education. A new state audit shows community colleges can do more to fight financial fraud, while a group is suing to block the voter-approved initiative that would steer a conspicuous amount of money to a single research institute at UCLA.</em></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Are your kids strapped into the car right? A new seatbelt law will soon take effect in California, one that critics slammed for its potential to <a href="https://calmatters.org/health/2026/12/booster-seat-law-california/">keep teenagers in booster seats</a>.</p>
+
+
+
+<p class="wp-block-paragraph">As CalMatters’ Rebecca Plevin explains, under current state law, children must use booster seats until they’re at least 8 years old or as tall as 4 feet, 9 inches. Kids ages 8 to 15 must be properly restrained by a booster seat or seat belt, and the law provided a detailed description of correct seat belt fit.</p>
+
+
+
+<p class="wp-block-paragraph">But starting Jan. 1, the law will include updated guidance on appropriate seat belt fit with a new five-step test that enables drivers to determine if it’s safe for their kids to ride without a booster. The test requires:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Children can sit with their backs flat against the seat of the car</li>
+
+
+
+<li>Their knees bend over the end of the seat</li>
+
+
+
+<li>The shoulder belt fits snugly across the middle of their chest and shoulder</li>
+
+
+
+<li>The lap belt sits low on their hips and touches their thighs</li>
+
+
+
+<li>Children can stay seated this way for the whole trip</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Drivers found violating the law can be fined up to $486.</p>
+
+
+
+<p class="wp-block-paragraph">While advancing through the Legislature in 2025, the measure drew criticism from opponents who called it unnecessary. Debra Desrosiers, the president of the Sutter Yuba Taxpayers Association said it was “intrusive to parental rights.”</p>
+
+
+
+<p class="wp-block-paragraph">But children’s safety advocates say proper seat belt fit saves lives, and that booster seats help. Kids ages 8 to 12 also had the highest fatal injury rate in crashes among kids under age 12 in 2023, according to Safe Kids Worldwide.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Jennifer Rubin</strong>, trauma prevention program manager at UC Davis Health: “Booster seats are important because kids are not small adults. They’re built differently, and their bones and muscles aren’t quite strong enough for the seatbelts to protect them like they protect us.”</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.org/health/2026/12/booster-seat-law-california/">Read more</a>.</p>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<p class="wp-block-paragraph"><strong>Year-End Drive | Why CalMatters member Carol from Ventura gives:</strong> “I just want honest reporting that fairly represents all sides so that I can make my own decisions.” Join Carol and <a href="https://give.calmatters.org/campaign/863189/donate?c_src=newsletter&amp;c_src2=whatmatters-promo">triple your gift today</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<h3 class="wp-block-heading has-text-align-center" id="h-other-stories-you-should-know" style="font-size:20px;text-transform:uppercase">Other Stories You Should Know</h3>
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<div style="height:32px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-1" class="wp-block-heading" style="font-size:24px">Following the money on higher education</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?resize=780%2C519&#038;ssl=1" alt="Two people walk through the arches of a brick building as other people sit on nearby benches looking down at their phones or books." class="wp-image-518155" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081825_Fresno-City-College_LV_CM_14-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Students walk through the hallways of the Old Administration Building at Fresno City College on Aug. 13, 2025. Photo by Larry Valenzuela, CalMatters/CatchLight Local</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">California community colleges are still coming up short when it comes to <a href="https://calmatters.org/education/higher-education/2026/12/financial-aid-fraud-california-2/">rooting out financial aid fraud</a>, reports CalMatters’ Adam Echelman.</p>
+
+
+
+<p class="wp-block-paragraph">The latest state audit, released Thursday, found that colleges detected millions of potentially fraudulent applications in 2025 alone, including some that ultimately stole government aid. The audit found that colleges gave away about $33 million in financial aid to these scammers, but some schools underreported the extent of fraud.</p>
+
+
+
+<p class="wp-block-paragraph">One campus said it lost just $26,000 in financial aid to potential fraudsters during the period examined by the audit. A “more comprehensive analysis” by auditors found the actual number was about $530,000.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.org/education/higher-education/2026/12/financial-aid-fraud-california-2/">Read more</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>In other college news:</strong> A group of people who fought Proposition 38 are suing to block the initiative before the state can dole out the $8.4 billion in research funding it authorized. The lawsuit builds on CalMatters reporting from this summer that showed that at the time the ballot measure was before voters, only one California research institute met its hyper-specific requirements: The California Institute for Immunology and Immunotherapy. <a href="https://calmatters.org/health/2026/12/prop-38-lawsuit-california/">Read more</a> from CalMatters’ Mikhail Zinshteyn.</p>
+</div>
+</div>
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-2" class="wp-block-heading" style="font-size:24px">Quiet quitting at homeless camp cleanups</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=780%2C519&#038;ssl=1" alt="Workers in full-body protective gear and respirators use rakes to clear out a homeless encampment in a dirt lot on the side of the 110 Freeway with heavy traffic on the road." class="wp-image-518329" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Workers clear a homeless encampment along the 110 Freeway in Los Angeles on Sept. 23, 2025. Photo by Jae C. Hong, AP Photo<br></figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">Over the course of four months, Gov. Gavin Newsom’s SAFE task force cleared up homeless encampments on state land at full tilt: It removed trash, dismantled tents and installed fences to prevent re-encampment. It also churned out lots of photos and press releases touting its accomplishments.</p>
+
+
+
+<p class="wp-block-paragraph">But since its last removal in December 2025 the <a href="https://calmatters.org/housing/homelessness/2026/12/newsom-safe-taskforce-stall/" data-type="link" data-id="https://calmatters.org/housing/homelessness/2026/12/newsom-safe-taskforce-stall/">task force has gone silent</a>, writes CalMatters’ Marisa Kendall.</p>
+
+
+
+<p class="wp-block-paragraph">Launched in August 2025, the initiative brought together six state agencies, including Caltrans, Highway Patrol, and the state’s housing and health departments. Out of the 10 large California cities it intended to hit, the task force only made it out to seven: San Francisco, Los Angeles, Anaheim, Fresno, San Diego, Long Beach and Sacramento.</p>
+
+
+
+<p class="wp-block-paragraph">But the task force didn’t provide shelter beds or funding for temporary housing placements — that was left to each city to do. After a year of no activity, the task force appears to have fizzled out. A spokesperson for the California Interagency Council on Homelessness said the group has now pivoted to working with cities to protect unhoused residents from El Niño, though they did not provide further details.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.org/housing/homelessness/2026/12/newsom-safe-taskforce-stall/" data-type="link" data-id="https://calmatters.org/housing/homelessness/2026/12/newsom-safe-taskforce-stall/">Read more</a>.</p>
+</div>
+</div>
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-3" class="wp-block-heading" style="font-size:24px">And lastly: Newsom’s pitch to shorthanded Supreme Court</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=780%2C519&#038;ssl=1" alt="A protester with white hair, sunglasses and gloves holds a yellow sign reading “Commute all death sentences,” with other demonstrators and a domed building in the background." class="wp-image-518414" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">A supporter of Newsom’s plan to commute hundreds of death sentences holds a sign in San Francisco on Dec. 14, 2026. Photo by Jeff Chiu, AP Photo</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">In the effort to get enough votes from the California Supreme Court to approve for his death row commutations, Newsom has asked the high court to seat more justices. Currently the seven-member court is shorthanded: Newsom waited more than a year to fill one vacancy, while another justice recused herself from the case because she worked for Newsom before joining the bench. <a href="https://calmatters.org/justice/2026/12/newsom-death-penalty-stalemate/">Read more</a> from CalMatters’ Jeanne Kuang.</p>
+</div>
+</div>
+
+
+
+<div style="height:16px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<div class="wp-block-columns has-light-gray-background-color has-background is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column email-box is-layout-flow wp-block-column-is-layout-flow">
+
+
+<h4 class="wp-block-heading has-text-align-center has-light-gray-background-color has-background" id="h-california-voices" style="font-size:20px">California Voices</h4>
+
+
+
+<p class="wp-block-paragraph"><strong>CalMatters columnist Dan Walters:</strong> Amid the failure of California’s school system to improve its mediocre levels of academic achievement, professional educators push voters and parents away by using <a href="https://calmatters.org/commentary/2026/12/educators-jargon-alienate-california-parents/">alienating jargon</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>With an outcome that should warrant public confidence at stake</strong>, the California Supreme Court’s handling of Newsom’s death row commutations defies norms, makes little sense and reflects poorly on the process, <a href="https://calmatters.org/commentary/2026/12/california-supreme-court-norms-death-sentences/">write Erwin Chemerinsky and James Thomson</a>, the dean of UC Berkeley Law and a capital defense attorney, respectively.</p>
+
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<h3 class="wp-block-heading has-text-align-center" id="wm-other" style="font-size:20px">Other things worth your time:</h3>
+
+
+
+
+
+<p class="has-text-align-center cm-some-stories wp-block-paragraph">Some stories may require a subscription to read.</p>
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<div class="wp-block-columns cm-reduce-padding is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph"><strong>CA high-speed rail won’t meet</strong> target to lay track this year // <a href="https://calmatters.org/politics/2026/12/california-high-speed-rail-track-end-of-year/?utm_medium=rss&amp;utm_source=base_feed&amp;utm_campaign=public_feed">CalMatters</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Lawmaker wants to undo</strong> Medi-Cal financial limits for seniors, Californians with disabilities // <a href="https://www.sacbee.com/news/politics-government/capitol-alert/article318577437.html?giftCode=299be07d572f25ab192f7fe0a1cf3ce0fa147c10dbbdb65f3d3349cc359323c6">The Sacramento Bee</a> (gift link)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Cameras were watching as migrants died.</strong> Why did no one come to their aid? // <a href="https://timesofsandiego.com/immigration/2026/12/14/dying-on-camera-border-surveillance-map-graphic/">Times of San Diego</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>A Bay Area school was touted</strong> as a “safe harbor.” Then a former dean was arrested for sexual abuse // <a href="https://www.motherjones.com/politics/2026/12/life-learning-academy-san-francisco-public-charter-sexual-abuse-allegations/">Mother Jones</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>A return to law-and-order</strong> <strong>demand</strong> from voters has LA County public defenders ‘overrun’ with cases // <a href="https://laist.com/news/criminal-justice/rising-prosecutions-law-and-order-demands-voters-la-county-public-defenders">LAist</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>A Supreme Court decision</strong> puts transgender kids at risk. Will LAUSD step up? // <a href="https://lapublicpress.org/2026/12/supreme-court-decision-transgender-forced-outings-will-lausd-step-up/">Los Angeles Public Press</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Inside a construction workers union’s</strong> increased political power play // <a href="https://voiceofsandiego.org/2026/12/16/inside-a-construction-workers-unions-increased-political-power-play/">Voice of San Diego</a> (free)</p>
+</div>
+</div>
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+
+
+
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518426</post-id><dc:modified>Thu, 17 Dec 2026 21:26:28 -0800</dc:modified>	</item>
+		<item>
+		<title>Newsom wanted to be a healthcare governor. Now Becerra has to pay for it</title>
+		<link>https://calmatters.org/health/2026/12/newsom-healthcare-legacy-becerra-budget/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Kristen Hwang]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Health]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[covid-19]]></category>
+		<category><![CDATA[Medi-Cal]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518423</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Gov. Gavin Newsom, wearing a face mask and navy suit, handles colorful cards beside a masked student at a classroom desk with a bottle of hand sanitizer." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Newsom steered California through COVID-19, helped undocumented immigrants get health insurance, and promised lower insulin prices. But state costs also doubled under his leadership.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Gov. Gavin Newsom, wearing a face mask and navy suit, handles colorful cards beside a masked student at a classroom desk with a bottle of hand sanitizer." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">California is about to trade one self-described “healthcare governor” for another. Perhaps no California governor expanded the state’s role in healthcare more than Gavin Newsom. But he leaves behind difficult financial decisions for Gov.-elect Xavier Becerra.</p>
+
+
+
+<p class="wp-block-paragraph">Surprised by a global pandemic, assailed by an often adversarial federal government and gifted a <a href="https://calmatters.org/commentary/2024/05/california-budget-surplus-became-deficit/">brief but hefty $97 billion surplus</a>, Newsom pushed dramatic changes in the Golden State — sometimes by design and sometimes by political necessity. But recent and persistent deficits also caused Newsom to pull back on his own plans.</p>
+
+
+
+<p class="wp-block-paragraph">“The Gov. Newsom of 2019 and 2020 is not the same Gov. Newsom of 2025 and 2026,” said Rachel Linn Gish, chief communications officer with Health Access California, a consumer advocacy group, pointing to Newsom’s early expansion ideas and more recent retreat.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.org/health/2026/08/medi-cal-the-cut-healthcare-threatened/">More Californians are insured than when Newsom took office</a> with the state achieving a historic low uninsured rate of 5% in 2024. He wasn’t afraid to wield the state’s outsized purchasing power and population like a cudgel with splashy announcements promising <a href="https://calmatters.org/health/2025/10/insulin-california-announcement/">cheaper insulin and prescription drugs</a> and a <a href="https://calmatters.org/health/2024/03/abortion-pill-california-stockpile/">stockpile of abortion medication</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Yet healthcare is one of the fastest growing costs in an overstretched state budget. In his second term, Newsom proposed rolling back some of the coverage expansions he had championed, including freezing enrollment for immigrants without legal status.</p>
+
+
+
+<p class="wp-block-paragraph">In a statement, spokesperson Lindsay Bribiescas said Newsom’s policies transformed healthcare. “Under the Newsom administration, healthcare has become more accessible, more affordable, and more accountable to the people who depend on it,” she said without answering specific questions.</p>
+
+
+
+<p class="wp-block-paragraph">These are the moments that defined Newsom’s healthcare record.</p>
+
+
+
+<h2 id="march-2020-the-first-statewide-covid-19-lockdown" class="wp-block-heading"><strong>March 2020: The first statewide COVID-19 lockdown</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The earliest known COVID-19 death in the U.S. happened in San Jose on Feb. 6, 2020, though it wasn’t linked to the virus until months later. On March 4, 2020, Newsom declared a state of emergency over the global pandemic. Two weeks later, he issued a statewide lockdown, ordering people to stay home to slow the spread of the virus. California was the first state to issue a lockdown.</p>
+
+
+
+<figure class="wp-block-image size-full"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="538" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2020/03/032520_ShelterinPlace_AW_sized_05.jpg?resize=780%2C538&#038;ssl=1" alt="A locked playground gate in San Francisco. Following an influx of park-goers over the weekend, Gov. Gavin Newsom has closed parking lots at state parks across the state in an effort to limit to spread of COVID-19. Photo by Anne Wernikoff for CalMatters" class="wp-image-107271"/><figcaption class="wp-element-caption">A locked playground gate in San Francisco on March 25, 2020. Following an influx of park-goers over the weekend, Gov. Gavin Newsom has closed parking lots at state parks across the state in an effort to limit to spread of COVID-19. Photo by Anne Wernikoff for CalMatters</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Those early days were marked by chaos and very little concrete information, said Dr. John Swartzberg, an infectious disease specialist and professor emeritus at UC Berkeley’s public health school.</p>
+
+
+
+<p class="wp-block-paragraph">“We were trying to make decisions that were predicated upon a brand new virus that no human being had ever experienced before,” Swartzberg said.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom’s decision to ask people to stay home was the right one, Swartzberg said, but he doesn’t think it’s fair to judge most of the state’s early actions with 2026 hindsight. He credits Newsom for giving daily updates, encouraging vaccination and getting a shot on TV.</p>
+
+
+
+<p class="wp-block-paragraph">In the first year of the pandemic, California’s COVID-19 mortality rate hovered in the bottom third among all states, according to <a href="https://www.cdc.gov/nchs/state-stats/deaths/covid19.html">Centers for Disease Control and Prevention data</a>. But as the pandemic rolled on and scientists learned more, Swartzberg said the state could have changed course faster. Outdoor spaces like beaches and parks should have opened. <a href="https://calmatters.org/education/2020/11/what-we-know-school-reopenings-california/">Schools, too, could have opened earlier</a> since kids faced little risk from the illness.</p>
+
+
+
+<p class="wp-block-paragraph">The state’s response also suffered after <a href="https://calmatters.org/health/2022/10/congenital-syphilis/">decades of underfunding public health</a>. <a href="https://calmatters.org/health/coronavirus/2020/07/coronavirus-covid-testing-california-newsom-differ-newsom/">California lagged many states on testing</a> in the first few months. Local health departments and hospitals relied on fax machines and phone calls to report deaths, cases and available hospital beds. When protective gear ran out, health workers reused masks and gloves.</p>
+
+
+
+<p class="wp-block-paragraph">In the midst of it, Newsom made an unforced error. He was caught <a href="https://www.sfchronicle.com/politics/article/Newsom-attended-French-Laundry-party-with-more-15725393.php">dining at the upscale French Laundry</a> in Napa County while he asked the rest of the state to stay masked and limit social contact. The dinner eroded trust in public health orders as a deadly surge in cases began, and it helped fuel a recall campaign that reached the ballot in 2021. He apologized, and the recall failed.</p>
+
+
+
+<p class="wp-block-paragraph">“The French Laundry became a symbolic act of who this administration is, right? Imposing rules on everyday Californians, but not following them himself,” said Sen. Suzette Martinez Valladares, a Republican from Lancaster and vice chair of the Senate health committee.</p>
+
+
+
+<p class="wp-block-paragraph">Still, public health experts interviewed for this story stand behind most of Newsom’s decisions, particularly the vaccine mandates.</p>
+
+
+
+<p class="wp-block-paragraph">“Vaccine mandates work,” said Dr. Art Reingold, an epidemiologist and former chair of the state’s COVID-19 scientific advisory committee. After the state required health workers and state employees to get vaccinated or tested, the <a href="https://abc7ny.com/post/california-covid-19-infection-rate-vaccination-requirements-vaccine-mandates/11165638/">transmission rate of COVID-19 plummeted to the lowest in the nation</a>. Vaccination rates reached 80% in 2022.</p>
+
+
+
+<h2 id="june-2022-california-becomes-an-abortion-safe-haven" class="wp-block-heading">June 2022: California becomes an abortion ‘safe haven’</h2>
+
+
+
+<p class="wp-block-paragraph">In 2021, as a conservative-leaning U.S. Supreme Court was set to hear arguments in a case challenging the constitutional right to abortion, Planned Parenthood and other reproductive rights organizations formed a state advisory group. They began educating lawmakers and Newsom on <a href="https://calmatters.org/health/2022/09/california-abortion-bills/">ways California could protect abortion</a>. On June 24, 2022, the Supreme Court overturned Roe v. Wade and eliminated federal abortion rights.</p>
+
+
+
+<p class="wp-block-paragraph">“That was a learning curve for (Newsom) to be honest on how quickly everything was going to happen and what the fallout would be,” said Jodi Hicks, president of Planned Parenthood Affiliates of California.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=780%2C519&#038;ssl=1" alt="Gov. Gavin Newsom displays a state bill signed by him shielding abortion providers and volunteers in California from civil judgments from out-of-state courts during a news conference in Sacramento on June 24, 2022." class="wp-image-314129" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/062422_Newsom_Signed_Bill_AP_CM_01-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Gov. Gavin Newsom displays a state bill he signed that shields abortion providers and volunteers in California from civil judgments from out-of-state courts during a news conference in Sacramento on June 24, 2022. Photo by Rich Pedroncelli, AP Photo<br></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">The governor declared California a “safe haven” for reproductive rights and backed a ballot initiative enshrining the right to abortion and contraceptives in the state constitution. He signed more than 50 reproductive health laws, and the state invested more than half a billion dollars to help clinics and patients, including a fund to help people from states with abortion bans travel to California.</p>
+
+
+
+<p class="wp-block-paragraph">“He really kept his promise to be a reproductive freedom governor,” Hicks said.</p>
+
+
+
+<p class="wp-block-paragraph">In 2025, President Donald Trump’s “One Big Beautiful Bill” achieved a longstanding conservative goal: Defunding Planned Parenthood. Five clinics in California closed almost immediately; <a href="https://calmatters.org/health/2025/10/california-gives-planned-parenthood-140-million-boost-to-keep-clinics-open/">others stopped offering primary care</a> and other basic services. Planned Parenthood stood to lose more than $300 million. With the state running deficits, Newsom partially filled the gap, committing $140 million to help clinics stay open.</p>
+
+
+
+<h2 id="march-2023-promises-of-state-made-insulin" class="wp-block-heading">March 2023: Promises of state-made insulin</h2>
+
+
+
+<p class="wp-block-paragraph">In 2023, Newsom announced California would make its own cheap, generic insulin, in partnership with nonprofit drug maker Civica Rx. He said it would take a year and pledged $100 million to the program, including $50 million to build a manufacturing plant in California.</p>
+
+
+
+<p class="wp-block-paragraph">That promise did not go according to plan. In 2025, <a href="https://calmatters.org/health/2025/01/insulin-production-gavin-newsom/">Civica had not begun clinical trials or applied for FDA approval</a>. Drug manufacturing and regulatory experts said no new drug could reach the market that fast.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?resize=780%2C519&#038;ssl=1" alt="Gov. Gavin Newsom stands with one hand covering his mouth and the other folded across his chest as he listens during a tour of a pharmaceutical facility. A person speaking in the foreground is out of focus, partially obscuring the view, while other attendees stand near Newsom." class="wp-image-503007" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/031823-Newsom-Insulin-GETTY-CM-01-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Gov. Gavin Newsom listens as former state Sen. Richard Pan speaks about the need to make insulin available to everyone for $30 during the Tour of the State of California at Kaiser Permanente&#8217;s Central Refill Pharmacy in Downey on March 18, 2023. Photo by Keith Birmingham, Pasadena Star-News via Getty Images</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Meanwhile, Newsom vetoed bills to cap diabetics’ out-of-pocket costs, saying they treated the symptom rather than the cause of high drug prices. He claimed the state’s goal of undercutting for-profit manufacturers like Eli Lilly, Novo Nordisk and Sanofi, helped force them to drop prices in 2024. Health economists called that unlikely, pointing instead to a federal Medicare rule change that penalized high insulin prices.</p>
+
+
+
+<p class="wp-block-paragraph">The state eventually pivoted, contracting with another company that already had an FDA-approved insulin product. In 2025, Newsom announced the state would begin selling <a href="https://calmatters.org/health/2025/10/insulin-california-announcement/">long-acting insulin pens for $11 under the brand CalRx</a>. The pens would hit shelves in 2026 and be interchangeable for glargine, the generic alternative for Lantus, a once-a-day injection that regulates blood sugar.</p>
+
+
+
+<p class="wp-block-paragraph">CalRx has since expanded, providing low-cost naloxone to local governments to fight opioid overdoses and albuterol to schools for kids with asthma. In both cases, the state used its outsized purchasing power to negotiate lower prices rather than make the drugs.</p>
+
+
+
+<p class="wp-block-paragraph">The state also never built the insulin manufacturing plant.</p>
+
+
+
+<h2 id="january-2024-medi-cal-opens-to-all-regardless-of-citizenship" class="wp-block-heading">January 2024: Medi-Cal opens to all regardless of citizenship</h2>
+
+
+
+<p class="wp-block-paragraph">Newsom’s most ambitious achievement allowed <a href="https://calmatters.org/health/2023/12/undocumented-health-insurance-new-california-laws-2024/">1.4 million low-income adult immigrants without legal residency to enroll in Medi-Cal</a> for the first time. Immigrant advocates praised the expansion of care for people who’d long been ineligible.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="520" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=780%2C520&#038;ssl=1" alt="Benefits counselor Perla Lopez assists an undocumented adult at St. John’s Community Health in Los Angeles on Dec. 19, 2023. Undocumented adults will become eligible for Medi-Cal health care coverage in the new year. Photo by Lauren Justice for CalMatters" class="wp-image-378557" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=1568%2C1046&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?resize=706%2C471&amp;ssl=1 706w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/12/121923_MediCal-Expansion_LJ_CM_07-1024x683.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Benefits counselor Perla Lopez assists an undocumented adult at St. John’s Community Health in Los Angeles on Dec. 19, 2023. Undocumented adults will become eligible for Medi-Cal health care coverage in the new year. Photo by Lauren Justice for CalMatters</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">“He should be the most proud of reaching those millions of people that didn&#8217;t have access before,” said former <a href="https://calmatters.org/health/2026/03/durazo-reverse-medical-undocumented-immigrants/">Sen. Maria Elena Durazo</a>, a Democrat and longtime labor activist who championed the expansion.</p>
+
+
+
+<p class="wp-block-paragraph">Advocates who worked for more than a decade on the expansion credit Newsom with winning over moderate Democrats.</p>
+
+
+
+<p class="wp-block-paragraph">“We never would have gotten as far as we did without the (leader) of California taking it on as the right thing to do; knowing it was hard; knowing that, yes, it costs money,” Linn Gish, with Health Access, said. “He took a big swing.”</p>
+
+
+
+<p class="wp-block-paragraph">About a year after finalizing the expansion, Newsom changed course. Facing a $12 billion budget shortfall, he proposed freezing enrollment for adults without legal status, and lawmakers approved it in the budget. Since Jan. 1, 2026, no new adults can sign up, and those who lose coverage over missing paperwork or a brief rise in income can&#8217;t re-enroll. Other cuts take place in 2027 partially due to federal rollbacks.</p>
+
+
+
+<p class="wp-block-paragraph">Enrollment among unauthorized immigrants has dropped 22% since the freeze began, according to state data. Joshua Stehlik, policy director for the California Immigrant Policy Center said more people remain covered than before the expansion but Newsom’s retreat on the program was disappointing.</p>
+
+
+
+<p class="wp-block-paragraph">“His record was a mixed one.”</p>
+
+
+
+<h2 id="june-2026-medi-cal-costs-more-than-double" class="wp-block-heading">June 2026: Medi-Cal costs more than double</h2>
+
+
+
+<p class="wp-block-paragraph">Covering more people came at a price. The Medi-Cal budget more than doubled under Newsom, from $96 billion to $222 billion in state and federal funds, according to the nonpartisan <a href="https://lao.ca.gov/Publications/Report/5146">Legislative Analyst’s Office</a>. Inflation, sicker patients and pandemic-era enrollment rules drove much of that growth, the analyst’s office found.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="524" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?resize=780%2C524&#038;ssl=1" alt="A patient at La Clinica in Oakland picks up her prescription on September 26, 2019. Photo by Anne Wernikoff for CalMatters" class="wp-image-194170" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?resize=1024%2C688&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?resize=300%2C201&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?resize=768%2C516&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?resize=1536%2C1031&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?resize=1200%2C806&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?resize=1568%2C1053&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?resize=400%2C269&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2021/07/092619_laclinica_AW_sized_06-1024x688.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">A patient at La Clinica in Oakland picks up her prescription  on Sept. 26, 2019. Photo by Anne Wernikoff for CalMatters</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Covering immigrants without legal status also added <a href="https://calmatters.org/health/2025/06/medi-cal-health-california-budget-legislature/">more than $12 billion annually</a>, all of it state money. In 2025, the state <a href="https://calmatters.org/health/2025/03/medi-cal-shortfall-worsens/">borrowed $6.2 billion for Medi-Cal</a>, in part because more immigrants without legal status signed up than anticipated.</p>
+
+
+
+<p class="wp-block-paragraph">Valladares, the top Republican in the Senate health committee, said Newsom expanded Medi-Cal “without planning for the financial consequences.”</p>
+
+
+
+<p class="wp-block-paragraph">“If you&#8217;re expanding coverage, it really doesn&#8217;t mean much if patients can&#8217;t find a doctor, if hospitals are closing, and the state can&#8217;t afford the promises that it&#8217;s making,” Valladares said.</p>
+
+
+
+<p class="wp-block-paragraph">Some critics also say affordability for the average consumer suffered under Newsom. He created the Office of Health Care Affordability, a new agency tasked with tackling long-term healthcare inflation, but he recently levied a new tax on health plans. <a href="https://calmatters.org/health/2026/10/california-mco-tax-lawsuit-premiums/">Insurers say the tax will cost families hundreds of dollars per year</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom avoided solving the state’s toughest budget questions, leaving Becerra to inherit the bill.</p>
+
+
+
+<p class="wp-block-paragraph">Becerra campaigned on his health policy expertise touting on his resume his time as President Joe Biden’s health secretary and experience defending the Affordable Care Act from the first Trump administration as the state’s former attorney general. But he faces a bleak financial outlook. The <a href="https://lao.ca.gov/Publications/Report/5214">Legislative Analyst’s Office projects three more years of budget shortfalls</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Advocates want new taxes rather than another round of cuts. Becerra hasn&#8217;t committed to a plan, but on the campaign trail he signaled interest in taxing large corporations that don&#8217;t provide health coverage to their workers.</p>
+
+
+
+<p class="wp-block-paragraph">On Jan. 10, when Becerra’s first budget is due, Californians will see how much it costs to be a “healthcare governor.”</p>
+
+
+
+<p class="wp-block-paragraph"><em>Supported by the California Health Care Foundation (CHCF), which works to ensure that people have access to the care they need, when they need it, at a price they can afford. Visit www.chcf.org to learn more.</em></p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518423</post-id><dc:modified>Fri, 18 Dec 2026 10:30:15 -0800</dc:modified>	</item>
+		<item>
+		<title>Newsom’s homelessness task force hasn’t cleared an encampment since 2025</title>
+		<link>https://calmatters.org/housing/homelessness/2026/12/newsom-safe-taskforce-stall/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Marisa Kendall]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Homelessness]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518438</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Workers in full-body protective gear and respirators use rakes to clear out a homeless encampment in a dirt lot on the side of the 110 Freeway with heavy traffic on the road." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Gov. Gavin Newsom’s SAFE task force promised to clear homeless camps and get people into shelter last year. After four months of clean-ups, it went silent.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Workers in full-body protective gear and respirators use rakes to clear out a homeless encampment in a dirt lot on the side of the 110 Freeway with heavy traffic on the road." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Task-Force-JCH-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">Gov. Gavin Newsom’s SAFE task force promised to clear homeless camps and get people into shelter last year. After four months of clean-ups, it went silent.</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">Gov. Gavin Newsom’s homelessness task force started out with a bang last year, clearing multiple encampments each month, removing truckloads of trash and pumping out <a href="https://www.gov.ca.gov/2025/09/23/governor-newsoms-safe-task-force-clears-los-angeles-encampment-partners-with-city-to-connect-people-with-shelter-and-care/">press releases</a> and photos.</p>
+
+
+
+<p class="wp-block-paragraph">Then, after just four months, the new task force went silent.</p>
+
+
+
+<p class="wp-block-paragraph">As Newsom leaves office, a look back at the task force he set up reveals it hasn’t removed an encampment since December 2025. While it was supposed to hit California’s 10 largest cities, it only made it to seven – skipping San Jose, Oakland and Bakersfield.</p>
+
+
+
+<p class="wp-block-paragraph">The State Action for Facilitation on Encampments <a href="https://calmatters.org/housing/homelessness/2025/08/newsom-homeless-encampments-task-force/">(SAFE) Task Force</a> launched in August 2025. It brought together representatives from six state agencies, including Caltrans, Highway Patrol, the housing department and the health department, to help remove encampments from state land – such as along highway medians or on and off ramps. It promised to connect people with services and move them into shelters.</p>
+
+
+
+<p class="wp-block-paragraph">The task force helped clear seven encampments between September and December 2025, in San Francisco, Los Angeles, Anaheim, Fresno, San Diego, Long Beach and Sacramento. It removed 218 people from those camps, all of whom were offered – by the respective city, not the task force – a shelter or temporary housing bed (except five that already had shelter), according to Roger Price, spokesperson for the California Interagency Council on Homelessness. Of those, about half (108 people) accepted a bed.</p>
+
+
+
+<p class="wp-block-paragraph">“The purpose of each SAFE operation was to resolve the encampment by connecting the people living there with an immediate place to stay and supportive services,” Price said in an email.</p>
+
+
+
+<p class="wp-block-paragraph">After that initial push, the effort hit some snags. The task force didn’t provide shelter beds or funding for temporary housing placements – that was all left up to each city. And it only targeted a very specific type of encampment: Large, high-priority camps on state right-of-ways. Not every city had camps that qualified for that type of state intervention. If a city did, it might not have enough shelter beds for everyone who lived there.</p>
+
+
+
+<p class="wp-block-paragraph">There was no announcement or public wind-down when the clean-ups stopped at the end of 2025. Instead, the task force quietly pivoted to other less high-profile tasks. In emails, Price said the task force worked with cities on their plans to address street homelessness during the 2026 World Cup games. Now, he said, it’s shifting its focus to El Niño preparations, working with cities to protect unsheltered residents from storms and flooding. He didn’t provide details on the World Cup or El Niño work.</p>
+
+
+
+<p class="wp-block-paragraph">The council on homelessness wouldn’t make someone from the task force available for an interview.</p>
+
+
+
+<p class="wp-block-paragraph">When asked why the task force hadn’t cleared an encampment – its original goal – since 2025, Price said there weren’t that many encampments that qualified for SAFE treatment.</p>
+
+
+
+<p class="wp-block-paragraph">“A SAFE operation required an encampment on state right-of-way that was also a priority for the local partner, with shelter immediately available for everyone living at the site,” he said. “Local partners have focused their resources on larger encampments, which are typically located outside state rights-of-way. As a result, there were fewer sites where those priorities aligned.”</p>
+
+
+
+<p class="wp-block-paragraph">He emphasized that the SAFE Task Force isn&#8217;t the only way the state clears encampments, as Caltrans did so on its own before the task force was created, and continues to do so now.</p>
+
+
+
+<h2 id="h-state-support-comes-without-beds" class="wp-block-heading">State support comes without beds</h2>
+
+
+
+<p class="wp-block-paragraph">When the task force launched last year, local leaders were excited about the promise of getting more state help.</p>
+
+
+
+<p class="wp-block-paragraph">Long Beach Mayor Rex Richardson <a href="https://www.gov.ca.gov/2025/09/04/what-they-are-saying-leaders-throughout-the-state-are-applauding-governor-newsoms-ongoing-strategies-to-reduce-homelessness/">called</a> it a “proactive and welcome opportunity.” San Francisco Mayor Daniel Lurie thanked the governor and Caltrans.</p>
+
+
+
+<p class="wp-block-paragraph">Advocates for the rights of unhoused people, meanwhile, remained wary, cautioning that sweeps don’t reduce homelessness – without permanent housing, all they accomplish is shuffling people from one temporary location to another.</p>
+
+
+
+<p class="wp-block-paragraph">The League of California Cities was optimistic, because the task force seemed to address a clear problem. Newsom at the time was <a href="https://calmatters.org/housing/homelessness/2025/05/newsom-encampment-sweep-ordinance/">pushing cities</a> to do more to crack down on encampments, but meanwhile, <a href="https://calmatters.org/housing/homelessness/2025/05/caltrans-homeless-encampment-sweep-bill/">cities were complaining</a> that some of their more pervasive camps were located on state land, where they had no authority to intervene. When the cities reached out to Caltrans about clearing those camps, it often took the state agency months to do anything, said Caroline Grinder, a legislative advocate for the League of California Cities.</p>
+
+
+
+<p class="wp-block-paragraph">Creating a task force of Caltrans and other useful state agencies to address those camps seemed like a promising idea, she said.</p>
+
+
+
+<p class="wp-block-paragraph">“That was our original reaction: ‘Oh great, this is a step forward,’” Grinder said.</p>
+
+
+
+<p class="wp-block-paragraph">Her hope was that it would work well in the 10 initial cities, and then expand to the many smaller cities also struggling with this issue, she said.</p>
+
+
+
+<p class="wp-block-paragraph">That expansion never happened.</p>
+
+
+
+<p class="wp-block-paragraph">In some cities, the type of support the task force was offering wasn’t particularly useful.</p>
+
+
+
+<p class="wp-block-paragraph">The task force cleared encampments only if there was a bed immediately available for everyone in the camp, Price said. But it was up to the city to provide that place to stay.</p>
+
+
+
+<p class="wp-block-paragraph">That posed a problem in Bakersfield. The city met with the task force in October 2025 to discuss clearing encampments, but didn’t move forward because the local shelters were full, said Bakersfield Police Department Capt. Nicole Anderberg, who oversees the city’s homeless response. Bakersfield also already was coordinating well with Caltrans at the time, and didn’t need help on that front.</p>
+
+
+
+<p class="wp-block-paragraph">“This SAFE Task Force didn’t actually come with any additional funding or options to house individuals in other locations,” she said, “so it’s my understanding that they decided to focus their efforts in other jurisdictions.”</p>
+
+
+
+<p class="wp-block-paragraph">In Long Beach, the task force helped clear a 25-person encampment along the freeway. But there was a lot of luck involved in making that happen, said Paul Duncan, the city’s Homeless Services Bureau manager. It just so happened that the city already was opening a new temporary housing site near the encampment in a converted motel, using money from the state’s <a href="https://calmatters.org/housing/2026/05/newsom-homekey-records/">Homekey program</a>. Everyone from the camp moved into that Homekey site.</p>
+
+
+
+<p class="wp-block-paragraph">But the task force’s actual involvement was limited. It helped the city coordinate the clearing, Duncan said. Once the residents moved out of the camp, Caltrans went in and cleaned up the trash left behind. And Highway Patrol monitored the operation.</p>
+
+
+
+<p class="wp-block-paragraph">“The SAFE task force was really more about cleanup than the actual solutions,” Duncan said. “The solution was really on the local jurisdiction to come up with.”</p>
+
+
+
+<p class="wp-block-paragraph">When it comes to actual solutions, Duncan would rather the state focus on providing funding – such as via its <a href="https://calmatters.org/housing/homelessness/2024/01/california-homeless-encampments-2/">Encampment Resolution Grant</a>, which gives cities money to help them remove encampments and get people into shelter.</p>
+
+
+
+<p class="wp-block-paragraph">San Jose Mayor Matt Mahan agrees. What his city needs, he said, is help funding the ongoing cost of operating shelters.</p>
+
+
+
+<p class="wp-block-paragraph">“To be honest, whether it’s a task force or a blue ribbon commission or whatever you might call it,” he said, “I’m just more interested in whether or not Sacramento is providing us with the tools and resources we need to end unsheltered homelessness.”</p>
+
+
+
+<p class="wp-block-paragraph">Meanwhile, in other cities, the state has yet to fix the communication issues between Caltrans and local governments, Grinder said. Caltrans entered into individual agreements with multiple cities in 2025 and 2026, including <a href="https://www.gov.ca.gov/2026/07/28/governor-newsom-expands-statewide-partnerships-with-additional-cities-to-clean-up-encampments-on-highways/">San Diego</a> and <a href="https://www.gov.ca.gov/2025/10/30/california-to-help-san-jose-lower-its-unsheltered-homelessness-through-new-cooperative-agreement/">San Jose</a>, that spell out how the city and the state agency will work together on encampments. But those agreements still tend to leave out smaller cities struggling to get Caltrans to address camps near roadways, Grinder said. To fix that, the League of California Cities co-sponsored a bill last year that would have required Caltrans to coordinate with local governments. That effort stalled and the bill, <a href="https://calmatters.digitaldemocracy.org/bills/b-32801">Senate Bill 569</a>, was gutted and amended to focus on an unrelated issue.</p>
+
+
+
+<p class="wp-block-paragraph">“There is more work to be done there,” Grinder said, “and hopefully we can see more collaboration there under the Becerra administration.”</p>
+
+
+
+<p class="wp-block-paragraph"><em>This article has been updated to clarify that Caltrans cleared encampments before the SAFE Task Force and continues to do so.</em></p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518438</post-id><dc:modified>Sat, 19 Dec 2026 07:40:15 -0800</dc:modified>	</item>
+		<item>
+		<title>California’s new booster seat law aims to keep older kids safe: ‘Kids are not small adults’</title>
+		<link>https://calmatters.org/health/2026/12/booster-seat-law-california/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Rebecca Plevin]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Health]]></category>
+		<category><![CDATA[children-and-youth]]></category>
+		<category><![CDATA[health]]></category>
+		<category><![CDATA[transportation]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518338</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A row of car seats on display on a shelf in a department store." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>A new law includes a five-step test to determine if it’s safe for kids ages 8 to 15 or who meet the height requirements to ride in a car without a booster seat.
+]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A row of car seats on display on a shelf in a department store." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120326-Car-Seat-AK-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">A new law includes a five-step test to determine if it’s safe for kids ages 8 to 15 or who meet the height requirements to ride in a car without a booster seat.
+</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">Parents, it’s time to check if your children’s seat belts fit.</p>
+
+
+
+<p class="wp-block-paragraph">California law previously required <a href="https://www.chp.ca.gov/programs-services/programs/child-safety-seats">children use belt-positioning booster seats</a> until they are at least 8 years old or reach a height of 4 feet, 9 inches. It said children ages 8 to 15 must be properly restrained by a booster seat or seat belt, and provided a technical description of correct seat belt fit.</p>
+
+
+
+<p class="wp-block-paragraph">Those requirements will continue, but starting in January the law will include updated guidance on appropriate seat belt fit, clarifying that drivers should use a <a href="https://www.cdph.ca.gov/Programs/CCDPHP/DCDIC/SACB/CDPH%20Document%20Library/Child%20Passenger%20Safety%20Program%20(VOSP)/CA_Carseat_Law_Change_Poster-English.pdf">five-step test</a> to determine if it’s safe for kids ages 8 to 15 or who meet the height requirements to ride without a booster.</p>
+
+
+
+<p class="wp-block-paragraph">The fit test requires that children sit with their backs flat against the seat of the car, with their knees bent over the end of the seat. It requires that their shoulder belts fit snugly across the middle of their chests and shoulders, and the lap belt sits low on their hips and touches their thighs. It says children should be able to remain seated this way for the whole trip.</p>
+
+
+
+<div class="wp-block-group alignright"><div class="wp-block-group__inner-container is-layout-constrained wp-block-group-is-layout-constrained">
+<div class="wp-block-group is-style-default sidebar-with-copy" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)"><div class="wp-block-group__inner-container is-layout-constrained wp-container-core-group-is-layout-3cdc1792 wp-block-group-is-layout-constrained">
+<h2 id="h-subhead-h2" class="wp-block-heading is-style-default has-normal-font-size">The 5-Step test requires:</h2>
+
+
+
+<ul class="wp-block-list">
+<li>Children can sit with their backs flat against the seat of the car</li>
+
+
+
+<li>Their knees bend over the end of the seat</li>
+
+
+
+<li>The shoulder belt fits snugly across the middle of their chest and shoulder, not their neck</li>
+
+
+
+<li>The lap belt sits low on their hips and touches their thighs</li>
+
+
+
+<li>Children can stay seated this way for the whole trip</li>
+</ul>
+
+
+
+<style>
+.sidebar-with-copy {
+	border-radius: 4px;
+	border: 1px solid #ccc;
+}
+
+.sidebar-with-copy h2 {
+	font-size: 24px;
+	margin-bottom: 0px;
+}
+
+.sidebar-with-copy p, .sidebar-with-copy li {
+    font-size: 0.9rem;
+    line-height: 1.3rem;
+}
+
+.sidebar-with-copy li {
+	margin-bottom: 10px;
+}
+</style>
+</div></div>
+</div></div>
+
+
+
+<p class="wp-block-paragraph">“The ages in the law did not change. What the law is asking families to do did not change,” said Jennifer Rubin, trauma prevention program manager at UC Davis Health. “What changed was the definition of proper seat belt fit for kids over 8.”</p>
+
+
+
+<p class="wp-block-paragraph">Drivers can be fined up to $486 for not properly using a seat belt or booster seat for children under age 16.</p>
+
+
+
+<p class="wp-block-paragraph">The fit test is designed to make it easier for both adults and kids to determine if youth can safely use seat belts in cars or need booster seats, said Stephanie Tombrello, retired executive director of SafetyBeltSafe U.S.A. Experts recommend doing the test regularly: Seat belts can vary from car to car, so a child may fit a seat belt correctly in one vehicle but still need a booster in another.</p>
+
+
+
+<p class="wp-block-paragraph">Children’s safety advocates say ensuring proper seat belt fit saves lives, and that booster seats help. Kids ages 8 to 12 were <a href="https://pubmed.ncbi.nlm.nih.gov/28427953/">less likely to be injured in a crash if they were in a booster seat</a>, as opposed to being restrained by a seat belt alone, according to a 2017 study analyzing more than a decade’s worth of motor vehicle collision data from Washington state. This age group also had the <a href="https://www.safekids.org/sites/default/files/documents/fast_facts_-_cps_ages_0-12_-_cps_month_2025_1.pdf">highest fatal injury rate in crashes</a> among kids under age 12 in 2023, according to Safe Kids Worldwide.</p>
+
+
+
+<p class="wp-block-paragraph">News of the law has sparked fury on the internet, as headlines and memes hype the possibility of California requiring teenagers to ride in booster seats. One opponent – Debra Desrosiers, the president of the Sutter Yuba Taxpayers Association – called the law “intrusive to parental rights,” saying it infringes on parents’ responsibility to keep their kids safe.</p>
+
+
+
+<p class="wp-block-paragraph">Assemblymember Lori Wilson, the Suisun City Democrat who authored the bill, said the controversy is shining a light on the importance of safe seat belt fit.</p>
+
+
+
+<p class="wp-block-paragraph">“My only silver lining is more people know about this law now and the accurate information, because of the misinformation,” Wilson said.</p>
+
+
+
+<h2 id="h-booster-seat-backlash" class="wp-block-heading">Booster seat backlash</h2>
+
+
+
+<p class="wp-block-paragraph">Traci Aoki-Tan, president of Safer Kids Greater Sacramento, a coalition dedicated to reducing the incidence of preventable childhood injuries, knows some kids might bristle at staying in a booster seat longer than their friends.</p>
+
+
+
+<p class="wp-block-paragraph">Her son – a self-described “fun-sized” kid – rode in a booster seat through middle school. She said he had a good-natured response to classmates’ questions about his “baby seat.”</p>
+
+
+
+<p class="wp-block-paragraph">“He learned to answer by saying, ‘My mom is a car seat technician, and she loves me so much she wouldn’t want anything to happen to me,’” she said.</p>
+
+
+
+<p class="wp-block-paragraph">Boosters lift kids up so seat belts cross their shoulders and pelvis, said Rubin of UC Davis Health.</p>
+
+
+
+<p class="wp-block-paragraph">“Booster seats are important because kids are not small adults,” Rubin said. “They’re built differently, and their bones and muscles aren’t quite strong enough for the seatbelts to protect them like they protect us.”</p>
+
+
+
+<p class="wp-block-paragraph">In the event of a collision, Rubin said, properly-fitted seatbelts help ensure that, “crash energy goes toward the strongest parts of their body, and not toward their soft belly or their spine.”</p>
+
+
+
+<p class="wp-block-paragraph">Dr. Stephanie Chao, medical director of the pediatric trauma program at Stanford Medicine Children’s Health, can tell when children injured in collisions were improperly restrained.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">They arrive in the emergency department with painful bruises across their waist or neck, an indication to her that patients’ ill-fitting seat belts didn’t cross their collarbones or lap as they’re supposed to. Markings left by seat belt straps, known in medical literature as “<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3902689/">seat belt signs</a>,” suggest that patients might also have serious internal injuries, she said.</p>
+
+
+
+<p class="wp-block-paragraph">“The scary part is not just a superficial injury that we see,” she said, “but it’s deeper down.”</p>
+
+
+
+<p class="wp-block-paragraph">Her message to parents: Do whatever it takes to make sure kids’ seat belts fit correctly.</p>
+
+
+
+<p class="wp-block-paragraph">“Seat belts have to be properly used for them to work,” Chao said. “If they don’t, not only do they not serve their safety purposes, but they can cause harm.”</p>
+
+
+
+<h2 id="h-cultural-shifts" class="wp-block-heading">Cultural shifts</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.digitaldemocracy.org/bills/b-30770">Assembly Bill 435</a> also originally proposed to ban smaller teenagers from sitting in the front seat. But legislators balked at the idea of <a href="https://calmatters.org/politics/2025/10/california-seat-belt-law/">curtailing the tradition of teens riding shotgun</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Child safety advocates acknowledged that it might take a cultural shift to keep older kids in booster seats until they can safely wear seat belts.</p>
+
+
+
+<p class="wp-block-paragraph">Rubin of UC Davis Health said booster seats should become part of parents’ safety considerations. If parents are arranging a get-together and they need to drive somewhere, she said, they could say: “How are we driving? Let’s talk together about if they need a booster seat or not.”</p>
+
+
+
+<p class="wp-block-paragraph">Tombrello, the longtime child passenger safety advocate, said she petitioned the federal government decades ago to require seat belts with shoulder straps in the back seats of vehicles. Like seat belts in back seats, she said, the booster seat requirement is a matter of safety.</p>
+
+
+
+<p class="wp-block-paragraph">“Once you have a social pattern,” she said, “people will do it.”</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518338</post-id><dc:modified>Thu, 17 Dec 2026 08:26:57 -0800</dc:modified>	</item>
+		<item>
+		<title>California educators&#8217; dense, indecipherable jargon alienates parents and voters</title>
+		<link>https://calmatters.org/commentary/2026/12/educators-jargon-alienate-california-parents/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Dan Walters]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Dan Walters]]></category>
+		<category><![CDATA[education]]></category>
+		<category><![CDATA[K-12 education]]></category>
+		<category><![CDATA[Xavier Becerra]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518352</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A group of students sits around a table arranging orange and pink word cards into sentences during a classroom activity. Only their hands and partial arms are visible as they interact with the cards." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Educators' chronic habit of speaking and writing in a language of their own is Xavier Becerra's problem. He will be appointing a new schools chief.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A group of students sits around a table arranging orange and pink word cards into sentences during a classroom activity. Only their hands and partial arms are visible as they interact with the cards." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/04/030725_Literacy_FM_CM_06.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">California’s public education system faces many difficult issues, particularly its <a href="https://calmatters.org/commentary/2026/01/california-education-spending-reading-scores/">chronic failure to improve its mediocre levels of academic achievement</a>.</p>
+
+
+
+<p class="wp-block-paragraph">In the most recent National Assessment of Educational Progress testing of reading ability, California’s fourth-grade scores ranked 37th vis-à-vis other states. Just 24% were proficient in the 2024 tests, down 2 percentage points from 2022.</p>
+
+
+
+<p class="wp-block-paragraph">Other educational challenges include <a href="https://www.ppic.org/blog/unpacking-californias-continued-school-enrollment-decline/" target="_blank" rel="noreferrer noopener">declining enrollment</a> and <a href="https://edpolicyinca.org/publications/unpacking-californias-chronic-absence-crisis-through-2024-25" target="_blank" rel="noreferrer noopener">high levels of truancy</a>, both of which impact local school finances because state funds are based on attendance.</p>
+
+
+
+<p class="wp-block-paragraph">These and other issues will become Xavier Becerra’s property when he becomes governor next month <a href="https://calmatters.org/education/k-12-education/2026/10/california-k-12-schools-2/" data-type="link" data-id="https://calmatters.org/education/k-12-education/2026/10/california-k-12-schools-2/">with expanded education authority</a>. The elected state superintendent of schools is now an advisory position, and the state Department of Education will be managed by the governor’s appointee.</p>
+
+
+
+<p class="wp-block-paragraph">One of many factors in California’s educational dilemma doesn’t appear on official lists or in legislation, but it affects how voters and parents perceive school governance. It’s the chronic habit of professional educators to speak and write in a language of their own.</p>
+
+
+
+<p class="wp-block-paragraph">The following passage is from a 2015 state Board of Education meeting in which — ironically — an advisor was explaining efforts to improve communication with parents and voters:</p>
+
+
+
+<p class="wp-block-paragraph">“The conversation around what we’re learning and the development of the evaluation rubric obviously applies in the context of accountability at the larger context. So what the specifics of really being able to build a larger system that emphasizes the cohesive framework that leads to a sense of how we are going to operationalize the demands and expectations in Ed Code around the rubric around how the components, then, of an accountability system that focuses on multiple measures and tries to, as several of you have said, weave the pieces together to help think about the context of the state priorities and how the guiding principles are a lens, we want to continue to develop the details.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;I have taken to using a picture of an iceberg in some of the presentations on accountability. There is a lot of agreement in some ways on the surface level. None of us would question the importance of the principles. It’s really below the surface in the huge picture I use of what does that really look like in an operationalized system.”</p>
+
+
+
+
+
+<p class="wp-block-paragraph">I would defy anyone to translate that into plain English. </p>
+
+
+
+<p class="wp-block-paragraph">And it’s not an isolated example of off-putting jargon that pollutes the education profession. I’ve written about the syndrome before and a <a href="https://www.theatlantic.com/newsletters/2026/12/america-public-schools-communication-problem-lausd/689732/">recent article in The Atlantic</a>, a magazine devoted to the public square, exposed it to a national audience.</p>
+
+
+
+<p class="wp-block-paragraph">Journalist Conor Friedersdorf launched his assault on education gibberish by quoting Alberto Carvalho, who until recently was superintendent of Los Angeles Unified School District. </p>
+
+
+
+<p class="wp-block-paragraph">“It is time for us to intensify the focus on what is most important to our students, and those who support them every single day, to inspire a theory of action that turns the impossible into the inevitable for everyone in the Los Angeles Unified family,&#8221; Carvalho once said.</p>
+
+
+
+<p class="wp-block-paragraph">“Under the guise of telling the public his priorities, Carvalho used language that failed to convey anything at all,” Friedersdorf wrote.</p>
+
+
+
+<p class="wp-block-paragraph">“In American public schools, the English language is in a bad way,” he continued. “In districts throughout the country, professional educators routinely communicate in writing so awful that no competent teacher would allow it in a freshman composition class. Impenetrable jargon, obscure acronyms, and dense legalese abound.”</p>
+
+
+
+<p class="wp-block-paragraph">Friedersdorf concluded, “Public schools are supposed to serve families of all abilities and backgrounds, and in a country where, as of 2021, 42% of children lived in a household where no parent had a college degree, clear language is especially vital.”</p>
+
+
+
+<p class="wp-block-paragraph">Yes it is.</p>
+
+
+
+<p class="wp-block-paragraph">California’s schools will not produce better outcomes until parents and voters become fully invested. But professional educators push them away by using a language that’s foreign to them.</p>
+
+
+
+<p class="wp-block-paragraph">It’s the very essence of counterproductive elitism.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518352</post-id><dc:modified>Thu, 17 Dec 2026 15:40:42 -0800</dc:modified>	</item>
+		<item>
+		<title>Newsom asks Supreme Court to add 2 justices to break stalemate over death penalty cases</title>
+		<link>https://calmatters.org/justice/2026/12/newsom-death-penalty-stalemate/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Jeanne Kuang]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 23:30:45 +0000</pubDate>
+				<category><![CDATA[Justice]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[california supreme court]]></category>
+		<category><![CDATA[criminal justice]]></category>
+		<category><![CDATA[death penalty]]></category>
+		<category><![CDATA[Gavin Newsom]]></category>
+		<category><![CDATA[Prisons]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518415</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A protester with white hair, sunglasses and gloves holds a yellow sign reading “Commute all death sentences,” with other demonstrators and a domed building in the background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Gov. Gavin Newsom is urging California Supreme Court to appoint temporary justices to resolve an impasse over his commutations of death sentences. One seat on the court is open because he waited more than a year to fill a vacancy. ]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A protester with white hair, sunglasses and gloves holds a yellow sign reading “Commute all death sentences,” with other demonstrators and a domed building in the background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-Hearing-AP-CM-05.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">Gov. Gavin Newsom is urging California Supreme Court to appoint temporary justices to resolve an impasse over his commutations of death sentences. One seat on the court is open because he waited more than a year to fill a vacancy. </p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">Gov. Gavin Newsom is asking the shorthanded California Supreme Court to seat more justices to consider his <a href="https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/" target="_blank" rel="noreferrer noopener">sweeping attempt to commute</a> the death sentences of hundreds of prisoners, after the court told him he was one vote short of the approval needed.</p>
+
+
+
+<p class="wp-block-paragraph">Late Monday, California Supreme Court Chief Justice Patricia Guerrero told Newsom in a letter that the justices <a href="https://calmatters.org/justice/2026/12/death-penalty-supreme-court-arguments/" target="_blank" rel="noreferrer noopener">had not reached a decision on the proposed commutations</a>: three supported Newsom’s request while two did not.</p>
+
+
+
+<p class="wp-block-paragraph">The court has seven seats. One is open because Newsom waited more than a year to fill a vacancy. Another justice who worked for Newsom prior to joining the bench, Kelli Evans, recused herself from the death penalty case.</p>
+
+
+
+<p class="wp-block-paragraph">State law requires Newsom to get the approval of four justices before reducing the sentences of people with multiple felony convictions, which applies to 382 of the state’s 548 condemned prisoners.</p>
+
+
+
+<p class="wp-block-paragraph">Guerrero’s letter gave Newsom until Friday to submit more information to the court in his commutations request for the prisoners with multiple convictions. The governor’s attorneys responded by asking her to appoint temporary justices to the Supreme Court from the state appellate courts. They pointed to standard practices in previous commutation cases and the court’s procedural operating manual.</p>
+
+
+
+<p class="wp-block-paragraph">A legal expert told CalMatters on Wednesday that even seating temporary justices would not resolve <a href="https://calmatters.org/justice/2026/12/death-penalty-commutations-supreme-court/" target="_blank" rel="noreferrer noopener">other legal and procedural questions</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom does not need court approval to commute the sentences of the other 166 death-sentenced prisoners to life without parole, and said Thursday that he will move forward with those actions in January before leaving office.</p>
+
+
+
+<p class="wp-block-paragraph">“We appreciate the Court’s opportunity to provide further information,” Diana Crofts-Pelayo, a spokesperson for Newsom, said. “We look forward to their final decision to ensure a full vote.”</p>
+
+
+
+<p class="wp-block-paragraph">The surprise deadlock <a href="https://calmatters.org/justice/2026/12/death-penalty-commutations-supreme-court/">threw into</a> limbo one of Newsom’s boldest and most controversial moves on crime and punishment, weeks before he leaves office.</p>
+
+
+
+<p class="wp-block-paragraph">He announced Nov. 5, two days after the midterm election, that he would seek to convert all of the state’s death sentences to life without parole, driven by his moral opposition to the death penalty. If approved, the commutations would wipe out more than a quarter of the nation’s death sentences.</p>
+
+
+
+<p class="wp-block-paragraph">The court has not disclosed how each of the five justices who heard arguments this week voted on Newsom’s request.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom this month nominated former California Senate President Pro Tem Darrell Steinberg to fill the vacancy on the court. Steinberg’s confirmation hearing is scheduled for Dec. 28. In his Thursday letter his attorneys asked Guerrero to seat two temporary justices, to seat one temporary justice and wait for Steinberg’s confirmation or to wait for Steinberg’s confirmation and proceed with just six justices hearing the case.</p>
+
+
+
+<p class="wp-block-paragraph">“On a question of such far-reaching importance, the Court should not deny the Governor&#8217;s request by a split 3-2 vote, where a majority of justices support the Governor&#8217;s request,” state solicitor general Samuel Harbourt wrote.</p>
+
+
+
+<p class="wp-block-paragraph">He also argued state law gives Newsom broad powers to commute sentences and that the request doesn’t differ from other commutations.</p>
+
+
+
+<p class="wp-block-paragraph">Justices on Monday had debated whether it makes a difference that Newsom sought to commute all death sentences en masse, rather than make appeals for individual prisoners. Some local prosecutors and other death penalty supporters had sought to block the commutations by arguing Newsom’s blanket move amounted to an attempt to broadly “repudiate” the death penalty, which voters have upheld in state law.</p>
+
+
+
+<p class="wp-block-paragraph">The legal wrangling over the commutations comes as a <a href="https://calmatters.org/justice/2026/11/death-penalty-california-whats-next/">landmark legal challenge</a> to California’s use of the death penalty is expected to make its way to the state Supreme Court in the next year.</p>
+
+
+
+<p class="wp-block-paragraph">Attorney General Rob Bonta recently said he <a href="https://calmatters.org/politics/2026/12/bonta-death-penalty-filing/">would not defend the death penalty</a> in that challenge, made by civil rights groups on the grounds the penalty has been applied with severe racial disparities. If the court decides in the groups’ favor, it would prevent prosecutors from seeking new death sentences.</p>
+
+
+
+<p class="wp-block-paragraph">California has not executed a prisoner since 2006, long before Newsom halted executions when he first took office in 2019. Voters in 2016 rejected a ballot measure to abolish capital punishment and approved one intended to speed up the practice.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518415</post-id><dc:modified>Thu, 17 Dec 2026 15:33:10 -0800</dc:modified>	</item>
+		<item>
+		<title>The California Supreme Court is defying norms in Newsom&#8217;s push to clear death row</title>
+		<link>https://calmatters.org/commentary/2026/12/california-supreme-court-norms-death-sentences/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Erwin Chemerinsky and James Thomson]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 22:23:24 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Justice]]></category>
+		<category><![CDATA[california supreme court]]></category>
+		<category><![CDATA[criminal justice]]></category>
+		<category><![CDATA[death penalty]]></category>
+		<category><![CDATA[Gavin Newsom]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518365</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Chief Justice Patricia Guerrero, right, speaks next to Associate Justice Carol A. Corrigan at the California Supreme Court in San Francisco, on May 8, 2024. The California Supreme Court heard arguments Wednesday about whether to remove a measure from the November ballot that would make it harder for state and local governments to raise taxes. Photo by Jeff Chiu, AP Photo Pool" decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=706%2C471&amp;ssl=1 706w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Newsom's move to empty death row is a matter of life and death for 548 people, and will be felt by individual Californians. Much of how the state Supreme Court has managed the request does not make sense.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Chief Justice Patricia Guerrero, right, speaks next to Associate Justice Carol A. Corrigan at the California Supreme Court in San Francisco, on May 8, 2024. The California Supreme Court heard arguments Wednesday about whether to remove a measure from the November ballot that would make it harder for state and local governments to raise taxes. Photo by Jeff Chiu, AP Photo Pool" decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?resize=706%2C471&amp;ssl=1 706w, https://i0.wp.com/calmatters.org/wp-content/uploads/2024/05/050824-CA-Supreme-Court-Arguments-CM-02.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<div class="wp-block-group cm-author-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+<p class="cm-detail-03 wp-block-paragraph">Guest Commentary written by</p>
+
+
+
+<div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="780" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=780%2C780&#038;ssl=1" alt="Erwin Chemerinsky" class="wp-image-518381 size-full" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=1024%2C1024&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=60%2C60&amp;ssl=1 60w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=1200%2C1200&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=800%2C800&amp;ssl=1 800w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=600%2C600&amp;ssl=1 600w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=400%2C400&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=200%2C200&amp;ssl=1 200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?resize=780%2C780&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky.jpg?w=1324&amp;ssl=1 1324w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Erwin_Chemerinsky-1024x1024.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /></figure><div class="wp-block-media-text__content">
+<h3 id="h-name" class="wp-block-heading">Erwin Chemerinsky</h3>
+
+
+
+<p class="wp-block-paragraph">Erwin Chemerinsky is the dean of UC Berkeley Law and Jesse H. Choper distinguished professor of law.</p>
+</div></div>
+
+
+
+<div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img data-recalc-dims="1" loading="lazy" decoding="async" width="475" height="475" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/unnamed-2.png?resize=475%2C475&#038;ssl=1" alt="James Thomson" class="wp-image-518374 size-full" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/unnamed-2.png?w=475&amp;ssl=1 475w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/unnamed-2.png?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/unnamed-2.png?resize=60%2C60&amp;ssl=1 60w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/unnamed-2.png?resize=400%2C400&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/unnamed-2.png?resize=200%2C200&amp;ssl=1 200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/unnamed-2.png?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 475px) 100vw, 475px" /></figure><div class="wp-block-media-text__content">
+<h3 id="h-name-1" class="wp-block-heading">James Thomson</h3>
+
+
+
+<p class="wp-block-paragraph">James Thomson is a capital defense attorney based in Berkeley.</p>
+</div></div>
+</div></div>
+
+
+
+<p class="wp-block-paragraph">The California Supreme Court’s handling of Gov. Gavin Newsom’s request for a recommendation to commute the state’s death sentences is baffling and disturbing.</p>
+
+
+
+<p class="wp-block-paragraph">On Monday, the <a href="https://calmatters.org/justice/2026/12/death-penalty-supreme-court-arguments/" data-type="link" data-id="https://calmatters.org/justice/2026/12/death-penalty-supreme-court-arguments/">court heard oral arguments</a> on <a href="https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/" data-type="link" data-id="https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/">the governor’s request</a> to clear death row. That afternoon, Chief Justice Patricia Guerrero <a href="https://www.documentcloud.org/documents/28990694-ca-supreme-court-rejects-newsom-commutations/" data-type="link" data-id="https://www.documentcloud.org/documents/28990694-ca-supreme-court-rejects-newsom-commutations/" target="_blank" rel="noreferrer noopener">sent a letter</a> to Newsom saying that he was one vote short of the needed four justices’ recommendation. Guerrero invited Newsom and those who participated in oral arguments to submit any additional materials or information for the court&#8217;s consideration by noon on Friday, before the justices issue a final ruling.</p>
+
+
+
+<p class="wp-block-paragraph">“Three justices have voted to issue a recommendation that would authorize the universal commutation of death sentences,&#8221; <a href="https://www.documentcloud.org/documents/28990694-ca-supreme-court-rejects-newsom-commutations/" data-type="link" data-id="https://www.documentcloud.org/documents/28990694-ca-supreme-court-rejects-newsom-commutations/" target="_blank" rel="noreferrer noopener">Guerrero wrote</a>, &#8220;and two justices have voted not to issue such a recommendation.” Under the California Constitution, four justices need to approve the commutation of death sentences when someone has other prior felony convictions.</p>
+
+
+
+<p class="wp-block-paragraph">Much about the court’s procedures and letter defied the norms of California’s appellate court practices, do not make sense and reflect poorly on the process.</p>
+
+
+
+<p class="wp-block-paragraph">First, Chief Justice Guerrero should have appointed two Court of Appeal justices so that seven justices participated in the decision. State Supreme Court Justice Kelli Evans recused herself because of her previous work on the death penalty with Newsom. There has also been a <a href="https://calmatters.org/politics/2026/12/darrell-steinberg-california-supreme-court/" data-type="link" data-id="https://calmatters.org/politics/2026/12/darrell-steinberg-california-supreme-court/">vacancy on the high court</a> since Justice Martin Jenkins retired last year. </p>
+
+
+
+<p class="wp-block-paragraph">The California Constitution allows the chief justice to appoint “pro tem” justices when there are fewer than seven participating. Indeed, the California Supreme Court’s <a href="https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2026-02/Supreme%20Court%20IOPPs%20February%2018%202026.pdf" data-type="link" data-id="https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2026-02/Supreme%20Court%20IOPPs%20February%2018%202026.pdf" target="_blank" rel="noreferrer noopener">rules of procedure</a> require pro tem appointments, and they have long been the practice. </p>
+
+
+
+<p class="wp-block-paragraph">The rules state: “When a justice is unavailable or disqualified to participate in a vote on a petition for review or other matter and four justices cannot agree on a disposition, the Chief Justice, pursuant to constitutional authority, assigns in alphabetical order &#8230; a Court of Appeal justice as a pro tempore justice to participate in the vote on the petition or matter.”</p>
+
+
+
+
+
+<p class="wp-block-paragraph">With only five justices participating and a requirement of approval by four, a full bench of seven is imperative for a robust exchange of views and, frankly, an outcome that warrants public confidence.</p>
+
+
+
+<p class="wp-block-paragraph">Guerrero can correct this misstep by appointing two justices who would participate in any future oral arguments and in the decision. Failing to do so would create the unfortunate appearance that the court did not follow the normal practice of appointing pro tem justices to increase the likelihood that a particular outcome would prevail. </p>
+
+
+
+<p class="wp-block-paragraph">Newsom appears to recognize this conflict and on Thursday <a href="https://htv-prod-media.s3.amazonaws.com/files/12-17-2026-supplemental-brief-of-governor-gavin-newsom-6b24578635356.pdf" data-type="link" data-id="https://htv-prod-media.s3.amazonaws.com/files/12-17-2026-supplemental-brief-of-governor-gavin-newsom-6b24578635356.pdf" target="_blank" rel="noreferrer noopener">asked the court to add more justices</a> to the case.</p>
+
+
+
+<p class="wp-block-paragraph">Second, the letter on Monday was opaque on crucial matters. Courts sometimes issue tentative rulings or orders for further briefing, and Guerrero’s letter was effectively both. In these circumstances, however, courts are specific about what questions remain in dispute and should be addressed in additional briefings. </p>
+
+
+
+<p class="wp-block-paragraph">Without knowing what has divided the court and why, the court is not only disregarding standard practice, but is hamstringing both the California solicitor general — who is representing Newsom — and <a href="https://calmatters.org/justice/2026/11/death-penalty-commutations-lawsuit/" data-type="link" data-id="https://calmatters.org/justice/2026/11/death-penalty-commutations-lawsuit/">the opponents of the commutations</a>. It wastes their resources and the court’s, diminishing the likelihood that either side will adequately address the source of disagreement.</p>
+
+
+
+<p class="wp-block-paragraph">The governor’s application is a matter of life and death for 548 people. The outcome either way will be felt by individual Californians and reverberate throughout the state’s criminal justice system for decades.</p>
+
+
+
+<p class="wp-block-paragraph">There still is time for the Guerrero to appoint pro tem justices and to provide the governor and counsel who are representing the opponents with clear guidance so that they can fully and fairly address the issues that have divided the court. </p>
+
+
+
+<p class="wp-block-paragraph">The California Supreme Court will be evaluated by how they handle this matter for a long time. It is incumbent upon the chief justice to ensure that the court follows its rules and does all that it can to ensure justice is done.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518365</post-id><dc:modified>Thu, 17 Dec 2026 14:27:02 -0800</dc:modified>	</item>
+		<item>
+		<title>New lawsuit claims $8.4 billion science bond voters just passed is unconstitutional</title>
+		<link>https://calmatters.org/health/2026/12/prop-38-lawsuit-california/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Mikhail Zinshteyn]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:35:01 +0000</pubDate>
+				<category><![CDATA[Elections]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Impact]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[ballot measure]]></category>
+		<category><![CDATA[election 2026]]></category>
+		<category><![CDATA[health]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518371</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Two people, one wearing a blue dress and the other a dark suit, pose outside a modern glass-fronted building with a landscaped courtyard." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Plaintiffs say Proposition 38 violates the California Constitution because the $8.4 billion bond measure used such specific language that only one nonprofit could be eligible for half of the bond funds.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Two people, one wearing a blue dress and the other a dark suit, pose outside a modern glass-fronted building with a landscaped courtyard." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081924-UCLA-Michelson-GETTY-CM-01-.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">Plaintiffs say Proposition 38 violates the California Constitution because the $8.4 billion bond measure used such specific language that only one nonprofit could be eligible for half of the bond funds.</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">Opponents of the recently passed proposition that will send billions of state dollars to a single health research institute <a href="https://www.documentcloud.org/documents/29002871-complaint-prop38-2/">are suing California officials</a>, alleging that the ballot measure violated California’s Constitution.<br><br>Voters <a href="https://calmatters.org/health/2026/11/california-election-2026-prop-38/">approved Proposition 38</a> in November, which permitted the state to issue up to $8.4 billion in bonds to conduct immunology and immunotherapy research, with a focus on Alzheimer&#8217;s disease, cancer and heart disease. The ballot language stipulates that a single, unnamed research institute will receive half the bond’s money to conduct research and partner with other researchers if it meets highly specific criteria. And that institute would have wide sway over how the rest of the funding is used.</p>
+
+
+
+<p class="wp-block-paragraph">The lawsuit builds on <a href="https://calmatters.org/politics/elections/2026/07/proposition-38-california/">CalMatters reporting</a> from this summer that showed that at the time the ballot measure was before voters, only one California research institute met its hyper-specific requirements: the California Institute for Immunology and Immunotherapy. The nonprofit’s board chair and chief financial backer is billionaire philanthropist Gary K. Michelson, who also wrote Prop. 38 and was by far the biggest donor to its campaign.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">It will cost taxpayers $500 million to $600 million a year for 20 years to pay off the bond. The Yes on Prop. 38 side raised some $71 million; the No side raised $12,000.</p>
+
+
+
+<p class="wp-block-paragraph">The lawsuit, filed in Los Angeles County Superior Court, claims that the ballot measure violated&nbsp; Article II of the state Constitution, which bars any initiative from naming or &#8220;identifying&#8221; a private corporation to perform a function or wield a power. The plaintiffs say that because the eligibility criteria were so narrow as to exclude all but one existing nonprofit, Prop. 38’s language effectively identifies a single organization as meeting the measure’s criteria. They want the proposition invalidated and are asking that the funds authorized by the measure not be released, including a $100 million startup loan to the institute getting half the bond funds.</p>
+
+
+
+<p class="wp-block-paragraph">The lawsuit names at least three California officials because of their formal role in overseeing the mechanics of Prop. 38: California Department of Public Health Director Erica Pan, state Treasurer Fiona Ma and Gov. Gavin Newsom.</p>
+
+
+
+<p class="wp-block-paragraph">The plaintiffs include David Panush, who co-chaired the No on Prop. 38 campaign; Steve Shoptaw, a doctor and UCLA health researcher; Loni Hancock, a former state senator; and several former analysts for the Legislative Analyst&#8217;s Office.<br><br>&#8220;Medical research funding should be allocated based on scientific merit, and not on the size of a billionaire&#8217;s checkbook,&#8221; said Dan Carson, another plaintiff, at a press conference. He’s a former staffer with the Legislative Analyst’s Office and a cancer survivor, according to the plaintiffs. “As a cancer survivor myself, of course, I believe in the use of public funding for medical research. But Prop. 38, as our lawsuit explains, is the wrong way to do this.”</p>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://calmatters.org/politics/elections/2026/07/proposition-38-california/#:~:text=How%20the%20bond%20seemingly%20points%20to%20one%20institute">proposition’s language states</a> half the bond money must go to one unnamed nonprofit that meets very specific criteria:</p>
+
+
+
+<ul class="wp-block-list">
+<li>It’s a nonprofit founded before 2025</li>
+
+
+
+<li>It focuses on immunology and immunotherapy research rather than research broadly</li>
+
+
+
+<li>It’s affiliated with a University of California campus with a medical center that serves a minimum number of patients. Currently only UCLA meets that threshold</li>
+
+
+
+<li>It must meet a minimum square footage requirement for the size of the research institute</li>
+
+
+
+<li>It received a minimum dollar amount in donations from funders, including for specific research endeavors</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">“This handful of opponents should be ashamed of themselves for filing a frivolous lawsuit that tries to stop life-saving medical research in its tracks after 7 million voters supported Prop. 38,” said Robin Swanson, Yes on Prop. 38 spokesperson. “The last thing millions of patients and their families need is another bureaucratic hurdle standing between them and a breakthrough treatment that could save their life or the life of a loved one.”<br><br>Prop. 38 doesn’t automatically hand the bond money to an institute. The measure’s language requires that the California Department of Public Health select the nonprofit that meets the measure’s rules. If it cannot find such a nonprofit, then the department is empowered to modify the selection criteria to award the bond funds to someone else.<br><br>How the department will determine which institute is eligible is unclear. “The California Department of Public Health is currently evaluating the ballot measure’s requirements, resource needs and implementation considerations. Additional details will be provided as planning efforts advance,” said Brian Micek, a spokesperson for the department who commented before the suit was filed.</p>
+
+
+
+<p class="wp-block-paragraph">The California Institute for Immunology and Immunotherapy had only three workers as of September even though it was supposed to employ more than 50 by the start of the year, <a href="https://calmatters.org/health/2026/11/prop-38-california-2/">CalMatters previously reported</a>. And as of last month, it had no CEO.</p>
+
+
+
+<p class="wp-block-paragraph">The institute is affiliated with UCLA through an agreement they signed in 2024 and is one of the large tenants of a UCLA research park currently under development.</p>
+
+
+
+<p class="wp-block-paragraph">The CEO of UCLA Health, who is among the four UCLA senior officials on the board of the institute, told UC officials last month that the Prop. 38 bond funds “will be a huge boon” to their efforts to hire employees.</p>
+
+
+
+<p class="wp-block-paragraph">That reliance on the bond funding signaled new confidence that the institute would receive the money. In July, Claudia Briggs, a spokesperson for the campaign to pass Prop. 38, said the measure <a href="https://calmatters.org/politics/elections/2026/10/prop-38-california/#:~:text=The%20Yes%20on%20Prop.%2038%20campaign%20has%20repeatedly%20refused%20to%20comment%20on%20whether%20the%20bond%20was%20written%20specifically%20for%20the%20immunology%20institute.%20Claudia%20Briggs">wasn’t written to exclude</a> all California nonprofits other than the California Institute for Immunology and Immunotherapy. By October, <a href="https://calmatters.org/politics/elections/2026/10/prop-38-california/#:~:text=The%20institute%20won%E2%80%99t%20get%20state%20bond%20money%20if%20it%20isn%E2%80%99t%20ready%20to%20begin%20work%2C%20%E2%80%9Cplain%20and%20simple%2C%E2%80%9D%20wrote%20Swanson%2C%20the">another spokesperson</a>, Swanson, said while the institute is “very likely” to qualify for the bond funds, it’s not a guarantee.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518371</post-id><dc:modified>Thu, 17 Dec 2026 14:14:58 -0800</dc:modified>	</item>
+	</channel>
+</rss>

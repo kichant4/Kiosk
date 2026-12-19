@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:npr="https://www.npr.org/rss/" xmlns:nprml="https://api.npr.org/nprml" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>NPR Topics: World</title>
+    <link>https://www.npr.org/templates/story/story.php?storyId=1004</link>
+    <description>International news, global reporting and analysis from NPR. Plus dispatches from NPR’s State of the World podcast.</description>
+    <language>en</language>
+    <copyright>Copyright 2024 NPR - For Personal Use Only</copyright>
+    <generator>Story API Shim 1.2.24</generator>
+    <lastBuildDate>Sat, 19 Dec 2026 14:34:19 -0500</lastBuildDate>
+    <image>
+      <url>https://media.npr.org/images/podcasts/primary/npr_generic_image_300.jpg?s=200</url>
+      <title>NPR Topics: World</title>
+      <link>https://www.npr.org/sections/world/</link>
+    </image>
+    <item>
+      <title>As in-laws take their property, these widows have no time to mourn</title>
+      <description>In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there&apos;s a campaign to protect the rights of dispossessed widows.</description>
+      <pubDate>Sat, 19 Dec 2026 06:58:09 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya</link>
+      <guid>https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg' alt='Dianah Kamande lost her home after her husband died. She started a support group for widows and went on to found the Come Together Widows and Orphans Organization. The group is a supporter of a new bill that would protect the rights of widows.'/><p>In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.</p><p>(Image credit: Khadija Farah for NPR)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-156274' />]]></content:encoded>
+      <dc:creator>Sophie Neiman</dc:creator>
+    </item>
+    <item>
+      <title>In Italy, a new generation of peace activists pushes back as European countries rearm</title>
+      <description>As Europe rearms in response to Russia&apos;s war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.</description>
+      <pubDate>Fri, 18 Dec 2026 18:51:57 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm</guid>
+      <content:encoded><![CDATA[<p>As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079681' />]]></content:encoded>
+      <dc:creator>Megan Williams</dc:creator>
+    </item>
+    <item>
+      <title>U.N. chief António Guterres bids farewell &apos;deeply troubled by the state of our world&apos;</title>
+      <description>Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an &quot;abiding faith in the power of multilateralism.&quot;</description>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg' alt='U.N. Secretary General António Guterres receives a standing ovation after speaking during the 81st United Nations General Assembly at the United Nations Headquarters in New York, on Sept. 22.'/><p>Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an "abiding faith in the power of multilateralism."</p><p>(Image credit: Angela Weiss)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081624' />]]></content:encoded>
+      <dc:creator>Michele Kelemen</dc:creator>
+    </item>
+    <item>
+      <title>Data centers are booming in Brazil. A climate fight is brewing</title>
+      <description>Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.</description>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg' alt='São Paulo is a key destination for data center developers. As the government considers giving tax breaks to data centers running on natural gas, Brazilian climate advocates are sounding the alarm.'/><p>Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.</p><p>(Image credit: Ryan Kellman)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071035' />]]></content:encoded>
+      <dc:creator>Julia Simon</dc:creator>
+    </item>
+    <item>
+      <title>After a rare glimpse inside Gaza, José Andrés says reconstruction &apos;cannot wait&apos;</title>
+      <description>World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.</description>
+      <pubDate>Fri, 18 Dec 2026 04:11:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F8e%2Fb3f64f84494baded9df98b5b74e9%2Fgettyimages-2298214351.jpg' alt='Two people row a boat near damaged buildings along the coast of Gaza City, Gaza Strip, on Oct. 5, 2026.'/><p>World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.</p><p>(Image credit: Faiz Qreqa)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6083943' />]]></content:encoded>
+      <dc:creator>Steve Inskeep</dc:creator>
+    </item>
+    <item>
+      <title>Britain&apos;s prime minister proposes abolishing the unelected House of Lords</title>
+      <description>Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected &quot;Senate of the Nations and Regions.&quot; </description>
+      <pubDate>Fri, 18 Dec 2026 04:06:24 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords</link>
+      <guid>https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/3500x2333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg' alt='Members of the House of Lords take their seats in the chamber for the State Opening of Parliament by Queen Elizabeth II, in the House of Lords at the Palace of Westminster in London, Dec. 19, 2019.'/><p>Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected "Senate of the Nations and Regions." </p><p>(Image credit: Aaron Chown)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6083932' />]]></content:encoded>
+      <dc:creator>Willem Marx</dc:creator>
+    </item>
+    <item>
+      <title>The EU fines TikTok $2 billion over its &apos;addictive&apos; design</title>
+      <description>European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.</description>
+      <pubDate>Thu, 17 Dec 2026 17:09:22 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok</link>
+      <guid>https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg' alt='A visitor passes the TikTok exhibition stands at the Gamescom computer gaming fair in Cologne, Germany, on Aug. 25, 2022.'/><p>European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.</p><p>(Image credit: Martin Meissner)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-160040' />]]></content:encoded>
+      <dc:creator>The Associated Press</dc:creator>
+    </item>
+    <item>
+      <title>Trump vetoes Epstein bill. And, SCOTUS to hear DOJ&apos;s appeal of E. Jean Carroll&apos;s case</title>
+      <description>President Trump&apos;s veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit&apos;s defendant because he made the statements as president.</description>
+      <pubDate>Thu, 17 Dec 2026 07:13:24 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick</link>
+      <guid>https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick</guid>
+      <content:encoded><![CDATA[<img src='undefined' alt='This photograph taken in Le-Perreux-sur-Marne, outside Paris on Feb. 9, 2026, shows undated pictures provided by the US Department of Justice on Jan. 30, 2026, as part of the Jeffrey Epstein files.'/><p>President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.</p><p>(Image credit: Martin Bureau)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-159899' />]]></content:encoded>
+      <dc:creator>Brittney Melton</dc:creator>
+    </item>
+    <item>
+      <title>Philippine senators find Sara Duterte guilty of having unexplained wealth</title>
+      <description>Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.</description>
+      <pubDate>Thu, 17 Dec 2026 05:22:33 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial</link>
+      <guid>https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x5144+0+0/resize/7716x5144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6c%2F8a%2F253293e14c5eb74f2061084ab2a7%2Fap26350344681522.jpg' alt='FILE - Philippines Vice President Sara Duterte answers questions during her impeachment trial at the Philippines Senate in Pasay city, Philippines, Friday, Dec. 4, 2026.'/><p>Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.</p><p>(Image credit: Aaron Favila)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6082614' />]]></content:encoded>
+      <dc:creator>The Associated Press</dc:creator>
+    </item>
+    <item>
+      <title>Four states are suing AI giants. New Mexico&apos;s attorney general explains why</title>
+      <description>Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.</description>
+      <pubDate>Thu, 17 Dec 2026 04:26:44 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez</link>
+      <guid>https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg' alt='New Mexico Attorney General Raúl Torrez speaks with former Meta engineer Arturo Béjar before a rally organized by Accountable Tech and Design It For Us calling on tech and social media companies to protect children and teens online on Jan. 31, 2024, in Washington, D.C.'/><p>Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.</p><p>(Image credit: Jemal Countess)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081325' />]]></content:encoded>
+      <dc:creator>Steve Inskeep</dc:creator>
+    </item>
+  </channel>
+</rss>

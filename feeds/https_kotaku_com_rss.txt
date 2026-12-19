@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:dcterms="http://purl.org/dc/terms/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+	>
+
+<channel>
+	<title>Kotaku</title>
+	<atom:link href="https://kotaku.com/feed" rel="self" type="application/rss+xml" />
+	<link>https://kotaku.com/</link>
+	<description>Gaming Reviews, News, Tips and More.</description>
+	<lastBuildDate>Sat, 19 Dec 2026 19:24:11 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>Long-Rumored, Extra-Violent Assembly Cut Of Gremlins Leaks Online</title>
+		<link>https://kotaku.com/long-rumored-extra-violent-assembly-cut-of-gremlins-leaks-online-2001011117</link>
+					<comments>https://kotaku.com/long-rumored-extra-violent-assembly-cut-of-gremlins-leaks-online-2001011117#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Kotzer]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 19:36:08 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Gremlins]]></category>
+		<category><![CDATA[Gremlins 3]]></category>
+		<category><![CDATA[Lost Media]]></category>
+		<category><![CDATA[Speilberg]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001011117</guid>
+
+					<description><![CDATA[Originally drafted as an R-rated horror comedy, the uncovered footage is a much more gruesome version of Joe Dante’s yuletide calamity]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2025/11/gremlins_1984_photo_1920x1080-8-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2025/11/gremlins_1984_photo_1920x1080-8-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2025/11/gremlins_1984_photo_1920x1080-8-1280x720.jpg" type="image/jpeg" length="285192" />
+	</item>
+		<item>
+		<title>New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence</title>
+		<link>https://kotaku.com/new-trailer-and-plot-details-for-naruto-shadow-rising-released-live-action-naruto-movie-credited-for-its-existence-2001011107</link>
+					<comments>https://kotaku.com/new-trailer-and-plot-details-for-naruto-shadow-rising-released-live-action-naruto-movie-credited-for-its-existence-2001011107#respond</comments>
+		
+		<dc:creator><![CDATA[Lewis Parker]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 19:00:56 +0000</pubDate>
+				<category><![CDATA[Anime]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Manga]]></category>
+		<category><![CDATA[Naruto]]></category>
+		<category><![CDATA[Shueisha]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001011107</guid>
+
+					<description><![CDATA[Destin Daniel Cretton's <i>Naruto</i> film is apparently what instigated the new manga's creation, according to creator Masashi Kishimoto]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Naruto-Project-Rasengan-official-artwork-Shueisha-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Naruto-Project-Rasengan-official-artwork-Shueisha-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Naruto-Project-Rasengan-official-artwork-Shueisha-1280x720.jpg" type="image/jpeg" length="788009" />
+	</item>
+		<item>
+		<title>Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation</title>
+		<link>https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097</link>
+					<comments>https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097#respond</comments>
+		
+		<dc:creator><![CDATA[Lewis Parker]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 13:01:04 +0000</pubDate>
+				<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Superhero]]></category>
+		<category><![CDATA[Avengers: Doomsday]]></category>
+		<category><![CDATA[Disney]]></category>
+		<category><![CDATA[Marvel]]></category>
+		<category><![CDATA[MCU]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001011097</guid>
+
+					<description><![CDATA[Fine, I'll do it myself]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg" type="image/jpeg" length="484739" />
+	</item>
+		<item>
+		<title>Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way</title>
+		<link>https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879</link>
+					<comments>https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 04:52:21 +0000</pubDate>
+				<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[Games]]></category>
+		<category><![CDATA[Halo]]></category>
+		<category><![CDATA[Skydance]]></category>
+		<category><![CDATA[Warcraft]]></category>
+		<category><![CDATA[Xbox]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010879</guid>
+
+					<description><![CDATA[If at first you don't succeed...]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Halo-news-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Halo-news-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Halo-news-1280x720.jpg" type="image/jpeg" length="664905" />
+	</item>
+		<item>
+		<title>GTA 6&#8242;s Rubber-Banding Problem Has Ruined Racing For Me</title>
+		<link>https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852</link>
+					<comments>https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852#respond</comments>
+		
+		<dc:creator><![CDATA[Lewis Parker]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 23:00:46 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Games]]></category>
+		<category><![CDATA[Burnout]]></category>
+		<category><![CDATA[Grand Theft Auto 6]]></category>
+		<category><![CDATA[GTA 6]]></category>
+		<category><![CDATA[Rockstar Games]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010852</guid>
+
+					<description><![CDATA[Rockstar auto-know better, but <i>GTA 6</i>’s races suck]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg" type="image/jpeg" length="972639" />
+	</item>
+		<item>
+		<title>Warhammer 40,000: Dawn of War 4 Is The Best At Forcing You Out Of Your Strategy Comfort Zone</title>
+		<link>https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829</link>
+					<comments>https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829#respond</comments>
+		
+		<dc:creator><![CDATA[Ash Parrish]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 22:45:22 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Games]]></category>
+		<category><![CDATA[Kotaku Game Diary]]></category>
+		<category><![CDATA[Warhammer 40K: Dawn Of War IV]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010829</guid>
+
+					<description><![CDATA[Or how I learned to stop turtling and embrace the Waaagh!]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/daw4kotakureview-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/daw4kotakureview-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/daw4kotakureview-1280x720.jpg" type="image/jpeg" length="579106" />
+	</item>
+		<item>
+		<title>Avengers: Doomsday: The Kotaku Review</title>
+		<link>https://kotaku.com/avengers-doomsday-review-robert-downey-jr-doctor-doom-steve-rogers-chris-evans-2001010859</link>
+					<comments>https://kotaku.com/avengers-doomsday-review-robert-downey-jr-doctor-doom-steve-rogers-chris-evans-2001010859#respond</comments>
+		
+		<dc:creator><![CDATA[Kenneth Shepard]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 21:32:41 +0000</pubDate>
+				<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[Reviews]]></category>
+		<category><![CDATA[Superhero]]></category>
+		<category><![CDATA[Avengers: Doomsday]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010859</guid>
+
+					<description><![CDATA[The MCU’s biggest crossover spends most of its runtime trying (and failing) to justify its existence]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/doomsday-2-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/doomsday-2-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/doomsday-2-1280x720.jpg" type="image/jpeg" length="393182" />
+	</item>
+		<item>
+		<title>Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There</title>
+		<link>https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822</link>
+					<comments>https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 20:00:43 +0000</pubDate>
+				<category><![CDATA[IRL]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[PS5]]></category>
+		<category><![CDATA[PS5 Pro]]></category>
+		<category><![CDATA[Sony]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010822</guid>
+
+					<description><![CDATA[The company does a lot of testing to ensure the PlayStation 5 works in extreme circumstances]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg" type="image/jpeg" length="111230" />
+	</item>
+		<item>
+		<title>Avengers: Doomsday Is Fantastic For The First 15 Minutes</title>
+		<link>https://kotaku.com/avengers-doomsday-is-fantastic-for-the-first-15-minutes-2001010817</link>
+					<comments>https://kotaku.com/avengers-doomsday-is-fantastic-for-the-first-15-minutes-2001010817#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 19:30:33 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[Avengers: Doomsday]]></category>
+		<category><![CDATA[Marvel]]></category>
+		<category><![CDATA[MCU]]></category>
+		<category><![CDATA[X-Men]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010817</guid>
+
+					<description><![CDATA[Things start out on a very high note]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/xmen-1-1280x721.jpg" medium="image" type="image/jpeg" width="1280" height="721" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/xmen-1-1280x721.jpg" width="1280" height="721" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/xmen-1-1280x721.jpg" type="image/jpeg" length="179558" />
+	</item>
+		<item>
+		<title>Valve Won&#8217;t Approve Third-Party Steam Events Trying To Fill The Gap Left By The Cancellation Of Next Fest</title>
+		<link>https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833</link>
+					<comments>https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 19:29:59 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Ai slop]]></category>
+		<category><![CDATA[Next Fest]]></category>
+		<category><![CDATA[Steam]]></category>
+		<category><![CDATA[Valve]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010833</guid>
+
+					<description><![CDATA[The company says that third-party events 'broadly centered around demo' don't fit newly updated Steam requirements]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2024/08/08e8070f2ec503f6cfb5d117ba69b95e-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2024/08/08e8070f2ec503f6cfb5d117ba69b95e-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2024/08/08e8070f2ec503f6cfb5d117ba69b95e-1280x720.jpg" type="image/jpeg" length="148520" />
+	</item>
+		<item>
+		<title>Despite Bad Reviews, Avengers: Doomsday Has Already Broken A Massive Box Office Record</title>
+		<link>https://kotaku.com/despite-bad-reviews-avengers-doomsday-has-already-broken-a-massive-box-office-record-2001010816</link>
+					<comments>https://kotaku.com/despite-bad-reviews-avengers-doomsday-has-already-broken-a-massive-box-office-record-2001010816#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 19:16:53 +0000</pubDate>
+				<category><![CDATA[Box Office]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Superhero]]></category>
+		<category><![CDATA[Avengers: Doomsday]]></category>
+		<category><![CDATA[Doomsday]]></category>
+		<category><![CDATA[MCU]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010816</guid>
+
+					<description><![CDATA[The new MCU movie just made more money than any other film via Thursday previews]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/doomsday1.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/doomsday1.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/doomsday1.jpg" type="image/jpeg" length="73257" />
+	</item>
+		<item>
+		<title>GTA 6&#8242;s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More</title>
+		<link>https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775</link>
+					<comments>https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 18:30:03 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Cyberleek]]></category>
+		<category><![CDATA[Grand Theft Auto 6]]></category>
+		<category><![CDATA[GTA 6]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010775</guid>
+
+					<description><![CDATA[Keep in mind that all of these mods are built on top of a version of <i>GTA 6</i> that was vibe-coded from a leaked Xbox build]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg" type="image/jpeg" length="62952" />
+	</item>
+		<item>
+		<title>A PS1 RPG Classic Has Mysteriously Appeared On Steam And Everyone’s Worried It’s A Rogue AI Port</title>
+		<link>https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807</link>
+					<comments>https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807#respond</comments>
+		
+		<dc:creator><![CDATA[Alicia Haddick]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 18:00:48 +0000</pubDate>
+				<category><![CDATA[Retro]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Alundra]]></category>
+		<category><![CDATA[PS1]]></category>
+		<category><![CDATA[RPG]]></category>
+		<category><![CDATA[Steam]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010807</guid>
+
+					<description><![CDATA[<i>Alundra</i> deserves a proper remaster]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/alundras.jpg" medium="image" type="image/jpeg" width="852" height="477" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/alundras.jpg" width="852" height="477" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/alundras.jpg" type="image/jpeg" length="239556" />
+	</item>
+		<item>
+		<title>Avengers: Doomsday Is The MCU’s Rise Of Skywalker</title>
+		<link>https://kotaku.com/avengers-doomsday-post-credits-tony-stark-iron-man-variant-reaction-2001010795</link>
+					<comments>https://kotaku.com/avengers-doomsday-post-credits-tony-stark-iron-man-variant-reaction-2001010795#respond</comments>
+		
+		<dc:creator><![CDATA[Kenneth Shepard]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 17:38:21 +0000</pubDate>
+				<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Superhero]]></category>
+		<category><![CDATA[Avengers: Doomsday]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010795</guid>
+
+					<description><![CDATA[(Derogatory)]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/doom-1-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/doom-1-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/doom-1-1280x720.jpg" type="image/jpeg" length="373157" />
+	</item>
+		<item>
+		<title>Pokémon Is Selling $100 Blobs Of Glass And I Want One</title>
+		<link>https://kotaku.com/pokemon-evolution-stones-replica-center-thunder-stone-raichu-2001010768</link>
+					<comments>https://kotaku.com/pokemon-evolution-stones-replica-center-thunder-stone-raichu-2001010768#respond</comments>
+		
+		<dc:creator><![CDATA[Kenneth Shepard]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 17:00:01 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Pokemon]]></category>
+		<category><![CDATA[Pokémon]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010768</guid>
+
+					<description><![CDATA[Who’s ready to fistfight a scalper with me?]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/pikathunderstone-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/pikathunderstone-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/pikathunderstone-1280x720.jpg" type="image/jpeg" length="428693" />
+	</item>
+		<item>
+		<title>The Best RPGs Of 2026</title>
+		<link>https://kotaku.com/the-best-rpgs-of-2026-2001010395</link>
+					<comments>https://kotaku.com/the-best-rpgs-of-2026-2001010395#respond</comments>
+		
+		<dc:creator><![CDATA[Ash Parrish]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:30:10 +0000</pubDate>
+				<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Best RPGs]]></category>
+		<category><![CDATA[Crimson Desert]]></category>
+		<category><![CDATA[Queen's Domain]]></category>
+		<category><![CDATA[The Blood of Dawnwalker]]></category>
+		<category><![CDATA[The Witcher 3 Remasterd]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010395</guid>
+
+					<description><![CDATA[A famine year before the feast coming in 2027]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/FINAL-Best-RPGS-2026-1-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/FINAL-Best-RPGS-2026-1-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/FINAL-Best-RPGS-2026-1-1280x720.jpg" type="image/jpeg" length="359460" />
+	</item>
+		<item>
+		<title>Scrapscrap Is A Gloriously Compelling Incremental Game About Smashing Up Trash</title>
+		<link>https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307</link>
+					<comments>https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307#respond</comments>
+		
+		<dc:creator><![CDATA[John Walker]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:00:11 +0000</pubDate>
+				<category><![CDATA[Impressions]]></category>
+		<category><![CDATA[Incremental]]></category>
+		<category><![CDATA[Maison Bap]]></category>
+		<category><![CDATA[Scrapscrap]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010307</guid>
+
+					<description><![CDATA[Clean up humanity's mess one punch at a time]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/scrap00-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/scrap00-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/scrap00-1280x720.jpg" type="image/jpeg" length="840567" />
+	</item>
+		<item>
+		<title>Hitman Studio Says &#8216;Everything We Do Is With A Soul,&#8217; But Is Exploring Using AI To &#8216;Boost Some Workflows&#8217;</title>
+		<link>https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740</link>
+					<comments>https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 15:15:03 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[007 First Light]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[IO Interactive]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010740</guid>
+
+					<description><![CDATA[There was no AI used in the making of <i>007 First Light</i>]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2025/07/348d5a68ae059e64666663ddc1e44c03-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2025/07/348d5a68ae059e64666663ddc1e44c03-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2025/07/348d5a68ae059e64666663ddc1e44c03-1280x720.jpg" type="image/jpeg" length="72374" />
+	</item>
+		<item>
+		<title>The State Of Steam In 2026</title>
+		<link>https://kotaku.com/the-state-of-steam-in-2026-2001010055</link>
+					<comments>https://kotaku.com/the-state-of-steam-in-2026-2001010055#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 15:00:12 +0000</pubDate>
+				<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[Steam]]></category>
+		<category><![CDATA[Valve]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010055</guid>
+
+					<description><![CDATA[Valve's popular storefront should have had a great year...]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/STEAM2026-fix-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/STEAM2026-fix-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/STEAM2026-fix-1280x720.jpg" type="image/jpeg" length="47325" />
+	</item>
+		<item>
+		<title>Nintendo&#8217;s Holding A Zelda Movie Direct Next Week So There&#8217;s A Good Chance We&#8217;re Finally Getting A Trailer</title>
+		<link>https://kotaku.com/theres-a-good-chance-we-get-a-trailer-for-the-legend-of-zelda-movie-next-week-2001010726</link>
+					<comments>https://kotaku.com/theres-a-good-chance-we-get-a-trailer-for-the-legend-of-zelda-movie-next-week-2001010726#respond</comments>
+		
+		<dc:creator><![CDATA[Ash Parrish]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:26:58 +0000</pubDate>
+				<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[IRL]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Nintendo]]></category>
+		<category><![CDATA[The Legend of Zelda]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001010726</guid>
+
+					<description><![CDATA[It's finally time]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2025/07/2f41514d37571d99247cfffb8067c639.jpg" medium="image" type="image/jpeg" width="1000" height="562" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2025/07/2f41514d37571d99247cfffb8067c639.jpg" width="1000" height="562" />
+		<enclosure url="https://kotaku.com/app/uploads/2025/07/2f41514d37571d99247cfffb8067c639.jpg" type="image/jpeg" length="56038" />
+	</item>
+	</channel>
+</rss>

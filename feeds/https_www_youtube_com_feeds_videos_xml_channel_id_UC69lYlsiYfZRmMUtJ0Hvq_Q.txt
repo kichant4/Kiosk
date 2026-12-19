@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC69lYlsiYfZRmMUtJ0Hvq_Q"/>
+ <id>yt:channel:69lYlsiYfZRmMUtJ0Hvq_Q</id>
+ <yt:channelId>69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+ <title>Interval</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q"/>
+ <author>
+  <name>Interval</name>
+  <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+ </author>
+ <published>2026-08-17T19:59:12+00:00</published>
+ <entry>
+  <id>yt:video:3G6WL6oEMZ0</id>
+  <yt:videoId>3G6WL6oEMZ0</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Newest ChatGPT Model Recovers Shredded Epstein Files</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/3G6WL6oEMZ0"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-17T20:14:23+00:00</published>
+  <updated>2026-12-18T00:48:17+00:00</updated>
+  <media:group>
+   <media:title>Newest ChatGPT Model Recovers Shredded Epstein Files</media:title>
+   <media:content url="https://www.youtube.com/v/3G6WL6oEMZ0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/3G6WL6oEMZ0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>The latest model of ChatGPT was successfully used to recover 182 shredded Epstein files the FBI previously released.</media:description>
+   <media:community>
+    <media:starRating count="185" average="5.00" min="1" max="5"/>
+    <media:statistics views="1428"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:U8aLog2BQag</id>
+  <yt:videoId>U8aLog2BQag</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>A Guide For When Banks Go Down</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/U8aLog2BQag"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-16T22:24:52+00:00</published>
+  <updated>2026-12-17T00:29:25+00:00</updated>
+  <media:group>
+   <media:title>A Guide For When Banks Go Down</media:title>
+   <media:content url="https://www.youtube.com/v/U8aLog2BQag?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/U8aLog2BQag/hqdefault.jpg" width="480" height="360"/>
+   <media:description>The Canadian government published an emergency guide for potential cyberattacks. This comes the same day the UK warned that banks might be targeted next.</media:description>
+   <media:community>
+    <media:starRating count="7714" average="5.00" min="1" max="5"/>
+    <media:statistics views="132885"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Y7-7Sd8Iyao</id>
+  <yt:videoId>Y7-7Sd8Iyao</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>New ChatGPT Model Guesses Passwords From Video</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Y7-7Sd8Iyao"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-16T16:20:29+00:00</published>
+  <updated>2026-12-16T19:24:28+00:00</updated>
+  <media:group>
+   <media:title>New ChatGPT Model Guesses Passwords From Video</media:title>
+   <media:content url="https://www.youtube.com/v/Y7-7Sd8Iyao?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Y7-7Sd8Iyao/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="1550" average="5.00" min="1" max="5"/>
+    <media:statistics views="16476"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Ok2Hi8sXF4c</id>
+  <yt:videoId>Ok2Hi8sXF4c</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Dangerous AI Incident Could Be Weeks Away</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Ok2Hi8sXF4c"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-15T17:49:44+00:00</published>
+  <updated>2026-12-15T22:11:09+00:00</updated>
+  <media:group>
+   <media:title>Dangerous AI Incident Could Be Weeks Away</media:title>
+   <media:content url="https://www.youtube.com/v/Ok2Hi8sXF4c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Ok2Hi8sXF4c/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="164" average="5.00" min="1" max="5"/>
+    <media:statistics views="1831"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:oF8z99w1clk</id>
+  <yt:videoId>oF8z99w1clk</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Andrey X on What's Next for Israel, the Occupied West Bank, Palestinians</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=oF8z99w1clk"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-15T03:11:28+00:00</published>
+  <updated>2026-12-17T21:31:06+00:00</updated>
+  <media:group>
+   <media:title>Andrey X on What's Next for Israel, the Occupied West Bank, Palestinians</media:title>
+   <media:content url="https://www.youtube.com/v/oF8z99w1clk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/oF8z99w1clk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Andrey X was recently expelled from the West Bank as part of a mass escalation by the outgoing Netanyahu, settler-terrorist led government. The Israeli government is also currently in the process of revoking his passport.
+
+Andrey has spent the last few years on the ground, often putting his life on the line as he documented atrocities against the Palestinian people. Today we dive into the most horrific experiences he's witnessed, his thoughts on what the next chapter looks like for the Israeli government and oppression of Palestinians, and even a violent abduction by settlers in October which left him with a concussion.
+
+We publish all episodes first, exclusively on the Interval App, and also host episodes Monday through Friday on all the stories that matter most, especially the ones that are getting suppressed. 
+
+Our small team of journalists are fighting censorship one story at a time. 
+
+You can find us on the Apple App store here: https://apps.apple.com/us/app/interval-news/id6756529560 
+
+And the Google Play store here: https://play.google.com/store/apps/details?id=com.intervalcollective.news&amp;hl=en_US
+
+Activists/Journalists to follow on IG:
+@ahmed.alrajabi
+@pascale_comte 
+@purelypalestine 
+@adele.shoko 
+@basilaladraa 
+@infinite_jaz</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="555"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MQCcfPznkbY</id>
+  <yt:videoId>MQCcfPznkbY</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Off Duty CPB Officer Kills Mother of Two</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/MQCcfPznkbY"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-14T19:57:58+00:00</published>
+  <updated>2026-12-17T21:29:47+00:00</updated>
+  <media:group>
+   <media:title>Off Duty CPB Officer Kills Mother of Two</media:title>
+   <media:content url="https://www.youtube.com/v/MQCcfPznkbY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MQCcfPznkbY/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="1147" average="5.00" min="1" max="5"/>
+    <media:statistics views="7421"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wHhmeZ8Jj9A</id>
+  <yt:videoId>wHhmeZ8Jj9A</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Milwaukee Mosque Responses</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/wHhmeZ8Jj9A"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-12T22:39:19+00:00</published>
+  <updated>2026-12-15T21:54:52+00:00</updated>
+  <media:group>
+   <media:title>Milwaukee Mosque Responses</media:title>
+   <media:content url="https://www.youtube.com/v/wHhmeZ8Jj9A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wHhmeZ8Jj9A/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="159" average="5.00" min="1" max="5"/>
+    <media:statistics views="2215"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NaAUXXkqiuk</id>
+  <yt:videoId>NaAUXXkqiuk</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>China Unveils Terrifying Humanoid Robots</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/NaAUXXkqiuk"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-11T22:24:31+00:00</published>
+  <updated>2026-12-14T21:55:20+00:00</updated>
+  <media:group>
+   <media:title>China Unveils Terrifying Humanoid Robots</media:title>
+   <media:content url="https://www.youtube.com/v/NaAUXXkqiuk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NaAUXXkqiuk/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="1144" average="5.00" min="1" max="5"/>
+    <media:statistics views="28652"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XpuUTAv_PUA</id>
+  <yt:videoId>XpuUTAv_PUA</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>The FBI Is Warning Us About This Tool</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/XpuUTAv_PUA"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-10T19:04:05+00:00</published>
+  <updated>2026-12-13T21:10:49+00:00</updated>
+  <media:group>
+   <media:title>The FBI Is Warning Us About This Tool</media:title>
+   <media:content url="https://www.youtube.com/v/XpuUTAv_PUA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XpuUTAv_PUA/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="101" average="5.00" min="1" max="5"/>
+    <media:statistics views="2526"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:OmG0BXxneG8</id>
+  <yt:videoId>OmG0BXxneG8</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Microsoft Warns AI Invented New Language Humans Don’t Understand</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/OmG0BXxneG8"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-10T18:52:42+00:00</published>
+  <updated>2026-12-13T21:08:32+00:00</updated>
+  <media:group>
+   <media:title>Microsoft Warns AI Invented New Language Humans Don’t Understand</media:title>
+   <media:content url="https://www.youtube.com/v/OmG0BXxneG8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/OmG0BXxneG8/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="71" average="5.00" min="1" max="5"/>
+    <media:statistics views="856"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:r_tGgwD9-hQ</id>
+  <yt:videoId>r_tGgwD9-hQ</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Israel Moves to Revoke Andrey’s Passport</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/r_tGgwD9-hQ"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-09T18:48:12+00:00</published>
+  <updated>2026-12-12T23:05:26+00:00</updated>
+  <media:group>
+   <media:title>Israel Moves to Revoke Andrey’s Passport</media:title>
+   <media:content url="https://www.youtube.com/v/r_tGgwD9-hQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/r_tGgwD9-hQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="37" average="5.00" min="1" max="5"/>
+    <media:statistics views="464"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:oRTn5ZcZQqM</id>
+  <yt:videoId>oRTn5ZcZQqM</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Tech Companies Warn ‘This Is Not a Drill’ After Mysterious AI Briefing</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=oRTn5ZcZQqM"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-05T03:50:53+00:00</published>
+  <updated>2026-12-07T22:54:50+00:00</updated>
+  <media:group>
+   <media:title>Tech Companies Warn ‘This Is Not a Drill’ After Mysterious AI Briefing</media:title>
+   <media:content url="https://www.youtube.com/v/oRTn5ZcZQqM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/oRTn5ZcZQqM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>In today's episode of Interval Daily, big tech companies issued a rare, joint warning saying, &quot;this is no longer a drill&quot; after being briefed on mysterious AI discoveries, that they're not disclosing but are related to encryption. 
+
+For our second story, two mosques in Texas were destroyed in suspected arson attacks. The potential hate crime received no response from local officials or national leaders. For our third story, Amazon has removed most AI toys after NBC found that they were spewing graphic answers from sexual violence to historical massacres, and even misspelling words. These toys were sold and marketed to children as young as three. 
+
+We hope you'll find us on the Interval app where we still have freedom of speech and aren't at the mercy of any algorithms. We host daily episodes on all the stories that matter most, especially the ones that are getting suppressed.
+
+Our small team of journalists are fighting censorship one story at a time. 
+
+You can find us on the Apple App store here: https://apps.apple.com/us/app/interval-news/id6756529560 
+
+And the Google Play store here: https://play.google.com/store/apps/details?id=com.intervalcollective.news&amp;hl=en_US</media:description>
+   <media:community>
+    <media:starRating count="61" average="5.00" min="1" max="5"/>
+    <media:statistics views="1332"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kqVjv_OWx7s</id>
+  <yt:videoId>kqVjv_OWx7s</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Major tech companies issued a rare joint statement, warning about major encryption vulnerabilities</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/kqVjv_OWx7s"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-04T02:55:33+00:00</published>
+  <updated>2026-12-06T21:07:51+00:00</updated>
+  <media:group>
+   <media:title>Major tech companies issued a rare joint statement, warning about major encryption vulnerabilities</media:title>
+   <media:content url="https://www.youtube.com/v/kqVjv_OWx7s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kqVjv_OWx7s/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="105" average="5.00" min="1" max="5"/>
+    <media:statistics views="2704"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2NFibZNWxkY</id>
+  <yt:videoId>2NFibZNWxkY</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Report on Israeli Military Using Palestinians As Human Shields, Dubbed 'Mosquito Protocol'</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=2NFibZNWxkY"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-12-03T02:36:16+00:00</published>
+  <updated>2026-12-05T21:07:00+00:00</updated>
+  <media:group>
+   <media:title>Report on Israeli Military Using Palestinians As Human Shields, Dubbed 'Mosquito Protocol'</media:title>
+   <media:content url="https://www.youtube.com/v/2NFibZNWxkY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2NFibZNWxkY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>In today's episode of Interval Daily, leaked plans obtained by ProPublica reveal the Trump Administrations moves to overhaul the Smithsonian, realigning its educational materials with patriotism.
+
+For our second story, major AI labs may be sitting on a major breakthrough jeopardizing modern encryption. This could create significant chaos around the world if true. And for our third story, an Israeli report on the IDF using Palestinians as human shields. 
+
+We hope you'll find us on the Interval app where we still have freedom of speech and aren't at the mercy of any algorithms. We host daily episodes on all the stories that matter most, especially the ones that are getting suppressed.
+
+Our small team of journalists are fighting censorship one story at a time. 
+
+You can find us on the Apple App store here: https://apps.apple.com/us/app/interval-news/id6756529560 
+
+And the Google Play store here: https://play.google.com/store/apps/details?id=com.intervalcollective.news&amp;hl=en_US</media:description>
+   <media:community>
+    <media:starRating count="19" average="5.00" min="1" max="5"/>
+    <media:statistics views="497"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pNggAxggYhk</id>
+  <yt:videoId>pNggAxggYhk</yt:videoId>
+  <yt:channelId>UC69lYlsiYfZRmMUtJ0Hvq_Q</yt:channelId>
+  <title>Israel has directly targeted and killed two workers from Doctors Without Borders.</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/pNggAxggYhk"/>
+  <author>
+   <name>Interval</name>
+   <uri>https://www.youtube.com/channel/UC69lYlsiYfZRmMUtJ0Hvq_Q</uri>
+  </author>
+  <published>2026-11-30T16:14:03+00:00</published>
+  <updated>2026-12-03T22:44:07+00:00</updated>
+  <media:group>
+   <media:title>Israel has directly targeted and killed two workers from Doctors Without Borders.</media:title>
+   <media:content url="https://www.youtube.com/v/pNggAxggYhk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pNggAxggYhk/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="146" average="5.00" min="1" max="5"/>
+    <media:statistics views="1354"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

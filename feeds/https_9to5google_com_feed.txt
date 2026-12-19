@@ -1,0 +1,2251 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>9to5Google</title>
+	<atom:link href="https://9to5google.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://9to5google.com/</link>
+	<description>Google news, Pixel, Android, Gemini, Home, more</description>
+	<lastBuildDate>Fri, 18 Dec 2026 23:08:25 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://9to5google.com/wp-content/uploads/sites/4/2017/03/favicon-bg-none-face-white.png?w=32</url>
+	<title>9to5Google</title>
+	<link>https://9to5google.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">146091833</site>	<item>
+		<title>How to enable the Gemini app&#8217;s deeper Google Messages integration on Android</title>
+		<link>https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/</link>
+					<comments>https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/#respond</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 23:41:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745622</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">As previewed with the <a href="https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/" data-type="post" data-id="744238">Gemini agent announcement</a> earlier this week, Google is rolling out a deeper integration for Google Messages on Android.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app,google-messages" data-layer-viewtype="unknown" data-post-id="745622" href="https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/#more-745622" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745622</post-id>	</item>
+		<item>
+		<title>Pixelated 129: Gemini, now for your face</title>
+		<link>https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/</link>
+					<comments>https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/#respond</comments>
+		
+		<dc:creator><![CDATA[Will Sattelberg]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 21:45:31 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745616</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after <a href="https://9to5google.com/2026/12/10/android-xr-audio-glasses-review/">two weeks with a pair of audio-only glasses.</a></p>
+
+
+
+<p class="wp-block-paragraph">Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by <a href="https://9to5google.com/pro/">signing up for 9to5Google Pro</a> for just $5 per month, or about $1 per episode.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Sponsored by Proton Unlimited</strong>: Pixelated listeners can save 30% on an annual subscription to the company’s suite of privacy-friendly services by <a href="https://proton.me/9to5google" target="_blank" rel="noreferrer noopener">signing up using our link</a>. Thanks to Proton Unlimited for sponsoring the podcast.</p>
+
+
+
+<figure class="wp-block-audio"><audio controls src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/pix129.mp3"></audio></figure>
+
+
+
+<h2 id="h-subscribe" class="wp-block-heading">Subscribe</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://www.youtube.com/playlist?list=PLcKP282Ii48tKK_KUt1kq1Ist9FkYR6lO" target="_blank" rel="noreferrer noopener">YouTube Podcasts</a></li>
+
+
+
+<li><a href="https://pca.st/podcast/ac8e6ce0-06b1-0136-c264-7d73a919276a" target="_blank" rel="noreferrer noopener">Pocket Casts</a></li>
+
+
+
+<li><a href="https://open.spotify.com/show/7pMiADiw0KAEW9Tg9UAEnZ?si=y8-L9zobTTucmjDVvMJOoQ&amp;dl_branch=1" target="_blank" rel="noreferrer noopener">Spotify</a></li>
+
+
+
+<li>Amazon Music</li>
+
+
+
+<li><a href="https://podcasts.apple.com/us/podcast/alphabet-scoop/id1359922601" target="_blank" rel="noreferrer noopener">Apple Podcasts</a></li>
+
+
+
+<li><a href="https://overcast.fm/itunes1359922601/alphabet-scoop" target="_blank" rel="noreferrer noopener">Overcast</a></li>
+</ul>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="pixelated,podcast" data-layer-viewtype="unknown" data-post-id="745616" href="https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/#more-745616" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745616</post-id>	</item>
+		<item>
+		<title>Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait</title>
+		<link>https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/</link>
+					<comments>https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/#respond</comments>
+		
+		<dc:creator><![CDATA[Sponsored Post]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 20:12:40 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745359</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Nomad-Galaxy-S26-Ultra-cases-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">If you’ve spent any time around iPhone accessories, you know Nomad. It has made some of the best leather cases around for years, but Android owners mostly had to admire them from a distance. The last Nomad cases for an Android phone were for the Pixel 4 in 2019.</p>
+
+
+
+<p class="wp-block-paragraph">That changes with the Galaxy S26 Ultra. <a href="https://bit.ly/4u3kU3X">Nomad now makes three Horween leather cases</a> for Samsung’s biggest phone, and the company says this is only the beginning for its Galaxy lineup. After using them for a few days, all I can say is that I’m <em>so</em> happy Nomad is back in the Android space.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="745359" href="https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/#more-745359" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745359</post-id>	</item>
+		<item>
+		<title>These last-minute Galaxy Watch deals are up to 42% off</title>
+		<link>https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/</link>
+					<comments>https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 19:59:57 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745598</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/07/Galaxy-Watch-9-and-Watch-Ultra-2-v2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Get a new Samsung Galaxy Watch for as low as $229 while there’s still time for shipping before Christmas.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="samsung,samsung-galaxy-watch-8,samsung-galaxy-watch-ultra" data-layer-viewtype="unknown" data-post-id="745598" href="https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/#more-745598" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745598</post-id>	</item>
+		<item>
+		<title>Friday’s Android app deals and freebies:  Red Dead Redemption, Thronefall, Project Neon, more</title>
+		<link>https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/</link>
+					<comments>https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/#respond</comments>
+		
+		<dc:creator><![CDATA[9to5Toys]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 18:37:08 +0000</pubDate>
+				<category><![CDATA[Deals]]></category>
+		<guid isPermaLink="false">https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-b3a7ce.webp?w=1600" /></div><p class="wp-block-paragraph">Joining the ongoing all-time lows on <a href="https://link.amazon/B0eEflwJ7">Fitbit Air</a> and <a href="https://link.amazon/B0huPbP7b">Fitbit Edge</a> and the up to <a href="https://link.amazon/B0buhoHEu"><strong>$450</strong> price drops</a> on <a href="https://link.amazon/B0buhoHEu">Google Pixel 11 Pro XL</a>, we have now collected Friday’s best Android game and app deals. Starting off with a rare discount on Rockstar’s Red Dead Redemption, there are also some notable discounts live on House of Da Vinci 3, Thronefall, Project Neon, Undead Slayer: Offline Premium, DRAGON QUEST BUILDERS, CHRONO TRIGGER, and more. On your way down, scope out the deals on Amazon’s brand new <a href="https://link.amazon/B0gzCuctT">Alexa Tablets</a> at up to <a href="https://link.amazon/B0gzCuctT"><strong>$160 off</strong></a> and today’s massive <a href="https://bestbuycreators.7tiv.net/MAMazN">Best Buy Last-Minute Doorbuster Savings sale</a>. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="745595" href="https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/#more-745595" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745595</post-id>	</item>
+		<item>
+		<title>The Sideload 054: The open-source future of reading</title>
+		<link>https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/</link>
+					<comments>https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/#respond</comments>
+		
+		<dc:creator><![CDATA[Will Sattelberg]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 17:32:32 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745589</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2025/08/sideload-podcast-wider-copy-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Welcome to episode 54 of The Sideload, a 9to5Google podcast. This week, Daniel is joined by Justin Mitchell, core maintainer of CrossPoint, an open-source operating system for a growing number of pocket-sized e-readers. The two discuss what it takes to break free from Amazon’s Kindle ecosystem, the surprisingly complicated world of ebook DRM, and how CrossPoint could become the Android of e-readers.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Sponsored by NordVPN</strong>: Listeners to The Sideload can save up to 76% on a two-year subscription alongside four extra months for absolutely free by <a href="https://go.nordvpn.net/SHAyj" target="_blank" rel="noreferrer noopener">signing up for NordVPN using this link</a>. Thanks to NordVPN for sponsoring this week’s episode.</p>
+
+
+
+<figure class="wp-block-audio"><audio controls src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/sideload-054.mp3"></audio></figure>
+
+
+
+<h2 id="h-subscribe" class="wp-block-heading">Subscribe</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://youtube.com/playlist?list=PLcKP282Ii48tD7cQ3LVL8T552VJ7yrqGQ&amp;si=ZSQ-gLaAymfoRTWu">YouTube Podcasts</a></li>
+
+
+
+<li><a href="https://pca.st/05blamq5">Pocket Casts</a></li>
+
+
+
+<li><a href="https://open.spotify.com/show/03NQdhoTfPYYq5nBxhZrmi?si=TIAfTGkFReeO2hFKclDt7A">Spotify</a></li>
+
+
+
+<li><a href="https://podcasts.apple.com/us/podcast/the-sideload-a-9to5google-podcast/id1835505417">Apple Podcasts</a></li>
+
+
+
+<li>Amazon Music</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://9to5google.com/pro/">Subscribe to 9to5Google Pro</a></strong> for exclusive bonus content, podcast episodes, and more.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="podcast,the-sideload" data-layer-viewtype="unknown" data-post-id="745589" href="https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/#more-745589" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745589</post-id>	</item>
+		<item>
+		<title>Google Pixel Tablet 2&#8217;s stylus and keyboard were clearly almost finished when they were killed [Gallery]</title>
+		<link>https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/</link>
+					<comments>https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 17:05:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=742720</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2024/09/Pixel-Tablet-Orange-background-homescreen.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google scrapped plans to release a Pixel Tablet 2, but it’s abundantly clear that at least its keyboard and stylus accessories were nearly ready for release based on new software elements obtained by <em>9to5Google</em>.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-pixel-tablet" data-layer-viewtype="unknown" data-post-id="742720" href="https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/#more-742720" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">742720</post-id>	</item>
+		<item>
+		<title>Galaxy S26 Ultra long-term look: The year Samsung settled [Video]</title>
+		<link>https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/</link>
+					<comments>https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/#respond</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743584</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/03/Sky-blue-S26-Ultra-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The de facto flag bearer for Android is, and likely always will be, Samsung, but after almost a year, just how good has the Galaxy S26 Ultra really been?</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="743584" href="https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/#more-743584" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743584</post-id>	</item>
+		<item>
+		<title>Deals: Pixel Watch 5 up to $200 off, Android tabs from $130, Best Buy Last-Minute Doorbuster sale, more</title>
+		<link>https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/</link>
+					<comments>https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/#respond</comments>
+		
+		<dc:creator><![CDATA[Justin Kahn]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:52:35 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745570</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-18.webp?w=1600" /></div><p class="wp-block-paragraph">Joining the ongoing all-time lows and super rare price drops on <a href="https://link.amazon/B0eEflwJ7">Fitbit Air</a> and <a href="https://link.amazon/B0huPbP7b">Fitbit Edge</a>, as well as up to <a href="https://link.amazon/B0buhoHEu"><strong>$450</strong> price drops</a> on <a href="https://link.amazon/B0buhoHEu">Google Pixel 11 Pro XL</a>, we spotted a chance to land this <a href="https://bestbuycreators.7tiv.net/B5J4o1">41mm Pixel Watch 5 LTE</a> with the Polished Silver Case at <a href="https://bestbuycreators.7tiv.net/B5J4o1">$200 off</a> the list price (new condition models are still $100 off).</p>
+
+
+
+<p class="wp-block-paragraph">Alongside today’s giant <a href="https://bestbuycreators.7tiv.net/MAMazN">Best Buy Last-Minute Doorbuster Savings sale</a>, Amazon’s brand new <a href="https://link.amazon/B0gzCuctT">Alexa Tablets</a> are delivering some of the best value in Android tabs this holiday season at up to <a href="https://link.amazon/B0gzCuctT"><strong>$160 off</strong></a>, Nothing’s <a href="https://link.amazon/B04SAJoIv">2026 CMF Buds Neo ANC earbuds are <strong>just $20</strong></a> right now, and we have a whole lot more waiting below.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="9to5toys,9to5toys-lunch-break,deals" data-layer-viewtype="unknown" data-post-id="745570" href="https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/#more-745570" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745570</post-id>	</item>
+		<item>
+		<title>Google announces &#8216;Gemini Helium&#8217; to replace one-month-old Hydrogen</title>
+		<link>https://9to5google.com/2026/12/18/gemini-helium/</link>
+					<comments>https://9to5google.com/2026/12/18/gemini-helium/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745483</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">After <a href="https://9to5google.com/2026/11/12/gemini-4-hydrogen-launch/">launching Hydrogen</a> a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.”</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app" data-layer-viewtype="unknown" data-post-id="745483" href="https://9to5google.com/2026/12/18/gemini-helium/#more-745483" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/gemini-helium/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745483</post-id>	</item>
+		<item>
+		<title>Motorola Signature 27 is a fantastic flagship, but I fear for its future without carriers</title>
+		<link>https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/</link>
+					<comments>https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 15:05:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743854</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-signature-27-back-02.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The Motorola Signature 27 is the biggest surprise in the flagship Android space – and it’s <em>fantastic</em>. But I’m concerned for the future of Motorola’s US flagship efforts without US carriers.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android,motorola,motorola-signature-27" data-layer-viewtype="unknown" data-post-id="743854" href="https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/#more-743854" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743854</post-id>	</item>
+		<item>
+		<title>iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that&#8217;s hilariously amazing</title>
+		<link>https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/</link>
+					<comments>https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 15:00:32 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745502</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/torras-sunview-ar-tempred-glass-screen-protector-on-honor-magic-9-pro-max-01.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Accessories can be hard to find for some brands, but that’s no longer a problem for Honor’s latest flagship.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="honor,honor-magic-9" data-layer-viewtype="unknown" data-post-id="745502" href="https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/#more-745502" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745502</post-id>	</item>
+		<item>
+		<title>Pixel 11a may have just been leaked by an Australian electronics store</title>
+		<link>https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/</link>
+					<comments>https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 12:49:19 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745505</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-10a-berry-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The phone looks visually similar to the Pixel 10a, but it features a processor upgrade and a surprising change to the camera ring.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-pixel,google-pixel-11a" data-layer-viewtype="unknown" data-post-id="745505" href="https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/#more-745505" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745505</post-id>	</item>
+		<item>
+		<title>Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps</title>
+		<link>https://9to5google.com/2026/12/17/googlebook-better-together-updates/</link>
+					<comments>https://9to5google.com/2026/12/17/googlebook-better-together-updates/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 22:31:48 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745480</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/11/XPS-Googlebook-On-Table-.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Following the <a href="https://9to5google.com/2026/12/03/googlebook-december-update/" data-type="post" data-id="742124">OS update</a> at the start of December, Google is <a href="https://support.google.com/googlebook/thread/481481368/better-together-december-googlebook-updates">improving</a> the “Better Together” suite of features on Googlebooks.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="googlebook" data-layer-viewtype="unknown" data-post-id="745480" href="https://9to5google.com/2026/12/17/googlebook-better-together-updates/#more-745480" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/googlebook-better-together-updates/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745480</post-id>	</item>
+		<item>
+		<title>Here&#8217;s everything new in Android 18 Beta 2 [Gallery]</title>
+		<link>https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/</link>
+					<comments>https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:54:20 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=742306</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2025/10/Pixel-6-family-with-Pixel-10-family-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google is rolling out Android 18 Beta 2 just under two weeks after the initial release. The next stable release is Android 17 QPR3, which just got Beta 6 earlier this week.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-18,android-18-beta" data-layer-viewtype="unknown" data-post-id="742306" href="https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/#more-742306" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">742306</post-id>	</item>
+		<item>
+		<title>Android 18 Beta 2 for Pixel rolling out</title>
+		<link>https://9to5google.com/2026/12/17/android-18-beta-2-pixel/</link>
+					<comments>https://9to5google.com/2026/12/17/android-18-beta-2-pixel/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:19:33 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745453</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2025/03/Android-Bot-minifig-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices. It comes just under two weeks after the <a href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/">initial release</a>.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-18,android-18-beta" data-layer-viewtype="unknown" data-post-id="745453" href="https://9to5google.com/2026/12/17/android-18-beta-2-pixel/#more-745453" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/android-18-beta-2-pixel/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745453</post-id>	</item>
+		<item>
+		<title>This $20 Nothing ANC earbuds deal is the perfect stocking-stuffer</title>
+		<link>https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/</link>
+					<comments>https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:02:09 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745442</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/09/nothing-cmf-buds-neo-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Four different wireless earbuds from Nothing’s CMF brand are on sale, and they’re incredibly easy gift recommendations.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="cmf-by-nothing,nothing" data-layer-viewtype="unknown" data-post-id="745442" href="https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/#more-745442" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745442</post-id>	</item>
+		<item>
+		<title>Google will soon let parents and schools block AI in search</title>
+		<link>https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/</link>
+					<comments>https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 20:25:28 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745416</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/google-search-ai-mode-02.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google is rolling back previous restrictions as part of a $1 billion settlement with the FTC and adopting an optional Guided Learning AI mode instead.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,google,google-search" data-layer-viewtype="unknown" data-post-id="745416" href="https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/#more-745416" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745416</post-id>	</item>
+		<item>
+		<title>You can now speed up or slow down Gemini Live&#8217;s voice on Android, iOS</title>
+		<link>https://9to5google.com/2026/12/17/gemini-live-voice-speed/</link>
+					<comments>https://9to5google.com/2026/12/17/gemini-live-voice-speed/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 19:41:43 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745417</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-redesign-cover.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app,gemini-live" data-layer-viewtype="unknown" data-post-id="745417" href="https://9to5google.com/2026/12/17/gemini-live-voice-speed/#more-745417" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/gemini-live-voice-speed/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745417</post-id>	</item>
+		<item>
+		<title>Deals: All-time lows hit Google Fitbit Air and Fitbit Edge, Belkin 25W Pixel/Galaxy UltraCharge Dock $43, new Kindle, more</title>
+		<link>https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/</link>
+					<comments>https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/#respond</comments>
+		
+		<dc:creator><![CDATA[Justin Kahn]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 16:43:31 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745382</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-17.webp?w=1600" /></div><p class="wp-block-paragraph">Today’s <em>9to5Toys Lunch Break</em> is headlined by some very rare discounts on Google’s 2026 Fitbit releases with the <a href="https://link.amazon/B0eEflwJ7">Fitbit Air</a> and <a href="https://link.amazon/B0huPbP7b">Fitbit Edge</a> both now down at Amazon all-time low pricing – we also have even <a href="https://bestbuycreators.7tiv.net/OYDXgn">better prices on open-box units</a> below as well. Those deals join the ongoing <a href="https://link.amazon/B0cRk6lzy">$100 price drops on Pixel Watch 5</a> as well as what might be your last shot to get the <a href="https://link.amazon/B0bGG6MJG">new aluminum Kindle</a> under the tree at its lowest price yet and as much as <a href="https://link.amazon/B0isqeRst"><strong>$155 off</strong></a> <a href="https://link.amazon/B0isqeRst">the brand new Echo Show 16</a>. We also have <a href="https://9to5toys.com/2026/12/17/rtx-5070-gigabyte-gaming-laptop-down-to-1140-today/">Day 17 of Best Buy’s 24 Days of Deals event</a> and <a href="https://link.amazon/B078iYvHf">Belkin’s 25W Pixel/Galaxy 3-in-1 UltraCharge Dock at the <strong>$43</strong></a> Amazon all-time low, plus even more waiting below. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="9to5toys,9to5toys-lunch-break,deals" data-layer-viewtype="unknown" data-post-id="745382" href="https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/#more-745382" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745382</post-id>	</item>
+		<item>
+		<title>Review: Motorola MA2 updates the &#8216;go-to&#8217; wireless Android Auto adapter, but is it enough?</title>
+		<link>https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/</link>
+					<comments>https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=742121</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-ma2-3.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The concept of a wireless Android Auto adapter is <em>pretty</em> set in stone at this point, with plenty of options available in various form factors and price ranges. For the first couple of years, though, Motorola MA1 was the “go-to” because it was dead simple, backed by Google, and cheap enough to serve its purpose. But, over four years later, Motorola MA2 enters a market where I’m not sure even its well-appreciated updates get the job done anymore.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-auto,motorola-ma2" data-layer-viewtype="unknown" data-post-id="742121" href="https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/#more-742121" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">742121</post-id>	</item>
+		<item>
+		<title>Fitbit Air and Fitbit Edge get first discounts on Google Store, Amazon</title>
+		<link>https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/</link>
+					<comments>https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 13:45:55 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745319</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/10/fitbit-edge-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The US Google Store has introduced last-minute deals on the Fitbit Edge and Fitbit Air that serve as their first-ever discounts.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="fitbit-air,google-fitbit-edge,google-store" data-layer-viewtype="unknown" data-post-id="745319" href="https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/#more-745319" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745319</post-id>	</item>
+		<item>
+		<title>NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers</title>
+		<link>https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/</link>
+					<comments>https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/#comments</comments>
+		
+		<dc:creator><![CDATA[Daniel Bader]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745284</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2024/04/Nvidia-Shield-TV-Pro-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Good morning. Today I’m reading, and rereading, <a href="https://xkcd.com/3338/">this gorgeous and hopeful XKCD comic</a> about the internet’s ability to unite, isolate, and revive people. I’m also drowning in all the <a href="https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/">scathing</a> <a href="https://www.rogerebert.com/reviews/avengers-doomsday-movie-review-2026">Doomsday</a> <a href="https://www.theglobeandmail.com/culture/film-and-tv/film/article-avengers-doomsday-film-review/">reviews</a> (and happy, therefore, to have <a href="https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/">tickets for the better movie</a>). And, finally, I’m watching <a href="https://youtu.be/FKPw0JcmFrE?si=H4W72hq-F1LH_LHD">MKBHD’s Smartphone Awards 2026</a> and enjoying the foldable love that’s long overdue.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="inbox-by-9to5google" data-layer-viewtype="unknown" data-post-id="745284" href="https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/#more-745284" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745284</post-id>	</item>
+		<item>
+		<title>Nothing Ear (3a) are insanely good earbuds at just $69.99 right now</title>
+		<link>https://9to5google.com/2026/12/17/nothing-ear-3a-are-insanely-good-earbuds-at-just-69-99-right-now/</link>
+					<comments>https://9to5google.com/2026/12/17/nothing-ear-3a-are-insanely-good-earbuds-at-just-69-99-right-now/#respond</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 10:27:43 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745302</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/07/nothing-ear-3a-6.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">While prices elsewhere are sky-high and rising, the good news is that you can get an incredible pair of earbuds in a striking color for under $70 with this Nothing Ear (3a) deal.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="nothing" data-layer-viewtype="unknown" data-post-id="745302" href="https://9to5google.com/2026/12/17/nothing-ear-3a-are-insanely-good-earbuds-at-just-69-99-right-now/#more-745302" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/17/nothing-ear-3a-are-insanely-good-earbuds-at-just-69-99-right-now/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745302</post-id>	</item>
+		<item>
+		<title>Gemini agent is widely rolling out in 4 countries for free</title>
+		<link>https://9to5google.com/2026/12/16/gemini-agent-rollout/</link>
+					<comments>https://9to5google.com/2026/12/16/gemini-agent-rollout/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 23:23:50 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744966</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Following the <a href="https://9to5google.com/2026/12/14/gemini-app-agent/">announcement on Monday</a>, the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app" data-layer-viewtype="unknown" data-post-id="744966" href="https://9to5google.com/2026/12/16/gemini-agent-rollout/#more-744966" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/gemini-agent-rollout/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744966</post-id>	</item>
+		<item>
+		<title>Android 17 QPR3 Beta adds Proactive Assistance privacy toggle</title>
+		<link>https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/</link>
+					<comments>https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 22:58:59 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745277</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/09/Proactive-Assistance-on-Pixel-11.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google rolled out <a href="https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/" data-type="post" data-id="745265">Android 17 QPR3 Beta 6</a> today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-17,android-17-beta" data-layer-viewtype="unknown" data-post-id="745277" href="https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/#more-745277" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745277</post-id>	</item>
+		<item>
+		<title>Android 17 QPR3 Beta 6 rolling out for Pixel</title>
+		<link>https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/</link>
+					<comments>https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/#respond</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 21:13:29 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745265</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-3.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Following <a href="https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/">last week’s patch</a>, Google is rolling out Android 17 QPR3 Beta 6 to Pixel devices today.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-17,android-17-beta" data-layer-viewtype="unknown" data-post-id="745265" href="https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/#more-745265" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745265</post-id>	</item>
+		<item>
+		<title>Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model</title>
+		<link>https://9to5google.com/2026/12/16/gemini-live-duplex-1/</link>
+					<comments>https://9to5google.com/2026/12/16/gemini-live-duplex-1/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 20:43:51 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745253</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-1-cover.webp?w=1600" /></div><p class="wp-block-paragraph">After announcing <a href="https://9to5google.com/2026/12/02/gemini-4-live/">Gemini 4 Live</a> on December 2, Google is <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">replacing</a> it with a new audio model called Gemini Live 1. There’s also Gemini Live Duplex 1 today as Google’s “first full-duplex model that can see, listen, and talk at the same time.”</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app,gemini-live" data-layer-viewtype="unknown" data-post-id="745253" href="https://9to5google.com/2026/12/16/gemini-live-duplex-1/#more-745253" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/gemini-live-duplex-1/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745253</post-id>	</item>
+		<item>
+		<title>YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely</title>
+		<link>https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/</link>
+					<comments>https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 20:25:47 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745232</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-music-ai-label.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">A new tag on AI-generated songs is starting to appear, marking the first time it’s been possible to identify them.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="apps-and-updates-2,google,youtube-music" data-layer-viewtype="unknown" data-post-id="745232" href="https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/#more-745232" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745232</post-id>	</item>
+		<item>
+		<title>Gemini for Home adding concise responses, more visual Nest Hub answers, &#038; Santa</title>
+		<link>https://9to5google.com/2026/12/16/gemini-for-home-concise/</link>
+					<comments>https://9to5google.com/2026/12/16/gemini-for-home-concise/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 20:12:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745237</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2025/12/Gemini-for-Home-Nest-Display-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The latest Google Home release notes (<a href="https://support.google.com/googlehome/answer/15962877?#zippy=%2Cdecember">December 16, 2026</a>) are all about Gemini for Home, including a new concise response style.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,google-home" data-layer-viewtype="unknown" data-post-id="745237" href="https://9to5google.com/2026/12/16/gemini-for-home-concise/#more-745237" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/gemini-for-home-concise/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745237</post-id>	</item>
+		<item>
+		<title>Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more</title>
+		<link>https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/</link>
+					<comments>https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/#respond</comments>
+		
+		<dc:creator><![CDATA[9to5Toys]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 19:52:50 +0000</pubDate>
+				<category><![CDATA[Deals]]></category>
+		<guid isPermaLink="false">https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-263580.webp?w=1600" /></div><p class="wp-block-paragraph">The <a href="https://9to5toys.com/2026/12/15/google-holiday-deals-still-pixel/">Google holiday deals</a> continue with Pixel 11 Pro up to <a href="https://9to5toys.com/2026/12/15/google-holiday-deals-still-pixel/">$520 off</a> and <a href="https://9to5toys.com/2026/12/15/google-holiday-deals-still-pixel/">Pixel Watch 5 $170 off</a>, but we also have a fresh batch of Google Play deals to scope out today as well. Highlights include Buster: Carrot Town Chronicles, Seabeard, Frame Agent: Art History Game, Dungeon of the Endless: Apogee, Chloe Puzzle Game Pro, Rogue Gambit: Chess Roguelike, and more. You’ll also want to check out <a href="https://link.amazon/B0e5qutDz">Google Pixel Buds Pro 2</a> back at Black Friday pricing and the just-released Apple HomeView-style <a href="https://link.amazon/B0gzKLcEd">Echo Show 16</a> starting down at <a href="https://link.amazon/B0gzKLcEd"><strong>$375</strong></a> (up to <a href="https://link.amazon/B03UvhVid"><strong>$155 off</strong></a>). </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="745235" href="https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/#more-745235" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745235</post-id>	</item>
+		<item>
+		<title>Muse is finally rolling out to Meta AI Glasses, and it&#8217;s giving Meta AI a big upgrade</title>
+		<link>https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/</link>
+					<comments>https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 19:49:56 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745215</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Muse-standing-behind-Ray-Ban-audio-glasses.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Muse has been a big hit for Meta, and the fuzzy little companion is now available on lots of different Ray-Ban and Oakley Meta glasses.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="meta,meta-glasses,smart-glasses" data-layer-viewtype="unknown" data-post-id="745215" href="https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/#more-745215" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745215</post-id>	</item>
+		<item>
+		<title>The Moto Watch Ultra fills a OnePlus-sized gap in Wear OS smartwatches, sort of</title>
+		<link>https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/</link>
+					<comments>https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 19:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=741956</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/moto-watch-ultra-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The “wild west” days of Wear OS are over, but that’s also led to fewer options on the market. With the death of OnePlus earlier this year also went one of the best Wear OS smartwatch lineups, and the Moto Watch Ultra <em>mostly</em> fills the gap. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="motorola,wear-os" data-layer-viewtype="unknown" data-post-id="741956" href="https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/#more-741956" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">741956</post-id>	</item>
+		<item>
+		<title>RayNeo&#8217;s 33g display smart glasses work like a smartwatch, and that&#8217;s exactly what I love about them</title>
+		<link>https://9to5google.com/2026/12/16/rayneo-io-glasses-review/</link>
+					<comments>https://9to5google.com/2026/12/16/rayneo-io-glasses-review/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 18:57:37 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744794</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/rayneo-io-wearing-01.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">RayNeo iO AI glasses sport a monochrome display in each lens, a smartwatch-like rotating dial, gesture control, support for all major AI agents, and even have 2-3-day battery life.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="rayneo,smart-glasses" data-layer-viewtype="unknown" data-post-id="744794" href="https://9to5google.com/2026/12/16/rayneo-io-glasses-review/#more-744794" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/rayneo-io-glasses-review/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744794</post-id>	</item>
+		<item>
+		<title>Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore</title>
+		<link>https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/</link>
+					<comments>https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/#comments</comments>
+		
+		<dc:creator><![CDATA[Andrew Romero]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 18:15:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744154</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/07/google-home-speaker-nest-hub-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Misheard commands, novel-length responses, and sudden lapses in understanding with Gemini for Home have me considering a replacement for my Google Nest Hubs.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,google-home" data-layer-viewtype="unknown" data-post-id="744154" href="https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/#more-744154" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744154</post-id>	</item>
+		<item>
+		<title>Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers</title>
+		<link>https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/</link>
+					<comments>https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 18:06:43 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745169</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Notebook-Immersive-Audio-Overviews.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google is <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/">rolling out</a> new Immersive Audio Overviews in beta for Gemini Notebook. It comes as users have made over 250 million audio generations.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini-notebook" data-layer-viewtype="unknown" data-post-id="745169" href="https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/#more-745169" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745169</post-id>	</item>
+		<item>
+		<title>Deals: Google Pixel Buds Pro 2 up to $134 off, Galaxy Buds 4 Pro, new Echo Show 16 $155 off, more</title>
+		<link>https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/</link>
+					<comments>https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/#respond</comments>
+		
+		<dc:creator><![CDATA[Justin Kahn]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 17:02:18 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745143</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-16.webp?w=1600" /></div><p class="wp-block-paragraph">Alongside the <a href="https://link.amazon/B0cRk6lzy"><strong>$100 or more off</strong> all Pixel Watch 5</a> models, up to <a href="https://link.amazon/B0buhoHEu"><strong>$450</strong> off</a> <a href="https://link.amazon/B0buhoHEu">Google Pixel 11</a> series phones, and the ongoing all-time low on the 2026 <a href="https://bestbuycreators.7tiv.net/m4qW6M">Google Home Speaker</a>, we also spotted a chance to score <a href="https://link.amazon/B0e5qutDz">Google Pixel Buds Pro 2</a> back at Black Friday pricing (or even deeper deals on open-box units: <a href="https://bestbuycreators.7tiv.net/VOaWWM">Hazel at <strong>$103 off</strong></a> and the <a href="https://bestbuycreators.7tiv.net/oNRWWE">Peony at <strong>$134 off</strong></a>). Those offers join <a href="https://link.amazon/B02MGRVz5">Samsung Galaxy Buds 4 Pro</a> back at the Amazon all-time low, the best price to date on <a href="https://link.amazon/B09gg6Ept">Sony’s new 1000XM4C headphones</a>, and the wonderful Nothing Headphone (a) at $109.</p>
+
+
+
+<p class="wp-block-paragraph">From there, Amazon’s giant <a href="https://link.amazon/B06i5EdVZ">2026 Holiday Sale</a> rolls on and now includes the just-released Apple HomeView-style <a href="https://link.amazon/B0gzKLcEd">Echo Show 16</a> starting down at <a href="https://link.amazon/B0gzKLcEd"><strong>$375</strong></a> (up to <a href="https://link.amazon/B03UvhVid"><strong>$155 off</strong></a>) alongside ongoing all-time lows<strong> </strong>on <a href="https://link.amazon/B02wxLxvV">Echo Dot</a>, <a href="https://link.amazon/B02wxLxvV">Echo Studio</a> with Home Camera, <a href="https://link.amazon/B02wxLxvV">Echo Time</a>, Amazon <a href="https://link.amazon/B04U1Kkf5">Alexa Photo Frame</a>, and the new Amazon <a href="https://link.amazon/B0gzCuctT">Android Alexa Tablets</a>.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="9to5toys,9to5toys-lunch-break,deals" data-layer-viewtype="unknown" data-post-id="745143" href="https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/#more-745143" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745143</post-id>	</item>
+		<item>
+		<title>Google Phone app finally brings back Contacts bottom bar tab [U]</title>
+		<link>https://9to5google.com/2026/12/16/google-phone-contacts-tab/</link>
+					<comments>https://9to5google.com/2026/12/16/google-phone-contacts-tab/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=732290</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Phone-cover.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Last year’s <a href="https://9to5google.com/2025/08/21/google-phone-material-3-expressive-redesign/">Material 3 Expressive redesign</a> of the Phone by Google app removed the Contacts tab, but it’s now coming back.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-phone" data-layer-viewtype="unknown" data-post-id="732290" href="https://9to5google.com/2026/12/16/google-phone-contacts-tab/#more-732290" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/google-phone-contacts-tab/feed/</wfw:commentRss>
+			<slash:comments>20</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">732290</post-id>	</item>
+		<item>
+		<title>YouTube brings video queues to TV but only for Premium users</title>
+		<link>https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/</link>
+					<comments>https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/#comments</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 16:03:25 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745082</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/11/YouTube-Android-TV-icon-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Watching videos on your phone will be easier on YouTube on TVs, as a new “Premium” queue option is rolling out for the service.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="youtube" data-layer-viewtype="unknown" data-post-id="745082" href="https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/#more-745082" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745082</post-id>	</item>
+		<item>
+		<title>Gemini Titanium is Google’s new frontier cybersecurity model</title>
+		<link>https://9to5google.com/2026/12/16/gemini-titanium/</link>
+					<comments>https://9to5google.com/2026/12/16/gemini-titanium/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 16:00:01 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744961</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-titanium-cover.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Following <a href="https://9to5google.com/2026/12/02/gemini-4-live/" data-type="post" data-id="741834">Gemini 4 Live</a>, <a href="https://9to5google.com/2026/12/08/nano-banana-3-launch/" data-type="post" data-id="742788">Nano Banana 3</a>, and <a href="https://9to5google.com/2026/12/15/lyria-4-music/" data-type="post" data-id="744857">Lyria 4</a> this month, Google today <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">announced</a> Gemini Titanium as its new frontier cybersecurity model.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini" data-layer-viewtype="unknown" data-post-id="744961" href="https://9to5google.com/2026/12/16/gemini-titanium/#more-744961" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/gemini-titanium/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744961</post-id>	</item>
+		<item>
+		<title>Give the gift that finds the draft: Thermal Master&#8217;s thermal cameras are all on sale</title>
+		<link>https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/</link>
+					<comments>https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/#respond</comments>
+		
+		<dc:creator><![CDATA[Sponsored Post]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:55:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744958</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/thermalmaster-hero.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">I’d be willing to bet that if you give someone a thermal camera for Christmas, you’ll know which window in the living room needs new weatherstripping before everyone’s finished opening presents.</p>
+
+
+
+<p class="wp-block-paragraph">And if you’re already thinking about which window you’d check first, you might want to pick one up for yourself.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="744958" href="https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/#more-744958" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744958</post-id>	</item>
+		<item>
+		<title>Discord is rolling out its blazing-fast new client to Nitro users today</title>
+		<link>https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/</link>
+					<comments>https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:41:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=745061</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/discord-phoenix-update.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Discord’s new Rust-based client is ready for public testing, and Nitro users get to try it out first.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="discord" data-layer-viewtype="unknown" data-post-id="745061" href="https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/#more-745061" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">745061</post-id>	</item>
+		<item>
+		<title>Review: Galaxy Buds On sound way better than open-ear earbuds should</title>
+		<link>https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/</link>
+					<comments>https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=741954</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/samsung-galaxy-buds-on-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Open-ear earbuds are appealing for a ton of reasons, but they usually come with one big drawback, and that’s the sound quality. Yet, Samsung’s Galaxy Buds On sound better than this form factor should be able to, and I’ve been thrilled using them as of late. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="samsung,samsung-galaxy-buds-on" data-layer-viewtype="unknown" data-post-id="741954" href="https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/#more-741954" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">741954</post-id>	</item>
+		<item>
+		<title>Discord users, today is the day to check on those scary new privacy settings</title>
+		<link>https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/</link>
+					<comments>https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 13:19:38 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744996</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/discord-on-motorola-signature-27.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Discord made sweeping changes to its privacy policy and in-app data collection that you need to know about.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="discord" data-layer-viewtype="unknown" data-post-id="744996" href="https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/#more-744996" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744996</post-id>	</item>
+		<item>
+		<title>Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges</title>
+		<link>https://9to5google.com/2026/12/15/android-18-beta-features-rollout/</link>
+					<comments>https://9to5google.com/2026/12/15/android-18-beta-features-rollout/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 00:59:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744951</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">With the <a href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/">Android 18 Beta</a>, Google is leveraging feature flags to roll out new features, including app shortcuts on your lockscreen and notification number badges.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-18,android-18-beta" data-layer-viewtype="unknown" data-post-id="744951" href="https://9to5google.com/2026/12/15/android-18-beta-features-rollout/#more-744951" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/android-18-beta-features-rollout/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744951</post-id>	</item>
+		<item>
+		<title>The Fitbit Air never goes on sale, but there are still ways to save a few bucks</title>
+		<link>https://9to5google.com/2026/12/15/the-fitbit-air-never-goes-on-sale-but-there-are-still-ways-to-save-a-few-bucks/</link>
+					<comments>https://9to5google.com/2026/12/15/the-fitbit-air-never-goes-on-sale-but-there-are-still-ways-to-save-a-few-bucks/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 22:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=742236</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/10/Fitbit-Air-Steph-Curry-.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google’s Fitbit Air is a very affordable screenless fitness tracker, but we’re always looking out for ways to save a few bucks here or there, especially as tech prices are constantly going up. The Fitbit Air is <em>never</em> on sale, but you can undercut the $99 price and save money in other ways too. Here’s how.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="fitbit-air" data-layer-viewtype="unknown" data-post-id="742236" href="https://9to5google.com/2026/12/15/the-fitbit-air-never-goes-on-sale-but-there-are-still-ways-to-save-a-few-bucks/#more-742236" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/the-fitbit-air-never-goes-on-sale-but-there-are-still-ways-to-save-a-few-bucks/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">742236</post-id>	</item>
+		<item>
+		<title>The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time</title>
+		<link>https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/</link>
+					<comments>https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 21:50:26 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744926</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/meta-quest-3s-christmas.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">If you didn’t get the chance to grab a Meta Quest 3S for Black Friday, or you just need a few stocking stuffers for your VR gamer kids or friends, now’s a great time to get in on the fun.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="meta,meta-quest-3,vr" data-layer-viewtype="unknown" data-post-id="744926" href="https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/#more-744926" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744926</post-id>	</item>
+		<item>
+		<title>Chrome 159 for Googlebook brings 11 new features &#038; improvements</title>
+		<link>https://9to5google.com/2026/12/15/chrome-159-googlebook/</link>
+					<comments>https://9to5google.com/2026/12/15/chrome-159-googlebook/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 21:34:34 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744930</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/11/Googlebook-Streaming-Video.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Following the <a href="https://9to5google.com/2026/12/03/googlebook-december-update/">big OS update</a> earlier this month, Google is <a href="https://support.google.com/googlebook/thread/481481115/chrome-m159-googlebook-updates">rolling out</a> Chrome 159 for Googlebooks. This version is now widely available <a href="https://play.google.com/store/apps/details?id=com.android.chrome">via the Play Store.</a></p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="chrome-159,googlebook" data-layer-viewtype="unknown" data-post-id="744930" href="https://9to5google.com/2026/12/15/chrome-159-googlebook/#more-744930" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/chrome-159-googlebook/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744930</post-id>	</item>
+		<item>
+		<title>Someone put Android XR on an HTC Vive headset and I have a lot of questions</title>
+		<link>https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/</link>
+					<comments>https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 21:12:44 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744898</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-xr-htc-vive-xr-elite.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">HTC is a legendary name in smartphones and VR, and while it’s not the most relevant today, the company’s hardware still stands up today with some wild new software hacks.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-xr,vr" data-layer-viewtype="unknown" data-post-id="744898" href="https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/#more-744898" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744898</post-id>	</item>
+		<item>
+		<title>Android Canary 2612 rolling out with new Color filter</title>
+		<link>https://9to5google.com/2026/12/15/android-canary-2612/</link>
+					<comments>https://9to5google.com/2026/12/15/android-canary-2612/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 20:58:23 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744904</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-11.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google is following this month’s <a href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/">Android 18 Beta launch</a> with Android Canary 2612 for Pixel devices.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-canary" data-layer-viewtype="unknown" data-post-id="744904" href="https://9to5google.com/2026/12/15/android-canary-2612/#more-744904" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/android-canary-2612/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744904</post-id>	</item>
+		<item>
+		<title>Review: Amazon&#8217;s Alexa Tablet 11 is a remarkably good choice, especially when it&#8217;s on sale</title>
+		<link>https://9to5google.com/2026/12/15/amazon-alexa-tablet-11-review/</link>
+					<comments>https://9to5google.com/2026/12/15/amazon-alexa-tablet-11-review/#respond</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 19:30:49 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=742314</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/amazon-alexa-tablet-11-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The Android tablet space isn’t as bare as it once was, but knowing which model to recommend isn’t always easy. With its new Alexa Tablet 11, though, Amazon scores an easy win – when the sale price kicks in, at least.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="alexa-tablet,amazon" data-layer-viewtype="unknown" data-post-id="742314" href="https://9to5google.com/2026/12/15/amazon-alexa-tablet-11-review/#more-742314" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/amazon-alexa-tablet-11-review/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">742314</post-id>	</item>
+		<item>
+		<title>Google Fi network switching rolls out on Pixel 9 or newer</title>
+		<link>https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/</link>
+					<comments>https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 19:11:39 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744888</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2023/04/google-fi-new-logo-2023-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Following <a href="https://9to5google.com/2026/11/10/google-fi-network-switching/">last month’s announcement</a>, Google Fi <a href="https://support.google.com/fi/thread/481515052/update-super-network-automatic-switching-is-now-live-for-all-eligible-devices">confirmed today</a> that “super network automatic switching is now live” for the Pixel 9, 10, and 11.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-fi" data-layer-viewtype="unknown" data-post-id="744888" href="https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/#more-744888" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744888</post-id>	</item>
+		<item>
+		<title>Today’s Android app deals and freebies: FrogBoy, Paper Mayhem, Overrogue, more</title>
+		<link>https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/</link>
+					<comments>https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/#respond</comments>
+		
+		<dc:creator><![CDATA[9to5Toys]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:39:47 +0000</pubDate>
+				<category><![CDATA[Deals]]></category>
+		<guid isPermaLink="false">https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-f1f78a.webp?w=1600" /></div><p class="wp-block-paragraph">Today’s best Google Play app and game deals are ready, including FrogBoy, Paper Mayhem, Market Street Tycoon Simulator, Football Drama, RPG Overrogue, RPG Alphadia Genesis, and more. Alongside the <a href="https://9to5toys.com/2026/12/14/galaxy-watch-9-amazon-best-deals-holiday/">Amazon all-time low</a> on <a href="https://9to5toys.com/2026/12/14/galaxy-watch-9-amazon-best-deals-holiday/">Galaxy Watch 9</a> and <a href="https://9to5toys.com/2026/12/14/galaxy-watch-ultra-2-holiday-deals/">Galaxy Watch Ultra 2 at up to $192 off</a>, we are also featuring the ongoing <a href="https://9to5toys.com/2026/12/15/google-holiday-deals-still-pixel/">Google holiday deals</a> with Pixel 11 Pro up to <a href="https://9to5toys.com/2026/12/15/google-holiday-deals-still-pixel/">$520 off </a>and <a href="https://9to5toys.com/2026/12/15/google-holiday-deals-still-pixel/">Pixel Watch 5 $170 off</a> as well as <a href="https://link.amazon/B085psjAJ">up to 60% off Amazon Devices</a>: Echo gear, the Android Tablets, Fire TV, Bee AI, more from <a href="https://link.amazon/B085psjAJ"><strong>$18</strong></a>. The apps await below. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="744886" href="https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/#more-744886" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744886</post-id>	</item>
+		<item>
+		<title>Lyria 4 lets you start songs with hummed melody, vocal sample as Google Flow Music gets redesign</title>
+		<link>https://9to5google.com/2026/12/15/lyria-4-music/</link>
+					<comments>https://9to5google.com/2026/12/15/lyria-4-music/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744857</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Lyria-4-Flow-Music.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google is following <a href="https://9to5google.com/2026/12/02/gemini-4-live/" data-type="post" data-id="741834">Gemini 4 Live</a> and <a href="https://9to5google.com/2026/12/08/nano-banana-3-launch/" data-type="post" data-id="742788">Nano Banana 3</a> with its latest music model. Compared to earlier generations, Google says Lyria 4 “plans a song before it generates.” </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,google-flow-music,lyria" data-layer-viewtype="unknown" data-post-id="744857" href="https://9to5google.com/2026/12/15/lyria-4-music/#more-744857" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/lyria-4-music/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744857</post-id>	</item>
+		<item>
+		<title>Gemini for Mac gets Messages, Mail, &#038; other Apple integrations as computer use goes free</title>
+		<link>https://9to5google.com/2026/12/15/gemini-mac-messages-mail/</link>
+					<comments>https://9to5google.com/2026/12/15/gemini-mac-messages-mail/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 17:36:19 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744875</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/04/Gemini-app-Mac-cover.jpg?quality=82&#038;strip=all&#038;w=1560" /></div><p class="wp-block-paragraph">Following yesterday’s <a href="https://9to5google.com/2026/12/14/gemini-app-agent/" data-type="post" data-id="744235">Gemini agent</a> announcement, Google is rolling out big updates for the Gemini app on Mac and Windows.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app" data-layer-viewtype="unknown" data-post-id="744875" href="https://9to5google.com/2026/12/15/gemini-mac-messages-mail/#more-744875" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/gemini-mac-messages-mail/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744875</post-id>	</item>
+		<item>
+		<title>Deals: Pixel Watch 5 $170 off, Sony 1000XM4C $120 off, Amazon Bee AI devices from $52, more</title>
+		<link>https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/</link>
+					<comments>https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/#respond</comments>
+		
+		<dc:creator><![CDATA[Justin Kahn]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 16:53:02 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744861</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-15-2.webp?w=1600" /></div><p class="wp-block-paragraph">Alongside the ongoing <a href="https://link.amazon/B03lAcJCj">Galaxy Watch 9</a> and <a href="https://click.linksynergy.com/deeplink?id=eeXN463Cm/0&amp;mid=47773&amp;murl=https%3A%2F%2Fwww.samsung.com%2Fus%2Fwatches%2Fgalaxy-watch-ultra2%2Fbuy%2Fgalaxy-watch-ultra2-47mm-titanium-silver-lte-sku-sm-l715uzsaxaa%2F&amp;u1=toysj">Galaxy Watch Ultra 2</a> deals, we are taking another look at the best Google holiday deals today before they are gone for good – <a href="https://link.amazon/B0cRk6lzy">$100 off all Pixel Watch 5 models</a> (this one is <a href="https://link.amazon/B0169w6T1">$170 off</a>), the massive <a href="https://link.amazon/B0buhoHEu"><strong>$450</strong> price drops</a> on <a href="https://link.amazon/B0buhoHEu">Google Pixel 11 Pro XL</a>, and open-box offers at up to <a href="https://bestbuycreators.7tiv.net/L0LXoM"><strong>$520 off</strong></a>.</p>
+
+
+
+<p class="wp-block-paragraph">Those deals join all-time low pricing on <a href="https://link.amazon/B0eEtoypT">Amazon’s new Bee personal AI wearable</a> and <a href="https://link.amazon/B06MEl1Qh">magnetic phone attachment</a> from <a href="https://link.amazon/B0eEtoypT">$52</a>, the Amazon all-time low on <a href="https://link.amazon/B09gg6Ept">Sony’s new 1000XM4C headphones</a>, Nothing Headphone (a) at $109 (Amazon low), and <a href="https://9to5toys.com/2026/12/15/best-buy-24-days-of-deals-day-15-laptops-from-319-more/">Day 15 of Best Buy’s 24 Days of Deals event</a>. Everything awaits below.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="9to5toys,9to5toys-lunch-break,deals" data-layer-viewtype="unknown" data-post-id="744861" href="https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/#more-744861" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744861</post-id>	</item>
+		<item>
+		<title>A new NVIDIA Shield TV could be coming soon</title>
+		<link>https://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/</link>
+					<comments>https://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/#comments</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 16:05:33 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744795</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2024/04/Nvidia-Shield-TV-Pro-3.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">After seven long years, we could finally get a follow-up to the NVIDIA Shield TV ready to take on the living room once again.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-tv,nvidia-shield" data-layer-viewtype="unknown" data-post-id="744795" href="https://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/#more-744795" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744795</post-id>	</item>
+		<item>
+		<title>New Nest Wifi Pro and Google Home Speaker updates roll out [U: Firmware versions]</title>
+		<link>https://9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26/</link>
+					<comments>https://9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 16:01:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743501</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/06/Google-Home-Speaker-12.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">With the <a href="https://support.google.com/googlehome/answer/15962877#zippy=%2Cdecember">latest Google Home release notes</a>, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-home-speaker,google-nest-mini,google-nest-wifi-pro" data-layer-viewtype="unknown" data-post-id="743501" href="https://9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26/#more-743501" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26/feed/</wfw:commentRss>
+			<slash:comments>10</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743501</post-id>	</item>
+		<item>
+		<title>Batman Arkham Shadow&#8217;s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start</title>
+		<link>https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/</link>
+					<comments>https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 15:34:16 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744607</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Lumines-Arise-Quest3-screenshot-02.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The Batman Arkham Shadow and Iron Man VR developer is back, and I got a chance to sit down with Ryan Payton, Founder &amp; Studio Director of Camouflaj, to find out more about the company’s newfound freedom from Meta.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gaming,meta-quest-3,vr" data-layer-viewtype="unknown" data-post-id="744607" href="https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/#more-744607" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744607</post-id>	</item>
+		<item>
+		<title>Three Garmin watches are now under $200 for a limited time (and several more are just $250)</title>
+		<link>https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/</link>
+					<comments>https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 15:12:40 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744772</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2024/06/YouTube-Music-Garmin-watch.jpg?quality=82&#038;strip=all&#038;w=1400" /></div><p class="wp-block-paragraph">Garmin’s Vivoactive and Forerunner lines are on sale, plus the company has lots of other options for just $50 more.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="garmin,smartwatches" data-layer-viewtype="unknown" data-post-id="744772" href="https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/#more-744772" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744772</post-id>	</item>
+		<item>
+		<title>Google&#8217;s Gemini agent could win because it&#8217;s already everywhere</title>
+		<link>https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/</link>
+					<comments>https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/#respond</comments>
+		
+		<dc:creator><![CDATA[Daniel Bader]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744743</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-s26-gemini-agent-3.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Good morning. Today I’m prepping for <a href="https://www.wsj.com/business/dunesday-is-coming-and-movie-theaters-are-preparing-for-an-invasion-2ad52356">Dunesday</a> by rewatching the first two Dune movies, trying to decide whether I can wait a whole year for <a href="https://youtu.be/Dr0Z19dj_3Y">LOTR: The Hunt for Gollum</a>, getting hopelessly re-addicted to <a href="https://i-love-hue.com/">I Love Hue</a>, and seriously debating picking up a discounted Galaxy S26+ as my non-foldable tester.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="inbox-by-9to5google" data-layer-viewtype="unknown" data-post-id="744743" href="https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/#more-744743" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744743</post-id>	</item>
+		<item>
+		<title>What’s new in Android’s December 2026 Google System Updates [U]</title>
+		<link>https://9to5google.com/2026/12/14/december-2026-google-system-updates/</link>
+					<comments>https://9to5google.com/2026/12/14/december-2026-google-system-updates/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 23:59:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=742913</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The monthly “<a href="https://support.google.com/product-documentation/answer/14343500">Google System Release Notes</a>” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android,google-play-services" data-layer-viewtype="unknown" data-post-id="742913" href="https://9to5google.com/2026/12/14/december-2026-google-system-updates/#more-742913" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/december-2026-google-system-updates/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">742913</post-id>	</item>
+		<item>
+		<title>This Android Find Hub wallet tracker disguises itself as a normal credit card</title>
+		<link>https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/</link>
+					<comments>https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 20:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=741955</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/statik-smartcard-incog-4.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">There are <em>so many</em> trackers for Android Find Hub and Apple Find My, with many being general use and others being more specific. One of the latest Android Find Hub trackers I’ve been testing out comes from Statik, with the “SmartCard Incognito” being a wallet tracker that blends in by looking like an actual credit card.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="find-hub,statik" data-layer-viewtype="unknown" data-post-id="741955" href="https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/#more-741955" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">741955</post-id>	</item>
+		<item>
+		<title>Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more</title>
+		<link>https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/</link>
+					<comments>https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/#respond</comments>
+		
+		<dc:creator><![CDATA[9to5Toys]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 19:33:30 +0000</pubDate>
+				<category><![CDATA[Deals]]></category>
+		<guid isPermaLink="false">https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-62ef54.webp?w=1600" /></div><p class="wp-block-paragraph">Today’s best Google Play app and game deals are ready, including SENTINEL 519: SAGA – GENESIS, Balatro, RPG Asdivine Dios, Tokyo Debunker: Urban Legends, Paths &amp; Danger, Branch Line, Duriano, and more. Just be sure to dive into the <a href="https://9to5toys.com/2026/12/14/galaxy-watch-9-amazon-best-deals-holiday/">Amazon all-time low</a> on <a href="https://9to5toys.com/2026/12/14/galaxy-watch-9-amazon-best-deals-holiday/">Galaxy Watch 9</a> and <a href="https://9to5toys.com/2026/12/14/galaxy-watch-ultra-2-holiday-deals/">Galaxy Watch Ultra 2 at up to $192 off</a>. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="744721" href="https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/#more-744721" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744721</post-id>	</item>
+		<item>
+		<title>Libernovo&#8217;s Omni Pro office chair adjusted to me way before I could do the same</title>
+		<link>https://9to5google.com/2026/12/14/libernovo-omni-pro-review/</link>
+					<comments>https://9to5google.com/2026/12/14/libernovo-omni-pro-review/#respond</comments>
+		
+		<dc:creator><![CDATA[Andrew Romero]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 18:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744121</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Libernovo-Omni-Pro-10.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">“Don’t forget to charge your chair batteries” wasn’t on my 2026 bingo card, but the Libernovo Omni Pro changed that.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="744121" href="https://9to5google.com/2026/12/14/libernovo-omni-pro-review/#more-744121" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/libernovo-omni-pro-review/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744121</post-id>	</item>
+		<item>
+		<title>Gemini agent will soon get Google Messages access as Gemini Live goes agentic </title>
+		<link>https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/</link>
+					<comments>https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 17:01:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744238</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-agentic-redesign.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Besides the <a href="https://9to5google.com/?p=744235">Gemini agent</a>, Google is announcing agentic capabilities for Gemini Live on Android and iOS today.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app,gemini-live,google-messages" data-layer-viewtype="unknown" data-post-id="744238" href="https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/#more-744238" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744238</post-id>	</item>
+		<item>
+		<title>&#8216;Gemini agent&#8217; in the Gemini app is a new continuous chat that proactively messages you</title>
+		<link>https://9to5google.com/2026/12/14/gemini-app-agent/</link>
+					<comments>https://9to5google.com/2026/12/14/gemini-app-agent/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744235</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Following <a href="https://9to5google.com/2026/12/09/gemini-agent-google-workspace/">last week’s enterprise announcement</a>, Google today introduced its agent for personal use. The Gemini app is adding a new “Gemini agent” that serves as a continuous, proactive chat.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app" data-layer-viewtype="unknown" data-post-id="744235" href="https://9to5google.com/2026/12/14/gemini-app-agent/#more-744235" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/gemini-app-agent/feed/</wfw:commentRss>
+			<slash:comments>21</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744235</post-id>	</item>
+		<item>
+		<title>Deals: Galaxy Watch 9/Ultra 2 up to $192 off, aluminum Kindle, AirFly Drive Android Auto $32, Nothing Headphone (a), more</title>
+		<link>https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/</link>
+					<comments>https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/#respond</comments>
+		
+		<dc:creator><![CDATA[Justin Kahn]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 16:48:41 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744668</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-14-3.webp?w=1600" /></div><p class="wp-block-paragraph">Today’s <em>9to5Toys Lunch Break</em> is headlined by the latest Galaxy Watch releases – <a href="https://link.amazon/B03lAcJCj">Galaxy Watch 9</a> and <a href="https://click.linksynergy.com/deeplink?id=eeXN463Cm/0&amp;mid=47773&amp;murl=https%3A%2F%2Fwww.samsung.com%2Fus%2Fwatches%2Fgalaxy-watch-ultra2%2Fbuy%2Fgalaxy-watch-ultra2-47mm-titanium-silver-lte-sku-sm-l715uzsaxaa%2F&amp;u1=toysj">Galaxy Watch Ultra 2</a> have hit Amazon all-time lows, but you can score them for even less down below with the Ultra 2 <a href="https://bestbuycreators.7tiv.net/gR2PP9">at up to $192 <strong>off</strong></a> and Watch 9 up to <a href="https://bestbuycreators.7tiv.net/DW4DdG"><strong>$125 off</strong></a>. Those offers join the all-new <a href="https://link.amazon/B0hFQrEYY">Amazon Fire TV Stick 4K down at just</a> <a href="https://link.amazon/B0hFQrEYY"><strong>$25</strong></a> and all-time lows on the new <a href="https://link.amazon/B04com6xi">aluminum Kindle</a>. </p>
+
+
+
+<p class="wp-block-paragraph">Just be sure to scope out the massive collection of <a href="https://link.amazon/B09otSIs6">Nothing holiday deals</a> we have below including the all-time low on the wonderful 2026 Nothing Headphone (a) at $109, as well as the return of Black Friday pricing on the super popular new <a href="https://link.amazon/B0guo3PPD">Twelve South AirFly Drive Wireless Android Auto Adapter</a>.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="9to5toys,9to5toys-lunch-break,deals" data-layer-viewtype="unknown" data-post-id="744668" href="https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/#more-744668" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744668</post-id>	</item>
+		<item>
+		<title>Review: AAWireless Nano is the tiny wireless Android Auto adapter my car needed</title>
+		<link>https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/</link>
+					<comments>https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 15:45:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=742115</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/aawireless-nano-8.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Wireless Android Auto is one of those things that’s hard to just stop using. Once you start driving with it, you just don’t want to give it up. But after dealing with “the usual” wireless Android Auto adapters in my new car for the past few months, it’s only AAWireless Nano that really did what I wanted it to.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="aawireless,android-auto" data-layer-viewtype="unknown" data-post-id="742115" href="https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/#more-742115" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">742115</post-id>	</item>
+		<item>
+		<title>The excellent Nothing Headphone (a) are down to just $109 right now</title>
+		<link>https://9to5google.com/2026/12/14/the-excellent-nothing-headphone-a-are-down-to-just-109-right-now/</link>
+					<comments>https://9to5google.com/2026/12/14/the-excellent-nothing-headphone-a-are-down-to-just-109-right-now/#respond</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 15:29:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744610</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/03/nothing-headphone-a-1_5c5bff.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">If you’re looking for a great-sounding and striking pair of cans for day-to-day wear, the Nothing Headphone (a) are just $109 right now on Amazon, knocking almost 50% off the MSRP.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="nothing" data-layer-viewtype="unknown" data-post-id="744610" href="https://9to5google.com/2026/12/14/the-excellent-nothing-headphone-a-are-down-to-just-109-right-now/#more-744610" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/the-excellent-nothing-headphone-a-are-down-to-just-109-right-now/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744610</post-id>	</item>
+		<item>
+		<title>The first Xreal Aura update improves hand tracking, thermals, wired mirror quality, and more</title>
+		<link>https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/</link>
+					<comments>https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 14:56:39 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744572</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/xreal-aura-travel-case-04.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Xreal Aura has been well received, but like any product, a few issues have been irritating users since the XR glasses dropped on October 28.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="smart-glasses,xreal,xreal-project-aura" data-layer-viewtype="unknown" data-post-id="744572" href="https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/#more-744572" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744572</post-id>	</item>
+		<item>
+		<title>The Galaxy S26+ is at its cheapest price for months</title>
+		<link>https://9to5google.com/2026/12/14/the-galaxy-s26-is-at-its-cheapest-price-for-months/</link>
+					<comments>https://9to5google.com/2026/12/14/the-galaxy-s26-is-at-its-cheapest-price-for-months/#respond</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 14:40:46 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744571</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/02/Galaxy-S26-Plus-in-white-and-blue.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">If you’re shopping for a big-screen flagship without jumping into Ultra territory, the unlocked 256GB Samsung Galaxy S26+ in Black is down to $792.00 on Amazon. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="samsung,samsung-galaxy-s26-plus" data-layer-viewtype="unknown" data-post-id="744571" href="https://9to5google.com/2026/12/14/the-galaxy-s26-is-at-its-cheapest-price-for-months/#more-744571" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/the-galaxy-s26-is-at-its-cheapest-price-for-months/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744571</post-id>	</item>
+		<item>
+		<title>Android Auto redesign will probably remove your weather card again, at least for now</title>
+		<link>https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/</link>
+					<comments>https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 12:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744259</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/05/YouTube-Music-sidebar-widget-on-Android-Auto.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The Android Auto redesign <a href="https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/" data-type="link" data-id="https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/">is here in beta</a>, but you might lose one thing in this first release, as the weather card has vanished. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="744259" href="https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/#more-744259" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744259</post-id>	</item>
+		<item>
+		<title>LineageOS now officially supports the Odin3 Portal and Retroid Pocket Duo</title>
+		<link>https://9to5google.com/2026/12/14/lineageos-now-officially-supports-the-odin3-portal-and-retroid-pocket/</link>
+					<comments>https://9to5google.com/2026/12/14/lineageos-now-officially-supports-the-odin3-portal-and-retroid-pocket/#comments</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 10:34:47 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744342</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Odin3-Portal.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">If you’re a fan of emulation and Android gaming handhelds, it’s good news to hear that LineageOS has officially added support for both the Odin3 Portal (<a href="https://wiki.lineageos.org/devices/odin3portal/" target="_blank" rel="noopener"><code>odin3portal</code></a>) and the Retroid Pocket Duo (<a href="https://wiki.lineageos.org/devices/RPDuo/" target="_blank" rel="noopener"><code>RPDuo</code></a>).</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="lineageos" data-layer-viewtype="unknown" data-post-id="744342" href="https://9to5google.com/2026/12/14/lineageos-now-officially-supports-the-odin3-portal-and-retroid-pocket/#more-744342" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/lineageos-now-officially-supports-the-odin3-portal-and-retroid-pocket/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744342</post-id>	</item>
+		<item>
+		<title>A renewed 512GB Galaxy S26 Ultra is a steal at just $879</title>
+		<link>https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/</link>
+					<comments>https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/#respond</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 09:18:17 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744296</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/03/Galaxy-S26-Ultra-in-Blue.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">As we coast towards 2027, one of the best devices of this year – the Galaxy S26 Ultra – is now down to a steal price of just $879 for a renewed model.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="samsung,samsung-galaxy-s26-ultra" data-layer-viewtype="unknown" data-post-id="744296" href="https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/#more-744296" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744296</post-id>	</item>
+		<item>
+		<title>How I&#8217;m setting up my Google Pixel to unplug for a week</title>
+		<link>https://9to5google.com/2026/12/13/google-pixel-vacation-mode/</link>
+					<comments>https://9to5google.com/2026/12/13/google-pixel-vacation-mode/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=741959</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/01/pixel-10-matte-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">By the time you’re reading this, I’m off to disconnect from the web for a week. Here’s how I’m setting up my Google Pixel 10 to help out with that.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+<p class="has-text-align-left wp-block-paragraph"><em>9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key stories from around the web by Daniel Bader. <a href="https://9to5google.beehiiv.com/subscribe">Sign up here</a> to get Weekender delivered to your inbox every Sunday along with ‘Inbox’ on Tuesday and Thursday. <a href="https://9to5google.com/feature/newsletter/">You can find past issues here</a>.</em></p>
+
+
+
+<p class="wp-block-paragraph"><em>Sign up below to access the web version.</em></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="9to5google-weekender,google-pixel" data-layer-viewtype="unknown" data-post-id="741959" href="https://9to5google.com/2026/12/13/google-pixel-vacation-mode/#more-741959" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/13/google-pixel-vacation-mode/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">741959</post-id>	</item>
+		<item>
+		<title>Gemini Live redesign now lets you talk and type in real time</title>
+		<link>https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/</link>
+					<comments>https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 19:14:06 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744269</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/05/gemini-live-4.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Besides a new model and icon, Google is now rolling out a redesign of Gemini Live inside the Gemini app.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="gemini,gemini-app,gemini-live" data-layer-viewtype="unknown" data-post-id="744269" href="https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/#more-744269" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744269</post-id>	</item>
+		<item>
+		<title>Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade</title>
+		<link>https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/</link>
+					<comments>https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 16:05:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743634</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/07/Samsung-S26-and-Z-Fold-8-family.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Samsung sounds like it is preparing battery upgrades for future Galaxy smartphones according to new leaks.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="samsung" data-layer-viewtype="unknown" data-post-id="743634" href="https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/#more-743634" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743634</post-id>	</item>
+		<item>
+		<title>Google opens Android Auto beta to everyone as redesign rolls out</title>
+		<link>https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/</link>
+					<comments>https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/#comments</comments>
+		
+		<dc:creator><![CDATA[Andrew Romero]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 13:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744194</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/07/Android-Auto-interface-2.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The open beta is available to all users who want to try Android Auto’s redesign, save for a couple of restrictions.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-auto" data-layer-viewtype="unknown" data-post-id="744194" href="https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/#more-744194" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744194</post-id>	</item>
+		<item>
+		<title>Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas</title>
+		<link>https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/</link>
+					<comments>https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 20:29:26 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744155</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/rokid-color-glasses-official-02.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">A pair of AI glasses with dual-color displays and a smart ring that enables gesture input. Seems like an ideal combo.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="rokid,smart-glasses" data-layer-viewtype="unknown" data-post-id="744155" href="https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/#more-744155" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744155</post-id>	</item>
+		<item>
+		<title>MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that</title>
+		<link>https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/</link>
+					<comments>https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 19:38:54 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744104</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/quad-lock-powerbank-02.jpg?quality=82&#038;strip=all&#038;w=873" /></div><p class="wp-block-paragraph">It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="cases" data-layer-viewtype="unknown" data-post-id="744104" href="https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/#more-744104" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744104</post-id>	</item>
+		<item>
+		<title>The iPhone Duo may have fixed foldable cases, and I hope Android phones take note</title>
+		<link>https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/</link>
+					<comments>https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 18:13:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743960</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/google-pixel-11-pro-fold-with-dbrand-case-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-foldables,dbrand,iphone-duo" data-layer-viewtype="unknown" data-post-id="743960" href="https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/#more-743960" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743960</post-id>	</item>
+		<item>
+		<title>YouTube Music Now Playing redesign adds split view for Lyrics on Android</title>
+		<link>https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/</link>
+					<comments>https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 18:05:43 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744095</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Youtube-Music.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="youtube-music" data-layer-viewtype="unknown" data-post-id="744095" href="https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/#more-744095" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744095</post-id>	</item>
+		<item>
+		<title>Google says you need these updates to use Android Auto redesign, no widgets yet</title>
+		<link>https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/</link>
+					<comments>https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744090</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-auto-redesign-beta-release.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">After users started seeing the update go live this morning, Google has confirmed the Android Auto redesign is rolling out in beta, as well as details around what updates you’ll need and what’s up with widgets.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-auto" data-layer-viewtype="unknown" data-post-id="744090" href="https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/#more-744090" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744090</post-id>	</item>
+		<item>
+		<title>Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]</title>
+		<link>https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/</link>
+					<comments>https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 17:31:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743944</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-5.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Following the <a href="https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new/">last release</a> at the start of December, Android 17 QPR3 Beta 5.1 is rolling out to Pixel devices as a patch update.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-17,android-17-beta" data-layer-viewtype="unknown" data-post-id="743944" href="https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/#more-743944" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743944</post-id>	</item>
+		<item>
+		<title>Motorola&#8217;s next earbuds will have  tiny cameras, leak says</title>
+		<link>https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/</link>
+					<comments>https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/#comments</comments>
+		
+		<dc:creator><![CDATA[Andrew Romero]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 16:59:34 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744067</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/moto-buds-loop-camera-leak2.jpg?quality=82&#038;strip=all&#038;w=1400" /></div><p class="wp-block-paragraph">Another version of the Moto Buds Loop earbuds is coming next year from Motorola, equipped with a camera in each bud. You’re right – it’s probably for AI.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="motorola" data-layer-viewtype="unknown" data-post-id="744067" href="https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/#more-744067" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744067</post-id>	</item>
+		<item>
+		<title>Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $610 off, ASUS Googlebook $400 off, Nothing, more</title>
+		<link>https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/</link>
+					<comments>https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/#respond</comments>
+		
+		<dc:creator><![CDATA[Justin Kahn]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 16:43:49 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744070</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-11.webp?w=1600" /></div><p class="wp-block-paragraph">Amazon has now dropped the price on the <a href="https://link.amazon/B04UxIRCN">2026 Google Home Speaker</a> down to the lowest it has ever offered it for at <a href="https://link.amazon/B04UxIRCN"><strong>$80</strong></a> today, we still have <a href="https://link.amazon/B0hhRrweM">Pixel Watch 5</a> at up to <a href="https://link.amazon/B0hhRrweM"><strong>$170 off</strong></a>, and <a href="https://link.amazon/B0gPWgXxy">Google Pixel 11 Pro models at up to <strong>$450 off</strong></a> in new condition. Best Buy has now launched a <a href="https://bestbuycreators.7tiv.net/MAMazN">giant gifting sale</a> with up to <a href="https://bestbuycreators.7tiv.net/MAMazN"><strong>50% off</strong></a>,<strong> </strong>including a <a href="https://bestbuycreators.7tiv.net/mOqkm7">$400 price drop on Galaxy Z Fold 8</a> (or as much as <a href="https://www.bestbuy.com/product/samsung-galaxy-z-fold8-256gb-unlocked-graphite/JJGRF3FS98/sku/6681692/openbox?condition=excellent"><strong>$610 off</strong></a> open-box units), and the first deal on the <a href="https://9to5toys.com/2026/12/11/best-buy-holiday-sale-400-off-asus-latest-googlebook-with-a-3k-oled-display/">ASUS Googlebook</a> at <a href="https://9to5toys.com/2026/12/11/best-buy-holiday-sale-400-off-asus-latest-googlebook-with-a-3k-oled-display/"><strong>$400 off</strong></a>. Just be sure to head below for a new Amazon low on the popular <a href="https://9to5toys.com/2026/12/11/logitech-haptics-enabled-mx-master-4-hits-amazon-all-time-low/">Logitech MX Master 4</a> and a giant collection of of <a href="https://link.amazon/B09otSIs6">Nothing deals back at Black Friday pricing</a> and more. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="9to5toys,9to5toys-lunch-break,deals" data-layer-viewtype="unknown" data-post-id="744070" href="https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/#more-744070" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744070</post-id>	</item>
+		<item>
+		<title>Google Home Speaker goes on sale one more time this year</title>
+		<link>https://9to5google.com/2026/12/11/google-home-speaker-back-on-sale/</link>
+					<comments>https://9to5google.com/2026/12/11/google-home-speaker-back-on-sale/#comments</comments>
+		
+		<dc:creator><![CDATA[Andrew Romero]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 16:28:44 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744056</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/06/Google-Home-Speaker-design-16.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">For only the second time since launch, the Google Home Speaker is on sale.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-home-speaker" data-layer-viewtype="unknown" data-post-id="744056" href="https://9to5google.com/2026/12/11/google-home-speaker-back-on-sale/#more-744056" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/google-home-speaker-back-on-sale/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744056</post-id>	</item>
+		<item>
+		<title>Google Messages says &#8216;group chats require RCS,&#8217; but MMS isn&#8217;t going away</title>
+		<link>https://9to5google.com/2026/12/11/google-messages-rcs-group-chat-mms-error/</link>
+					<comments>https://9to5google.com/2026/12/11/google-messages-rcs-group-chat-mms-error/#respond</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 15:30:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=744042</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/11/google-messages-gradient-icon.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">An errant banner in the Google Messages app says that group chats now require RCS, but Google says MMS groups aren’t going away.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-messages,rcs" data-layer-viewtype="unknown" data-post-id="744042" href="https://9to5google.com/2026/12/11/google-messages-rcs-group-chat-mms-error/#more-744042" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/google-messages-rcs-group-chat-mms-error/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">744042</post-id>	</item>
+		<item>
+		<title>Some official Fitbit Air bands are now heavily discounted on Amazon</title>
+		<link>https://9to5google.com/2026/12/11/some-official-fitbit-air-bands-are-now-heavily-discounted-on-amazon/</link>
+					<comments>https://9to5google.com/2026/12/11/some-official-fitbit-air-bands-are-now-heavily-discounted-on-amazon/#respond</comments>
+		
+		<dc:creator><![CDATA[Damien Wilde]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 14:12:35 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743962</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-fitbit-air-hands-on-3.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">If you really want an official strap for your Fitbit Air, these sale prices are hard to argue with. On Amazon right now, the sweat- and water-resistant silicone Fitbit Air Active Bands, normally $34.99, are down to $16.75 in Berry and $19.88 in Fog for the “Small” size.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="fitbit-air" data-layer-viewtype="unknown" data-post-id="743962" href="https://9to5google.com/2026/12/11/some-official-fitbit-air-bands-are-now-heavily-discounted-on-amazon/#more-743962" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/some-official-fitbit-air-bands-are-now-heavily-discounted-on-amazon/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743962</post-id>	</item>
+		<item>
+		<title>Google starts rolling out major Android Auto redesign [Gallery]</title>
+		<link>https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/</link>
+					<comments>https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 14:03:39 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743961</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-auto-redesign-rolling-out-head.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Unexpectedly early, Google has started rolling out its major Android Auto redesign to drivers – just not to everyone.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="android-auto" data-layer-viewtype="unknown" data-post-id="743961" href="https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/#more-743961" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/feed/</wfw:commentRss>
+			<slash:comments>15</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743961</post-id>	</item>
+		<item>
+		<title>YouTube rolls out new app icons on Android and iPhone, including classic favorites</title>
+		<link>https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/</link>
+					<comments>https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 22:25:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743928</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-premium-app-icon-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="youtube" data-layer-viewtype="unknown" data-post-id="743928" href="https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/#more-743928" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743928</post-id>	</item>
+		<item>
+		<title>Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more</title>
+		<link>https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/</link>
+					<comments>https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/#respond</comments>
+		
+		<dc:creator><![CDATA[9to5Toys]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 22:09:13 +0000</pubDate>
+				<category><![CDATA[Deals]]></category>
+		<guid isPermaLink="false">https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-19e541.webp?w=1600" /></div><p class="wp-block-paragraph">Just after the <a href="https://9to5toys.com/2026/12/10/official-trailer-and-screenshots-of-new-star-wars-knights-of-the-old-republic-remake-leaked/">Star Wars: Knights of the Old Republic remake officially leaked</a> this morning, today’s best Google Play app and game deals are headlined by mobile versions of Star Wars: KOTOR and STAR WARS: KOTOR II. But we also have Ace Attorney Trilogy, Apollo Justice Ace Attorney, Spirit of Justice, MEGA MAN X DiVE Offline, This Aint Even Poker, Ya Joker, Laser Tanks: Pixel RPG, and more joining the <a href="https://link.amazon/B0buhoHEu"><strong>$450</strong> price drop</a> on <a href="https://link.amazon/B0buhoHEu">Google Pixel 11 Pro XL</a>, Amazon’s <a href="https://link.amazon/B0gzCuctT">Android Alexa Tablets</a> with deals <a href="https://link.amazon/B0gzCuctT">starting at just <strong>$130</strong></a>, and this<a href="https://9to5toys.com/2026/12/10/amazon-price-even-lower-pixel-watch-5/"> Pixel Watch 5 model at $170 off</a>. </p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="" data-layer-viewtype="unknown" data-post-id="743929" href="https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/#more-743929" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743929</post-id>	</item>
+		<item>
+		<title>Motorola Signature 27 review: The OnePlus 16 we&#8217;ll never get</title>
+		<link>https://9to5google.com/2026/12/10/motorola-signature-27-review/</link>
+					<comments>https://9to5google.com/2026/12/10/motorola-signature-27-review/#comments</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 20:01:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=742597</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-signature-27-lock-screen-01.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Guess who’s back, back again? Moto’s back! Tell a friend (about the Motorola Signature 27).</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="motorola,motorola-signature-27,review" data-layer-viewtype="unknown" data-post-id="742597" href="https://9to5google.com/2026/12/10/motorola-signature-27-review/#more-742597" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/10/motorola-signature-27-review/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">742597</post-id>	</item>
+		<item>
+		<title>Google will fix Nest Doorbells throwing unwarranted &#8216;extreme temperature&#8217; errors [U]</title>
+		<link>https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/</link>
+					<comments>https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/#comments</comments>
+		
+		<dc:creator><![CDATA[Andrew Romero]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 19:59:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743495</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2020/07/google_nest_hello_doorbell_1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures. The users who have reported this bug claim conditions are anything but.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-nest,google-nest-doorbell" data-layer-viewtype="unknown" data-post-id="743495" href="https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/#more-743495" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743495</post-id>	</item>
+		<item>
+		<title>Fitbit Air gets December 2026 update with better stats &#038; more workouts, including pickleball</title>
+		<link>https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/</link>
+					<comments>https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/#comments</comments>
+		
+		<dc:creator><![CDATA[Ben Schoon]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 19:55:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743902</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/06/Fitbit-Air-in-Fog-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Google is rolling out a new Fitbit Air update that adds a dozen new workout types – including pickleball – as well as improving overall stat accuracy.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="fitbit-air,google-health" data-layer-viewtype="unknown" data-post-id="743902" href="https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/#more-743902" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743902</post-id>	</item>
+		<item>
+		<title>Google Health sending out $30 off Fitbit Edge coupon code, discounts Pokémon Fitbit Air</title>
+		<link>https://9to5google.com/2026/12/10/fitbit-edge-discount-coupon/</link>
+					<comments>https://9to5google.com/2026/12/10/fitbit-edge-discount-coupon/#respond</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:58:16 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743896</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/10/Fitbit-Edge-vs-Fitbit-Air-5.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The <a href="https://9to5google.com/2026/10/26/google-fitbit-edge-review/" data-type="post" data-id="734443">Fitbit Edge</a> didn’t see any traditional Black Friday, Cyber Monday, or other holiday sales this year, but Google Health is now emailing a coupon code.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="fitbit-air,google-fitbit-edge" data-layer-viewtype="unknown" data-post-id="743896" href="https://9to5google.com/2026/12/10/fitbit-edge-discount-coupon/#more-743896" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/10/fitbit-edge-discount-coupon/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743896</post-id>	</item>
+		<item>
+		<title>My favorite Xreal XR glasses are back down to their $254 Black Friday price</title>
+		<link>https://9to5google.com/2026/12/10/my-favorite-xreal-xr-glasses-are-back-down-to-their-254-black-friday-price/</link>
+					<comments>https://9to5google.com/2026/12/10/my-favorite-xreal-xr-glasses-are-back-down-to-their-254-black-friday-price/#respond</comments>
+		
+		<dc:creator><![CDATA[Nicholas Sutrich]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:46:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743876</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/xreal-xbx-a01-wearing.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Xreal xbx a01+ is a complicated name for a simple product, and it’s now on sale again ahead of Christmas.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="xreal" data-layer-viewtype="unknown" data-post-id="743876" href="https://9to5google.com/2026/12/10/my-favorite-xreal-xr-glasses-are-back-down-to-their-254-black-friday-price/#more-743876" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/10/my-favorite-xreal-xr-glasses-are-back-down-to-their-254-black-friday-price/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743876</post-id>	</item>
+		<item>
+		<title>YouTube has a new page entirely dedicated to books</title>
+		<link>https://9to5google.com/2026/12/10/youtube-adds-book-section/</link>
+					<comments>https://9to5google.com/2026/12/10/youtube-adds-book-section/#comments</comments>
+		
+		<dc:creator><![CDATA[Andrew Romero]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:11:38 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743861</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/01/YouTube-Logo-App-3.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">No, you can’t actually buy or read books in YouTube’s new section, but there are already plenty of audiobooks and reviews live on the page.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="youtube" data-layer-viewtype="unknown" data-post-id="743861" href="https://9to5google.com/2026/12/10/youtube-adds-book-section/#more-743861" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/10/youtube-adds-book-section/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743861</post-id>	</item>
+		<item>
+		<title>Google partially modernizes what appears after tapping the Pixel Launcher search bar</title>
+		<link>https://9to5google.com/2026/12/10/pixel-google-search-bar/</link>
+					<comments>https://9to5google.com/2026/12/10/pixel-google-search-bar/#comments</comments>
+		
+		<dc:creator><![CDATA[Abner Li]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 17:34:43 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://9to5google.com/?p=743838</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-10a-launcher-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph"><a href="https://9to5google.com/2025/12/16/pixel-launcher-search-google-app/">Last December</a>, the Google app replaced Pixel Launcher device search. The interface you get when tapping the search bar at the bottom of your Pixel’s homescreen is finally getting a slight modernization.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="google-app,pixel-launcher" data-layer-viewtype="unknown" data-post-id="743838" href="https://9to5google.com/2026/12/10/pixel-google-search-bar/#more-743838" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://9to5google.com/2026/12/10/pixel-google-search-bar/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">743838</post-id>	</item>
+	</channel>
+</rss>
