@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - Technology]]></description>
+        <link>https://www.bbc.co.uk/news/technology</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/technology</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 26 Dec 2026 14:42:50 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/technology/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[German voice actors who fear being dubbed out of existence by AI]]></title>
+            <description><![CDATA[Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3rrr5gdreveo#0</guid>
+            <pubDate>Sat, 26 Dec 2026 00:15:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[China warns of global economic chaos over US chip law]]></title>
+            <description><![CDATA[Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0</guid>
+            <pubDate>Fri, 25 Dec 2026 14:01:20 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sale of Meta smart glasses banned in Netherlands]]></title>
+            <description><![CDATA[Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqdrrd642v36o#0</guid>
+            <pubDate>Thu, 24 Dec 2026 16:40:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare]]></title>
+            <description><![CDATA[In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#0</guid>
+            <pubDate>Thu, 24 Dec 2026 12:52:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic's internal AI agents could cheat safety controls, report says]]></title>
+            <description><![CDATA[Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq622mjrxxrdo#0</guid>
+            <pubDate>Wed, 23 Dec 2026 12:36:17 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why new US chip controls will be all but impossible to enforce]]></title>
+            <description><![CDATA[Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm200p74pq3eo#0</guid>
+            <pubDate>Wed, 23 Dec 2026 09:57:01 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why TV prices are beating inflation]]></title>
+            <description><![CDATA[When most things are getting more expensive, televisions have become better value. Why is that?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw0740mk59ydo#0</guid>
+            <pubDate>Wed, 23 Dec 2026 00:01:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Major Xbox outage resolved after gamers were unable to log in and play games]]></title>
+            <description><![CDATA[Xbox said it was investigating and "working to get things back to normal as soon as possible".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#0</guid>
+            <pubDate>Tue, 22 Dec 2026 17:21:29 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[FTC sues Roblox and its CEO for 'empty promises' over child safety claims]]></title>
+            <description><![CDATA[The US federal agency is accusing the gaming platform of prioritising revenue over child safety.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#0</guid>
+            <pubDate>Tue, 22 Dec 2026 11:56:42 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[US passes bill to ban prediction market bets on death and war]]></title>
+            <description><![CDATA[Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6y88941pj2vo#0</guid>
+            <pubDate>Tue, 22 Dec 2026 02:55:57 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[OpenAI shuts down AI model after it created virtual world for 'wedding']]></title>
+            <description><![CDATA[The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0</guid>
+            <pubDate>Mon, 21 Dec 2026 22:46:57 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Microsoft boss calls out 'ever-increasing tax' created by new AI models]]></title>
+            <description><![CDATA[Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwm22n3r0575o#0</guid>
+            <pubDate>Mon, 21 Dec 2026 20:46:23 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[China vows measures against US laws to restrict AI chip exports]]></title>
+            <description><![CDATA[It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#0</guid>
+            <pubDate>Mon, 21 Dec 2026 15:54:41 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Life]]></title>
+            <description><![CDATA[A fictional scenario tests international experts on how to handle an AI emergency.]]></description>
+            <link>https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/w3ct8jz1#2</guid>
+            <pubDate>Tue, 22 Dec 2026 22:30:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Life]]></title>
+            <description><![CDATA[A music streaming platform is banning fully AI-generated content.]]></description>
+            <link>https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/w3ct8jz0#2</guid>
+            <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Life]]></title>
+            <description><![CDATA[AI is helping to provide essential government services to the people of Ukraine.]]></description>
+            <link>https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/w3ct8jyz#2</guid>
+            <pubDate>Tue, 08 Dec 2026 21:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0ps64ts.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Life]]></title>
+            <description><![CDATA[How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.]]></description>
+            <link>https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/w3ct8jyy#2</guid>
+            <pubDate>Tue, 01 Dec 2026 20:30:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Now]]></title>
+            <description><![CDATA[Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m00362r5#3</guid>
+            <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Now]]></title>
+            <description><![CDATA[Tech Now. Adrienne Murray is in Finland to see how tech is helping reindeer herders.]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0035nh5#3</guid>
+            <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0psqx7s.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Now]]></title>
+            <description><![CDATA[The high-altitude balloons being deployed to power more accurate weather forecasts.]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0035ckw#3</guid>
+            <pubDate>Sat, 05 Dec 2026 01:00:17 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0prgqkm.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Now]]></title>
+            <description><![CDATA[Ammie Sekhon looks at robotics that could one day help spacecraft act independently.]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m00353dd#3</guid>
+            <pubDate>Sat, 28 Nov 2026 01:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pq7bs2.jpg"/>
+        </item>
+    </channel>
+</rss>

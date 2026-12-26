@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:npr="https://www.npr.org/rss/" xmlns:nprml="https://api.npr.org/nprml" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>NPR Topics: Business</title>
+    <link>https://www.npr.org/templates/story/story.php?storyId=1006</link>
+    <description>Reporting on the money that flows through our economy, from Wall Street financial firms to Silicon Valley tech giants, small businesses, consumers, employers and workers. Plus podcast episodes of Planet Money and The Indicator.</description>
+    <language>en</language>
+    <copyright>Copyright 2024 NPR - For Personal Use Only</copyright>
+    <generator>Story API Shim 1.2.24</generator>
+    <lastBuildDate>Sat, 26 Dec 2026 09:38:11 -0500</lastBuildDate>
+    <image>
+      <url>https://media.npr.org/images/podcasts/primary/npr_generic_image_300.jpg?s=200</url>
+      <title>NPR Topics: Business</title>
+      <link>https://www.npr.org/sections/business/</link>
+    </image>
+    <item>
+      <title>Crashes on a Louisiana road have grown by 3,000% since Meta data center construction</title>
+      <description>Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.</description>
+      <pubDate>Fri, 25 Dec 2026 19:01:13 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction</link>
+      <guid>https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction</guid>
+      <content:encoded><![CDATA[<p>Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6080333' />]]></content:encoded>
+      <dc:creator>Drew Hawkins</dc:creator>
+    </item>
+    <item>
+      <title>How AI companies can avoid paying their fair share</title>
+      <description>The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 -0500</pubDate>
+      <link>https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share</link>
+      <guid>https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share</guid>
+      <content:encoded><![CDATA[<img src='undefined' alt='(AP Photo/Ted Shaffrey, File)'/><p>The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.</p><p>(Image credit: Ted Shaffrey/AP Photo/Ted Shaffrey)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6090043' />]]></content:encoded>
+      <dc:creator>Cooper Katz McKim</dc:creator>
+    </item>
+    <item>
+      <title>Diesel falls below $5 a gallon for the first time in months</title>
+      <description>The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What&apos;s bringing the price down now?</description>
+      <pubDate>Thu, 24 Dec 2026 03:43:50 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars</link>
+      <guid>https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2Fa4%2F62a611604e33881a2ccd47e3957d%2Fgettyimages-2294761085.jpg' alt='Nicholson Francios pumps diesel fuel into his tractor-trailer at a truck stop on September 11, 2026 in Miami, Florida.'/><p>The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?</p><p>(Image credit: Joe Raedle)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6082839' />]]></content:encoded>
+      <dc:creator>Willa Rubin</dc:creator>
+    </item>
+    <item>
+      <title>U.S. and China agree to extend their trade truce for 6 months</title>
+      <description>The world&apos;s two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China&apos;s rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.</description>
+      <pubDate>Thu, 24 Dec 2026 01:33:05 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce</link>
+      <guid>https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg' alt='President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla.'/><p>The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.</p><p>(Image credit: Julia Demaree Nikhinson)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6091110' />]]></content:encoded>
+      <dc:creator>The Associated Press</dc:creator>
+    </item>
+    <item>
+      <title>What to know about the affiliate link economy behind gift guide revenue and shop slop</title>
+      <description>If gift guides seem to be proliferating and getting more expensive, we&apos;d like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.</description>
+      <pubDate>Wed, 23 Dec 2026 17:08:51 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop</link>
+      <guid>https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop</guid>
+      <content:encoded><![CDATA[<p>If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085763' />]]></content:encoded>
+      <dc:creator>Sarah Gonzalez</dc:creator>
+    </item>
+    <item>
+      <title>Did your holiday flight get delayed or canceled? Here&apos;s what to do first</title>
+      <description>Don&apos;t wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.</description>
+      <pubDate>Wed, 23 Dec 2026 04:40:59 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips</link>
+      <guid>https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0e%2Fa8%2F636c1303498cbd23f060254fb532%2Fgettyimages-2310398601.jpg' alt='A monitor shows flights status at Newark Liberty International Airport on December 21, 2026, in Newark, New Jersey.'/><p>Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.</p><p>(Image credit: Kena Betancur/Getty Images)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088896' />]]></content:encoded>
+      <dc:creator>Leila Fadel</dc:creator>
+    </item>
+    <item>
+      <title>Nvidia to hire first-ever compliance officer after scandal</title>
+      <description>Nvidia says it&apos;s hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang&apos;s {hwahngz} leadership into question?</description>
+      <pubDate>Tue, 22 Dec 2026 17:05:39 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal</link>
+      <guid>https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal</guid>
+      <content:encoded><![CDATA[<p>Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078543-e1' />]]></content:encoded>
+      <dc:creator>Ricky Mulvey</dc:creator>
+    </item>
+    <item>
+      <title>AI made 2026 stranger than science fiction. Here&apos;s why 2027 could be even weirder</title>
+      <description>AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.</description>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 -0500</pubDate>
+      <link>https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder</link>
+      <guid>https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fe8%2Fc204af1546a4aa2e542872da2d5a%2Fimg-0351.jpg' alt='undefined'/><p>AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-160433' />]]></content:encoded>
+      <dc:creator>Greg Rosalsky</dc:creator>
+    </item>
+    <item>
+      <title>2 SpaceX shares arrive in millions of Trump Accounts for children</title>
+      <description>President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he&apos;d match it with another.</description>
+      <pubDate>Tue, 22 Dec 2026 02:19:02 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children</link>
+      <guid>https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children</guid>
+      <content:encoded><![CDATA[<img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/7987x5325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg' alt='President Donald Trump, second right, dances as he departs after speaking during an event about Trump Accounts, at his Mar-a-Lago estate in Palm Beach, Fla., Monday, Dec. 21, 2026.'/><p>President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.</p><p>(Image credit: Jacquelyn Martin)</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088651' />]]></content:encoded>
+      <dc:creator>The Associated Press</dc:creator>
+    </item>
+    <item>
+      <title>Merger of two banks creates largest Black-owned bank in the U.S.</title>
+      <description>A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.</description>
+      <pubDate>Mon, 21 Dec 2026 19:05:31 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s</link>
+      <guid>https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s</guid>
+      <content:encoded><![CDATA[<p>A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.</p><img src='https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065224' />]]></content:encoded>
+      <dc:creator>Leoneda Inge</dc:creator>
+    </item>
+  </channel>
+</rss>

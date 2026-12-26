@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:dcterms="http://purl.org/dc/terms/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+	>
+
+<channel>
+	<title>Kotaku</title>
+	<atom:link href="https://kotaku.com/feed" rel="self" type="application/rss+xml" />
+	<link>https://kotaku.com/</link>
+	<description>Gaming Reviews, News, Tips and More.</description>
+	<lastBuildDate>Fri, 25 Dec 2026 21:17:20 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>Robert Eggers&#8217; Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries</title>
+		<link>https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492</link>
+					<comments>https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Kotzer]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 21:17:20 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Gothic]]></category>
+		<category><![CDATA[Horror]]></category>
+		<category><![CDATA[Robert Eggers]]></category>
+		<category><![CDATA[Werwulf]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013492</guid>
+
+					<description><![CDATA[While the ascendant horror director had more fleshed out fables in <i>The Witch</i> and <i>The Lighthouse,</i> his latest film renders an uncanny and overall filthy era of human misery]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/werwulfdafoe-1280x787.jpg" medium="image" type="image/jpeg" width="1280" height="787" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/werwulfdafoe-1280x787.jpg" width="1280" height="787" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/werwulfdafoe-1280x787.jpg" type="image/jpeg" length="137923" />
+	</item>
+		<item>
+		<title>Lego Racers Receives Brand New Tracks Nearly 30 Years After Release</title>
+		<link>https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486</link>
+					<comments>https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Kotzer]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 18:53:02 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Fan game]]></category>
+		<category><![CDATA[Lego]]></category>
+		<category><![CDATA[Lego 2K Drive]]></category>
+		<category><![CDATA[Retro]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013486</guid>
+
+					<description><![CDATA[After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/legoracers.jpg" medium="image" type="image/jpeg" width="1032" height="663" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/legoracers.jpg" width="1032" height="663" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/legoracers.jpg" type="image/jpeg" length="183839" />
+	</item>
+		<item>
+		<title>Everything We Loved In 2026 (That Wasn’t A Video Game)</title>
+		<link>https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011</link>
+					<comments>https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011#respond</comments>
+		
+		<dc:creator><![CDATA[Rebekah Valentine]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 19:00:08 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[The Bests]]></category>
+		<category><![CDATA[Books]]></category>
+		<category><![CDATA[Film]]></category>
+		<category><![CDATA[Grand Theft Auto 6]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[You Can See Everything]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013011</guid>
+
+					<description><![CDATA[Film, music, TV, literature, and kitchen gadgets! We didn't just spend all year playing games, you know]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Best-non-game-stuff-FINAL-2026-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Best-non-game-stuff-FINAL-2026-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Best-non-game-stuff-FINAL-2026-1280x720.jpg" type="image/jpeg" length="301780" />
+	</item>
+		<item>
+		<title>Do This One Important Thing Before Gifting A Video Game Console On Christmas</title>
+		<link>https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036</link>
+					<comments>https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 15:30:40 +0000</pubDate>
+				<category><![CDATA[Tips & Guides]]></category>
+		<category><![CDATA[Christmas]]></category>
+		<category><![CDATA[Do This]]></category>
+		<category><![CDATA[Gift]]></category>
+		<category><![CDATA[PS5]]></category>
+		<category><![CDATA[Switch 2]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013036</guid>
+
+					<description><![CDATA[Get things ready ahead of time]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/sad-kid-xmas-shtck-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/sad-kid-xmas-shtck-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/sad-kid-xmas-shtck-1280x720.jpg" type="image/jpeg" length="199538" />
+	</item>
+		<item>
+		<title>Tokyo&#8217;s Many Gaming Christmas Lights Are Cool, But Exist For A Reason</title>
+		<link>https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919</link>
+					<comments>https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919#respond</comments>
+		
+		<dc:creator><![CDATA[Alicia Haddick]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 11:30:42 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Nintendo]]></category>
+		<category><![CDATA[Pokémon]]></category>
+		<category><![CDATA[Square Enix]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012919</guid>
+
+					<description><![CDATA[A visit to Japan's special gaming illuminations, and the reasons they're an increasingly-common sight every winter]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Chocobo-Christmas-1280x855.jpg" medium="image" type="image/jpeg" width="1280" height="855" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Chocobo-Christmas-1280x855.jpg" width="1280" height="855" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Chocobo-Christmas-1280x855.jpg" type="image/jpeg" length="1413190" />
+	</item>
+		<item>
+		<title>Pazuzu, King Of The Wind Demons&#8217; Head Found In Luggage, So It&#8217;s Definitely The End Times</title>
+		<link>https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091</link>
+					<comments>https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091#respond</comments>
+		
+		<dc:creator><![CDATA[John Walker]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 00:58:38 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Odds and Ends]]></category>
+		<category><![CDATA[Ancient Wind Demons]]></category>
+		<category><![CDATA[End Times]]></category>
+		<category><![CDATA[Pazuzu]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013091</guid>
+
+					<description><![CDATA[Make your peace, for dark times are coming]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/pazuzu-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/pazuzu-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/pazuzu-1280x720.jpg" type="image/jpeg" length="306893" />
+	</item>
+		<item>
+		<title>Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game&#8217;s Ranked Mode</title>
+		<link>https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066</link>
+					<comments>https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066#respond</comments>
+		
+		<dc:creator><![CDATA[Amelia Zollner]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 23:30:52 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Deadlock]]></category>
+		<category><![CDATA[Valve]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013066</guid>
+
+					<description><![CDATA[Merry asbestos-induced Christmas to everybody (except ranked players)]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/the-broker-1280x720.jpg" type="image/jpeg" length="399879" />
+	</item>
+		<item>
+		<title>Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite</title>
+		<link>https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050</link>
+					<comments>https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 22:30:16 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Epic Games]]></category>
+		<category><![CDATA[Fornite]]></category>
+		<category><![CDATA[Skydive]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013050</guid>
+
+					<description><![CDATA[A new OpenAI tool is testing the limits of what AI game companies will tolerate]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/terminator-a.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/terminator-a.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/terminator-a.jpg" type="image/jpeg" length="189373" />
+	</item>
+		<item>
+		<title>Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video</title>
+		<link>https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035</link>
+					<comments>https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 21:50:23 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[IRL]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Grand Theft Auto 6]]></category>
+		<category><![CDATA[GTA 6]]></category>
+		<category><![CDATA[Lucia]]></category>
+		<category><![CDATA[Manni Perez]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013035</guid>
+
+					<description><![CDATA[Turns out the real Lucia is just as cool and awesome as the one you hung out with in Vice City]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/gta-6-lucia-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/gta-6-lucia-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/gta-6-lucia-1280x720.jpg" type="image/jpeg" length="60345" />
+	</item>
+		<item>
+		<title>Love And Deepspace Studio Bans The Word ‘Valko,’ Fuels Dumpster Fire</title>
+		<link>https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020</link>
+					<comments>https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020#respond</comments>
+		
+		<dc:creator><![CDATA[Ash Parrish]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 21:45:54 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Love and Deepspace]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001013020</guid>
+
+					<description><![CDATA[Ahead of the game's third anniversary, Infold Games shared new announcements before tossing a grenade at the fan communities]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/lads-chibis-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/lads-chibis-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/lads-chibis-1280x720.jpg" type="image/jpeg" length="443777" />
+	</item>
+		<item>
+		<title>Valve Forced To Take Beloved Indie Roguelike&#8217;s Steam Workshop Offline After It&#8217;s Flooded With AI-Generated Malware Mods</title>
+		<link>https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992</link>
+					<comments>https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992#respond</comments>
+		
+		<dc:creator><![CDATA[Amelia Zollner]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 20:52:07 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Ai slop]]></category>
+		<category><![CDATA[Brotato]]></category>
+		<category><![CDATA[Steam]]></category>
+		<category><![CDATA[Valve]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012992</guid>
+
+					<description><![CDATA[Steam's slop problem, which now apparently includes malware, is only getting worse]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/rbotato.jpg" medium="image" type="image/jpeg" width="1024" height="570" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/rbotato.jpg" width="1024" height="570" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/rbotato.jpg" type="image/jpeg" length="273277" />
+	</item>
+		<item>
+		<title>World Of Warcraft Just Had An Amazing Year And A Terrible One</title>
+		<link>https://kotaku.com/the-state-of-world-of-warcraft-in-2026-2001012353</link>
+					<comments>https://kotaku.com/the-state-of-world-of-warcraft-in-2026-2001012353#respond</comments>
+		
+		<dc:creator><![CDATA[Rebekah Valentine]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 20:00:09 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Blizzard]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[World of Warcraft]]></category>
+		<category><![CDATA[World of Warcraft: Forever]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012353</guid>
+
+					<description><![CDATA[Light and dark]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/WOW-year-in-review-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/WOW-year-in-review-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/WOW-year-in-review-1280x720.jpg" type="image/jpeg" length="267174" />
+	</item>
+		<item>
+		<title>Avengers: Doomsday Director Says Relax, The Movie Is Meant For 10-Year-Olds, Pisses Everyone Off Even More</title>
+		<link>https://kotaku.com/avengers-doomsday-director-says-relax-the-movie-is-meant-for-10-year-olds-pisses-everyone-off-even-more-2001012991</link>
+					<comments>https://kotaku.com/avengers-doomsday-director-says-relax-the-movie-is-meant-for-10-year-olds-pisses-everyone-off-even-more-2001012991#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 18:41:00 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[Avengers: Doomsday]]></category>
+		<category><![CDATA[Joe Russo]]></category>
+		<category><![CDATA[MCU]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012991</guid>
+
+					<description><![CDATA[Why so serious?]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/thor-avengers-doomsday-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/thor-avengers-doomsday-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/thor-avengers-doomsday-1280x720.jpg" type="image/jpeg" length="75509" />
+	</item>
+		<item>
+		<title>The Best Horror Games Of 2026</title>
+		<link>https://kotaku.com/the-best-horror-games-of-2026-2001011778</link>
+					<comments>https://kotaku.com/the-best-horror-games-of-2026-2001011778#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Kotzer]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 18:00:09 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Clive Barker's Hellraiser: Revival]]></category>
+		<category><![CDATA[Horror]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[Resident Evil Requiem]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001011778</guid>
+
+					<description><![CDATA[From indie Metroidvanias and innovative FMV horror throwbacks to big-budget blockbusters, this year delivered a fantastic variety of unforgettable frights]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Best-Horror-Games-2026-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Best-Horror-Games-2026-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Best-Horror-Games-2026-1280x720.jpg" type="image/jpeg" length="346993" />
+	</item>
+		<item>
+		<title>The Zelda Movie Trailer Might Have Just Teased One Of The Series’ Coolest Mechanics</title>
+		<link>https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963</link>
+					<comments>https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963#respond</comments>
+		
+		<dc:creator><![CDATA[Rebekah Valentine]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 16:30:26 +0000</pubDate>
+				<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[Games]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[The Legend of Zelda]]></category>
+		<category><![CDATA[The Legend of Zelda: Breath of the Wild]]></category>
+		<category><![CDATA[The Legend of Zelda: Ocarina Of Time]]></category>
+		<category><![CDATA[The Legend of Zelda: Tears of the Kingdom]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012963</guid>
+
+					<description><![CDATA[Links between worlds]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/link-live-action-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/link-live-action-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/link-live-action-1280x720.jpg" type="image/jpeg" length="138918" />
+	</item>
+		<item>
+		<title>Here’s The Status Of 50+ MCU Characters After Avengers Doomsday</title>
+		<link>https://kotaku.com/heres-the-status-of-50-mcu-characters-after-avengers-doomsday-2001012381</link>
+					<comments>https://kotaku.com/heres-the-status-of-50-mcu-characters-after-avengers-doomsday-2001012381#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 16:00:51 +0000</pubDate>
+				<category><![CDATA[Entertainment]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Superhero]]></category>
+		<category><![CDATA[Tips & Guides]]></category>
+		<category><![CDATA[Avengers: Doomsday]]></category>
+		<category><![CDATA[Doomsday]]></category>
+		<category><![CDATA[Marvel]]></category>
+		<category><![CDATA[MCU]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012381</guid>
+
+					<description><![CDATA[Here's a list of who's alive, dead, missing, and just forgotten as of the events of <i>Doomsday</i>]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/doomsday-poseter-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/doomsday-poseter-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/doomsday-poseter-1280x720.jpg" type="image/jpeg" length="212884" />
+	</item>
+		<item>
+		<title>29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack</title>
+		<link>https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935</link>
+					<comments>https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 15:30:08 +0000</pubDate>
+				<category><![CDATA[Retro]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[ROMs]]></category>
+		<category><![CDATA[Vibe Coded]]></category>
+		<category><![CDATA[Vimm's Lair]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012935</guid>
+
+					<description><![CDATA[Vimm's Lair is telling users to reinstall Windows and change their passwords]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Vimms-lair.jpg" medium="image" type="image/jpeg" width="1084" height="555" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Vimms-lair.jpg" width="1084" height="555" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Vimms-lair.jpg" type="image/jpeg" length="92138" />
+	</item>
+		<item>
+		<title>AI Is Ruining Fanfiction And Pangram Is Ruining It Right Back</title>
+		<link>https://kotaku.com/ai-is-ruining-fanfiction-and-pangram-is-ruining-it-right-back-2001012311</link>
+					<comments>https://kotaku.com/ai-is-ruining-fanfiction-and-pangram-is-ruining-it-right-back-2001012311#respond</comments>
+		
+		<dc:creator><![CDATA[Ash Parrish]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 15:09:27 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[archive of our own]]></category>
+		<category><![CDATA[fanfiction]]></category>
+		<category><![CDATA[pangram]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012311</guid>
+
+					<description><![CDATA[The AI detection software has opened up a new vector for harassment while there are doubts that it's as accurate as its creators claim]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/10/ao3broken-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/10/ao3broken-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/10/ao3broken-1280x720.jpg" type="image/jpeg" length="298454" />
+	</item>
+		<item>
+		<title>2026 Was An Abysmal Year For Cozy Gaming</title>
+		<link>https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324</link>
+					<comments>https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324#respond</comments>
+		
+		<dc:creator><![CDATA[Amelia Zollner]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 14:37:56 +0000</pubDate>
+				<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Heartopia]]></category>
+		<category><![CDATA[Librarian: Tidy Up the Arcane Library]]></category>
+		<category><![CDATA[Loftia]]></category>
+		<category><![CDATA[Palia]]></category>
+		<category><![CDATA[Petit Planet]]></category>
+		<category><![CDATA[Spirit Crossing]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012324</guid>
+
+					<description><![CDATA[Mo worries]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/cozy-fix-2026-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/cozy-fix-2026-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/cozy-fix-2026-1280x720.jpg" type="image/jpeg" length="150438" />
+	</item>
+		<item>
+		<title>Hey Kotaku Readers, Tell Us Your Game Of The Year!</title>
+		<link>https://kotaku.com/hey-kotaku-readers-tell-us-your-game-of-the-year-2001012359</link>
+					<comments>https://kotaku.com/hey-kotaku-readers-tell-us-your-game-of-the-year-2001012359#respond</comments>
+		
+		<dc:creator><![CDATA[Rebekah Valentine]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 13:30:51 +0000</pubDate>
+				<category><![CDATA[Community]]></category>
+		<category><![CDATA[Games]]></category>
+		<category><![CDATA[2026]]></category>
+		<category><![CDATA[GOTY]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001012359</guid>
+
+					<description><![CDATA[What games did <i>Kotaku</i> readers love in 2026? We want to know!]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/readers-choice-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/readers-choice-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/readers-choice-1280x720.jpg" type="image/jpeg" length="301518" />
+	</item>
+	</channel>
+</rss>

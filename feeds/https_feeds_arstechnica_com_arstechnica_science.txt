@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:media="http://search.yahoo.com/mrss/" >
+    <channel>
+        <title>Science - Ars Technica</title>
+        <atom:link href="https://arstechnica.com/science/feed/" rel="self" type="application/rss+xml" />
+        <link>https://arstechnica.com</link>
+        <description>Serving the Technologist since 1998. News, reviews, and analysis.</description>
+        <lastBuildDate>Thu, 24 Dec 2026 18:44:38 +0000</lastBuildDate>
+        <language>en-US</language>
+        <sy:updatePeriod>
+            hourly        </sy:updatePeriod>
+        <sy:updateFrequency>
+            1        </sy:updateFrequency>
+        
+<image>
+	<url>https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png</url>
+	<title>Science - Ars Technica</title>
+	<link>https://arstechnica.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+            <item>
+                <title>Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs</title>
+                <link>https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Thu, 24 Dec 2026 18:44:38 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[animals]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[disney plus]]></category>
+		<category><![CDATA[documentaries]]></category>
+		<category><![CDATA[Hulu]]></category>
+		<category><![CDATA[National Geographic]]></category>
+		<category><![CDATA[science documentaries]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/</guid>
+
+                                    <description>
+                        <![CDATA[Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's <em>Underdogs</em>]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<div class="ars-video ars-video--horizontal"><div><div class="relative" allow="fullscreen" loading="lazy" src="https://www.youtube.com/embed/AiCSR-BFpL4?start=0&amp;wmode=transparent"></div></div></div>
+<p>One of the best animal documentaries last year was National Geographic's <a href="https://arstechnica.com/science/2025/06/delightfully-irreverent-underdogs-isnt-your-parents-nature-docuseries/"><em>Underdogs</em></a>. Narrated with hilarious irreverence by Ryan Reynolds—the anti-Richard Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory courtship rituals.” It was like <a href="https://arstechnica.com/gaming/2021/08/review-james-gunns-the-suicide-squad-is-like-the-boys-on-steroids/"><em>The Suicide Squad</em></a> or <a href="https://arstechnica.com/culture/2025/05/review-thunderbolts-is-a-refreshing-return-to-peak-marvel-form/"><em>Thunderbolts*</em></a>, except these creatures actually exist.</p>
+<p>Reynolds has teamed up again with National Geographic for a fun new docuseries, <em>Animal Oddballs.</em> It's not exactly a sequel to <em>Underdogs</em>, and it's shorter, with just three episodes. But it captures the same free spirit, striking the perfect balance between scientific revelation and accurate natural history, all delivered with Reynolds' trademark edgy comic tone. It's perfect fare for combatting that post-holiday malaise. "Of all the miracles we witnessed making <em>Animal Oddballs</em>, watching our whole family agree on what to watch might be the most impressive," Reynolds said in a statement. "It's literally the only time anyone listens to me."</p>
+<p>As before, the episodes organize the various oddball creatures according to themes: "Daringly Different," "Terrible Kids," and "Scrappy Eaters." The film crew spent over 700 days, across five continents, capturing the behavior of these very unusual creatures, employing underwater drones, motion-controlled robotics, and custom-built macro camera systems to do so.</p><p><a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>14</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-500x500-1797969494.jpg" width="500" height="500" />
+<media:credit>National Geographic/Jeff Hester</media:credit><media:text>An adult Mola mola swims off the coast of California</media:text></media:content>
+            </item>
+                    <item>
+                <title>A spacecraft looked back at Earth to see how to spot oceans on exoplanets</title>
+                <link>https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jacek Krywko]]>
+                </dc:creator>
+                <pubDate>Thu, 24 Dec 2026 15:00:23 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[astronomy]]></category>
+		<category><![CDATA[exoplanets]]></category>
+		<category><![CDATA[planetary science]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/</guid>
+
+                                    <description>
+                        <![CDATA[Watching Earth from spacecraft to understand what living planets look like.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away. In the image, our planet takes up less than a pixel—what Carl Sagan would later call the Pale Blue Dot.</p>
+<p>Today, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s. It is meant to image Earth-like planets around nearby stars, so astronomers need to start to understand what a living, watery world looks like when all they can see is a single point of light.</p>
+<p>In a recent Nature study, a team led by Amy Simon, a planetary scientist at NASA's Goddard Space Flight Center, used the OSIRIS-APEX spacecraft to watch Earth when it appeared as a distant, partly lit crescent. Their spectra show sunlight glinting off Earth's oceans, a signature that could one day reveal liquid water on a planet light years away.</p><p><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>23</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg" type="image/jpeg" medium="image">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg" width="500" height="500" />
+<media:credit>NASA</media:credit><media:text>Arrow indicates where you're readingg this.</media:text></media:content>
+            </item>
+                    <item>
+                <title>One of the most intricate planetary missions ever stung by its own complexity</title>
+                <link>https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/</link>
+                                    <comments>https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Stephen Clark]]>
+                </dc:creator>
+                <pubDate>Wed, 23 Dec 2026 19:00:10 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Space]]></category>
+		<category><![CDATA[bepicolombo]]></category>
+		<category><![CDATA[european space agency]]></category>
+		<category><![CDATA[Mercury]]></category>
+		<category><![CDATA[planetary science]]></category>
+		<category><![CDATA[solar system]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/</guid>
+
+                                    <description>
+                        <![CDATA[BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The European Space Agency says its BepiColombo spacecraft failed to jettison a sunshield after arriving in orbit around Mercury last month, a snag that could curtail a subset of the $2 billion mission's planned science operations.</p>
+<p>Engineers are studying the problem, but they may not have any solid answers for at least several weeks. BepiColombo and Mercury are entering a period of solar conjunction, when the planet passes behind the Sun from the perspective of Earth. The proximity of Mercury and the Sun in the same slice of the sky will interrupt radio communications with the spacecraft.</p>
+<p>The BepiColombo mission consists of two science orbiters, one from Europe and one from Japan, that began their voyage from Earth to Mercury with a launch in October 2018. For most of the journey, the two science orbiters were stacked with a propulsion module that used high-efficiency ion engines to maintain its course toward Mercury. BepiColombo let go of the propulsion module in September, the first step in a <a href="https://arstechnica.com/space/2026/09/after-8-years-europes-bepicolombo-mission-is-on-final-approach-to-mercury/">choreographed controlled disassembly</a> of the stack after eight years in the harsh environment of space.</p><p><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/">Read full article</a></p>
+<p><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>50</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-500x500.jpg" width="500" height="500" />
+<media:credit>ESA/Manuel Pedoussaut</media:credit><media:text>Technicians at the Guiana Space Center in Kourou, French Guiana, lower the BepiColombo sunshield onto the spacecraft stack before launch in October 2018.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Hundreds of papers include randomly generated data</title>
+                <link>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Matt von Hippel]]>
+                </dc:creator>
+                <pubDate>Wed, 23 Dec 2026 17:50:51 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Computer science]]></category>
+		<category><![CDATA[random numbers]]></category>
+		<category><![CDATA[research fraud]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</guid>
+
+                                    <description>
+                        <![CDATA[Only a subset of cases present the random data as genuine, though.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The polymath and computer pioneer John von Neumann once wrote, “Anyone who considers arithmetical methods of producing random digits is, of course, in the state of sin.” That’s because random numbers produced by a computer aren’t really random. They’re generated through a procedure based on a seed, and a list of random numbers generated from the same seed will always be the same. That doesn’t usually matter; numbers generated from a long, obscure seed are pretty hard to guess. But if your seed is, say, "42," the sin becomes more obvious.</p>
+<p>Recently, two science sleuths have been scouring the web to uncover scientific articles guilty of this particular sin as part of a broader “metascience” project aiming to better audit the scientific literature. They’ve found hundreds of papers that claim to present data from real experiments done in the real world, but where the data appears to actually have been randomly generated with a simple seed, like "42," "0," or "123."</p>
+<p>A few of the findings are causing a stir. They’ve driven a Nobel-winning scientist to spend a weekend re-analyzing data and cast additional shade on an economist who was already facing pressure for deceptive work. Others are due to simple mix-ups that authors were happy to fix and don’t change the papers’ conclusions.</p><p><a href="https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>73</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-500x500.jpg" width="500" height="500" />
+<media:credit>Oliver Helbig</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit</title>
+                <link>https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Wyatt Myskow and Liza Gross]]>
+                </dc:creator>
+                <pubDate>Wed, 23 Dec 2026 12:00:55 +0000</pubDate>
+                		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Bipartisan American Affordability and Jobs Act]]></category>
+		<category><![CDATA[burial ground desecration]]></category>
+		<category><![CDATA[department of justice]]></category>
+		<category><![CDATA[Lummi Indian Tribe]]></category>
+		<category><![CDATA[National Environmental Policy Act]]></category>
+		<category><![CDATA[National Historic Preservation Act]]></category>
+		<category><![CDATA[whidbey telecom]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/</guid>
+
+                                    <description>
+                        <![CDATA[Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The Department of Justice last week invoked the recently passed Bipartisan American Affordability and Jobs Act and its changes to the permitting process to defend the federal government in a lawsuit from the Lummi Nation over the desecration of ancestral burial grounds at Point Roberts, Washington.</p>
+<p>It’s the first example of the federal government citing the law to defend itself in litigation over harm to sacred Indigenous sites—something tribes warned Congress would happen if the bill was passed. The subject was one of the biggest fights during the legislative process leading up to the bill’s passage.</p>
+<p>“The United States made promises to the Lummi Nation by treaty, and those promises do not end when they become inconvenient,” Lummi Nation Chairman Anthony Hillaire said in a statement. “Our ancestors at ChelhTenem [Point Roberts in the Coast Salish language] are our relatives, and they deserve the same dignity any family would want for its loved ones. We have made concession after concession for other people’s progress. Our ancestors will never be one of them.”</p><p><a href="https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>54</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-500x500.jpg" width="500" height="500" />
+<media:credit>Section 106 Coalition</media:credit><media:text>Daniel Leivas, chairman of the Chemehuevi Indian Tribe in California, joined Native Americans from across the United States who came to the the U.S. Capitol in November to join in a protest against the Bipartisan American Affordability and Jobs Act for its rollbacks and narrowing of the scope of Section 106 of the National Historic Preservation Act, which required the federal government to identify how projects it carries out, funds, permits or approves affect historic and culturally significant places and listen to tribal nations and affected communities to avoid or reduce harm before making a final decision.</media:text></media:content>
+            </item>
+                    <item>
+                <title>We may have spotted a cluster of the Universe&#039;s first stars</title>
+                <link>https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Mon, 21 Dec 2026 16:54:31 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[astronomy]]></category>
+		<category><![CDATA[astrophysics]]></category>
+		<category><![CDATA[cosmology]]></category>
+		<category><![CDATA[first stars]]></category>
+		<category><![CDATA[james webb telescope]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/</guid>
+
+                                    <description>
+                        <![CDATA[The earliest stars were built with little beyond hydrogen and helium.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The Universe began as a mixture of hydrogen and helium, with a tiny bit of lithium and almost none of the heavier elements. This made the formation of the first stars difficult. We have plenty of theoretical models about how these stars formed and what they looked like, but very little data to compare them with. Now, though, researchers are saying they may have found a cloud of gas illuminated by the light of the very first stars.</p>
+<p>New data from the Webb telescope indicates that the gas, located in the distant Universe, contains copious amounts of hydrogen and helium, but no heavier elements. And the photons it emits indicate it's being lit by intense UV radiation—radiation the first stars likely produced in abundance.</p>
+<h2>The first stars</h2>
+<p>It might seem counterintuitive, but you need to get rid of a lot of energy to make a star. The gravitational collapse of a cloud of gas imparts a lot of energy into the gas's atoms, which will push against the gravitational pull that is acting to draw it all into a single body. To get the gas to actually condense into a star, you have to get rid of some of that energy.</p><p><a href="https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>54</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-500x500-1797870479.jpeg" width="500" height="500" />
+<media:credit>NASA, ESA, CSA, STScI, JADES Collaboration</media:credit><media:text>The small blur of light from Hebe lies near a distant galaxy, and has a foreground object nearby.</media:text></media:content>
+            </item>
+                    <item>
+                <title>What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</title>
+                <link>https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Shuang-Ye Wu, The Conversation]]>
+                </dc:creator>
+                <pubDate>Sun, 20 Dec 2026 12:05:36 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[climate adaptation]]></category>
+		<category><![CDATA[climate change]]></category>
+		<category><![CDATA[climate disasters]]></category>
+		<category><![CDATA[El Niño]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/</guid>
+
+                                    <description>
+                        <![CDATA[Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world.</p>
+<p>For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than <a href="https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels">2° Celsius</a> (3.6° Fahrenheit) warmer than in the preindustrial era.</p>
+<p>Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life.</p><p><a href="https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>52</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-500x500.jpg" width="500" height="500" />
+<media:credit>Mario Tama/Getty Images</media:credit><media:text>Warming oceans expand, raising sea level and making storms all the more dangerous, as California saw in 2026.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Chemists turn carbon dioxide from the air into recyclable plastic</title>
+                <link>https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jacek Krywko]]>
+                </dc:creator>
+                <pubDate>Fri, 18 Dec 2026 23:23:02 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[carbon capture]]></category>
+		<category><![CDATA[chemistry]]></category>
+		<category><![CDATA[green]]></category>
+		<category><![CDATA[green chemistry]]></category>
+		<category><![CDATA[materials science]]></category>
+		<category><![CDATA[plastics]]></category>
+		<category><![CDATA[polymers]]></category>
+		<category><![CDATA[recyclable plastics]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/</guid>
+
+                                    <description>
+                        <![CDATA[During recycling, the carbon dioxide gets captured into a mineral.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Manufacturing and disposing of plastics pump carbon dioxide into the atmosphere. The idea of running this process backward and making plastics using CO<sub>2</sub> itself as a raw material originated in 1969, when Japanese chemist Shohei Inoue combined CO<sub>2</sub> with other molecules to produce polycarbonates. But more than half a century later, CO<sub>2</sub> remains a niche ingredient in plastics.</p>
+<p>One of Inoue’s former doctoral students may have found a way to change that. A new Science study led by Takuzo Aida, a chemist at the RIKEN Center for Emergent Matter Science and the University of Tokyo, has found a reaction that forms plastics within seconds at room temperature. It needs no catalyst, heat, or pressure, and can pull CO<sub>2</sub> straight out of ordinary air. When the plastic is no longer needed, a simple bath turns the trapped CO<sub>2</sub> into limestone.</p>
+<h2>Salt bridges</h2>
+<p>Conventional plastics are polymers, long chains of small molecular units joined by strong covalent bonds that only break down slowly. Aida's group has spent years developing what chemists call supramolecular plastics, where the units are instead held together by weaker, reversible links called salt bridges. “A salt bridge is an electrostatic interaction between negatively charged and positively charged molecules, and it also incorporates hydrogen bonding,” said the study’s co-author Kiyoshi Morishita of the University of Tokyo. Because these links can be undone, the plastic can be taken apart and its ingredients recovered.</p><p><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>76</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg" type="image/jpeg" medium="image" width="1100" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-500x500.jpg" width="500" height="500" />
+<media:credit>Wikimedia Commons</media:credit><media:text>Guanidine, one of the chemicals used, has three nitrogens that can produce cross-linked polymer chains.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Foxfire is the key to this wooden necklace&#039;s green glow</title>
+                <link>https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Fri, 18 Dec 2026 19:40:03 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[bioengineering]]></category>
+		<category><![CDATA[bioluminescence]]></category>
+		<category><![CDATA[materials science]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/</guid>
+
+                                    <description>
+                        <![CDATA[Fungi feed on decaying wood and generate chemical reactions that emit a green glow.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<figure class="video ars-wp-video ars-wp-video--horizontal">
+  <div class="" style="">
+    <div class="wrapper ars-wp-video-wrapper relative" style="aspect-ratio: 1.4981481481481;">
+      <video class="wp-video-shortcode absolute w-full h-full object-contain left-0 top-0" id="video-2186740-2" width="3236" height="2160" preload="metadata" controls="controls"><source type="video/mp4" src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wood-necklace-glowing-CREDIT-Francis-Schwarze.mp4?_=2"></source></video>
+    </div>
+
+    <figcaption>
+      <span class="icon caption-arrow icon-drop-indicator"></span>
+          </figcaption>
+  </div>
+</figure>
+
+<p>Aristotle recorded the earliest known observation of the foxfire phenomenon—the bioluminescent glow produced by certain species of fungi glomming onto decaying wood—around 382 BCE, referring to a light that was cold to the touch. Swiss scientists have developed a special biohybrid glowing wood that exploits the foxfire effect, even fashioning a simple necklace out of the wood, according to a <a href="https://www.cell.com/matter-light/fulltext/S3117-5848(26)00169-9">new paper</a> published in the journal Matter &amp; Light.</p>
+<p>This latest work builds upon <a href="https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/advs.202403215">a 2024 study</a> that incubated balsa wood with the white-rot fungus <em>Desarmillaria tabescens</em> to produce bioluminescence. For the new work, the authors selected four wood species with different lignin composition, wood density, cellular architecture, and moisture retention: European ash, European beech, Norway maple, and Scots pine. They then infected blocks of each wood species with<em> D. tabescens</em>, which branched and proliferated deep inside the wood blocks.</p>
+<p>It took a few months for bioluminescence to emerge, with each type of wood reaching maximum brightness within three to four months. "If you see it live, it's very mystic," <a href="https://www.eurekalert.org/news-releases/1155141">said co-author Francis Schwarze</a> of the Empa Research Institute in Switzerland. "Under the right conditions, the glow can last years." But the same phenomenon giving rise to bioluminescence—fungi feasting on wood—comes with a cost: the wood blocks lost mass and became weaker over time due to the fungal feeding frenzy. Beechwood lost the most mass, while pine lost the least.</p><p><a href="https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>37</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-500x500.jpg" width="500" height="500" />
+<media:credit>Matter &amp; Light, Schwarze et al., 2026/CC BY-SA</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Anthropic wants to solve biology. It needs scientists’ help.</title>
+                <link>https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Emily Mullin, Wired.com]]>
+                </dc:creator>
+                <pubDate>Fri, 18 Dec 2026 17:00:22 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Anthropic Claude]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/</guid>
+
+                                    <description>
+                        <![CDATA[A new program offers up to $100 million to pursue biology conjectures generated by Claude.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Anthropic wants help from scientists. On Thursday, the <a href="https://www.wired.com/tag/anthropic/">AI giant</a> released an <a href="https://www.anthropic.com/conjectures" target="_blank" rel="nofollow noopener" data-offer-url="https://www.anthropic.com/conjectures" data-event-click='{"pattern":"ExternalLink"}' data-event-boundary="click" data-in-view='{"pattern":"ExternalLink"}' data-include-experiments="true">open catalog</a> of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so.</p>
+<p>It’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The <a href="https://www.wired.com/story/ai-solved-maths-most-famous-problem/">recent deluge</a> of <a href="https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/">AI-generated math claims</a> has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is <a href="https://www.wired.com/story/anthropic-says-it-discovered-a-crispr-like-system-now-what/">turning its attention to biology</a>, but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities.</p>
+<p>Unlike math, biology requires testing out ideas in the real world. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures.</p><p><a href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>75</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-500x500.jpg" width="500" height="500" />
+<media:credit>Photo illustration by Matteo Della Torre/NurPhoto via Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Edible &quot;battery noodles&quot; used to power implants</title>
+                <link>https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jacek Krywko]]>
+                </dc:creator>
+                <pubDate>Fri, 18 Dec 2026 17:00:17 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[batteries]]></category>
+		<category><![CDATA[iimplants]]></category>
+		<category><![CDATA[materials science]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/</guid>
+
+                                    <description>
+                        <![CDATA[A biodegradable battery noodle can link up with devices in the digestive tract.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Batteries take up most of the space in pacemakers and other electronic implants, and replacing or recharging them can be challenging. In a new study in Science, a team led by Huisheng Peng and Xuemei Sun, materials scientists at Fudan University in Shanghai, proposes a different way to power such devices: an edible battery noodle.</p>
+<p>Their “B-noodle,” as the team calls it in the paper, is a thin, flexible strand you swallow like a piece of spaghetti. Once swallowed, their battery noodle can travel to a device placed in the digestive tract, where it plugs in magnetically and powers it for about a day before breaking down and leaving the body. In rats, mice, and pigs, a single daily noodle powered devices that treated acid reflux, a sluggish stomach, and inflammatory bowel disease, and even paced the heart from inside the esophagus.</p>
+<h2>The energy problem</h2>
+<p>Batteries take up as much as 90 percent of an implant's volume. Inserting a device requires an incision up to six centimeters long, and when the battery runs down, it usually must be replaced surgically. The digestive tract offers a way to dispense with some of these battery-swapping surgeries.</p><p><a href="https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>56</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-500x500.jpg" width="500" height="500" />
+<media:credit>Tang Ming Tung</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Celebrate the holidays with this nanoscale Christmas tree</title>
+                <link>https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Thu, 17 Dec 2026 20:51:14 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[atomic force microscopy]]></category>
+		<category><![CDATA[atomic physics]]></category>
+		<category><![CDATA[materials science]]></category>
+		<category><![CDATA[nanoscience]]></category>
+		<category><![CDATA[Physics]]></category>
+		<category><![CDATA[scanning tunneling microscope]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/</guid>
+
+                                    <description>
+                        <![CDATA[The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<div class="ars-video ars-video--horizontal"><div><div class="relative" allow="fullscreen" loading="lazy" src="https://www.youtube.com/embed/kVbC7tO-3q8?start=0&amp;wmode=transparent"></div></div></div>
+<p>Physicists got into the holiday spirit by creating a Christmas tree out of a single molecule composed of 39 carbon atoms. They have dubbed their structure "Christmascene," and even put together a festive holiday video set to "Carol of the Bells," simulating the molecule's quantum states and assigning colors to replicate holiday lights.</p>
+<p>It all started a year ago, when Joao Henriques and Joaquín Fernández-Rossier—both researchers at the International Iberian Nanotechnology Laboratory in Portugal—designed a Christmas card inspired by nanographenes (fragments of graphene just a few nanometers in size), drawing rings of carbon atoms in the shape of a Christmas tree. The next step was to fabricate the actual molecule.</p>
+<p>Collaborators at TU Dresden, the Max Planck Institute of Microstructure Physics, and Empa synthesized a molecular precursor and deposited it onto a metallic nano-surface, then heated the structure in an ultra-high vacuum. This triggered the needed chemical reactions to form new chemical bonds to produce the final Christmas tree-shaped molecule.</p><p><a href="https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>54</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-500x500.jpg" width="500" height="500" />
+<media:credit>YouTube/Joao Henriques/Empa-TV</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Science Corp. is making a &quot;living&quot; brain implant</title>
+                <link>https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Emily Mullin, Wired.com]]>
+                </dc:creator>
+                <pubDate>Thu, 17 Dec 2026 13:00:01 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Parkinson's disease]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/</guid>
+
+                                    <description>
+                        <![CDATA[Company is working on device to treat Parkinson’s with living brain cells, electronic components.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p><span class="body lead-in-text">For people with</span> <a class="text link" href="https://www.wired.com/story/scientists-thought-parkinsons-was-in-our-genes-it-might-be-in-the-water/">Parkinson’s disease</a>, everyday movements like getting out of a chair or getting dressed can be difficult. Existing treatments help mask the disease’s motor symptoms, but they all have limitations.</p>
+<p class="paywall">Brain-computer interface company <a class="text link" href="https://www.wired.com/story/a-brain-computer-interface-company-is-getting-into-organ-preservation/">Science Corp.</a> wants to improve on current options. The Alameda, California-based startup is developing an unusual technique that combines living, engineered brain cells with an electronic implant to control the release of dopamine when and where it’s needed. The approach is known as a biohybrid neural interface, and it’s largely been in the domain of academia until now.</p>
+<p class="paywall">“There’s a biological component and a device component, and the two together are really greater than the sum of their parts,” says CEO Max Hodak, who was a cofounder of <a class="text link" href="https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/">Neuralink</a> along with Elon Musk and others in 2016. He left in 2021 to start Science, which has raised more than $900 million since its founding.</p><p><a href="https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>50</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-500x500.jpg" width="500" height="500" />
+<media:credit> fotograzia</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Neanderthals used ocher to work reindeer hides during the last Ice Age</title>
+                <link>https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Kiona N. Smith]]>
+                </dc:creator>
+                <pubDate>Tue, 15 Dec 2026 17:03:32 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[anthropology]]></category>
+		<category><![CDATA[Archaeology]]></category>
+		<category><![CDATA[bone tools]]></category>
+		<category><![CDATA[leatherworking]]></category>
+		<category><![CDATA[Neanderthals]]></category>
+		<category><![CDATA[ocher]]></category>
+		<category><![CDATA[paleoanthropology]]></category>
+		<category><![CDATA[paleolithic]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/</guid>
+
+                                    <description>
+                        <![CDATA[Neanderthal hunters wanted reindeer not just for meat, but for warm hides.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Traces of red ocher left behind on three 51,000-year-old leatherworking tools reveal that Neanderthals in what's now Germany used ocher to make hides last longer and keep out the Ice Age damp better—or maybe just to make them pretty.</p>
+<p>We know that Neanderthals used a motley assortment of bone tools for leatherworking, and we also know that they collected ocher (a reddish-hued mineral that’s mostly iron oxide and clay). They used the latter for various purposes, some of which we still haven't fully understood. But this is the first time archaeologists have found direct evidence that Neanderthals used the two things together, revealing new details about Neanderthal culture and craftsmanship.</p>
+<h2>Neanderthals basically invented Paleolithic Scotchgard</h2>
+<p>Archaeologists unearthed three leatherworking tools called lissoirs, or smoothers, from a sediment layer dating to at least 51,000 years old at the Salzgitter-Lebenstedt site in Germany. All three were made from horse ribs, and their distal (the end farthest from the breastbone) ends had been rounded and worn down by constant friction. Neanderthals at Salzgitter-Lebenstedt would have rubbed the inner side of wet reindeer hides with the ends of these tools, pressing down firmly enough to eventually wear the working edge of the bone down to a smooth polish.</p><p><a href="https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>19</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-500x500-1797348615.jpg" width="500" height="500" />
+<media:text>The figure shows part of the gently curved (broken) blank and the absence of traces of intentional shaping. Scale in centimeters (cm). </media:text></media:content>
+            </item>
+                    <item>
+                <title>Arctic saw record greening, worsening ocean acidification in 2026</title>
+                <link>https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Rick Thoman, Matthew L. Druckenmiller, Twila A. Moon, The Conversation]]>
+                </dc:creator>
+                <pubDate>Tue, 15 Dec 2026 15:33:28 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[global warming]]></category>
+		<category><![CDATA[ocean acidificaiton]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/</guid>
+
+                                    <description>
+                        <![CDATA[Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The pace of Earth’s warming has increased in recent years, and there’s no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in <a href="https://doi.org/10.1038/s41467-019-12357-5">more than a million years</a>.</p>
+<p>The Arctic, along with its ice, snow, and permafrost, is warming <a href="https://arcticreportcard.org/">about three times the global average</a>. And that has profound implications for people, wildlife, and the planet.</p>
+<p>In the <a href="https://arcticreportcard.org/">2026 Arctic Report Card</a>, an annual assessment that we edited, published on Dec. 8, 2026, scientists from around the world shine a spotlight on new and concerning transformations underway, from the expansion of ocean acidification to the greening of the tundra, along with rising temperatures and disappearing ice.</p><p><a href="https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>59</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-500x500.jpg" width="500" height="500" />
+<media:credit> HOSSEIN FATEMI / Contributor</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Monkeys solve the &quot;knapsack problem&quot; using approaches like algorithms</title>
+                <link>https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jacek Krywko]]>
+                </dc:creator>
+                <pubDate>Mon, 14 Dec 2026 17:10:12 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[algorithms]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[brains]]></category>
+		<category><![CDATA[neurobiology]]></category>
+		<category><![CDATA[neurons]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/</guid>
+
+                                    <description>
+                        <![CDATA[Evidence suggests they identify an upper bounds on the best possible result.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Tasks like packing a suitcase or balancing a budget boil down to picking the best combination of items within a fixed limit. Computer scientists call it the knapsack problem, and it's notoriously hard because the number of possible combinations explodes as you add options.</p>
+<p>“What do we want to do? Who do we want to hang out with? Where do we want to be in five years' time? These are instances that can be formalized as a knapsack task,” said William Stauffer, a neuroscientist at the University of Pittsburgh.</p>
+<p>But even though we have to deal with it again and again, we know very little about how the brain handles this puzzle. Now Stauffer and Tao Hong, a graduate student in his lab, have recorded individual neurons in monkeys' brains as they solve knapsack problems and found that the neurons seem to track the same quantity that computer algorithms rely on for similar tasks.</p><p><a href="https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>40</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988-500x500.jpg" width="500" height="500" />
+<media:credit>Captique Studio / 500px</media:credit></media:content>
+            </item>
+                    <item>
+                <title>&quot;Zombie Planets&quot; appear to harbor life, but that may be an illusion</title>
+                <link>https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Javier Carbajal]]>
+                </dc:creator>
+                <pubDate>Mon, 14 Dec 2026 15:38:29 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[exop;anets]]></category>
+		<category><![CDATA[extraterrestrial life]]></category>
+		<category><![CDATA[syndication]]></category>
+		<category><![CDATA[TRAPPIST-1]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/</guid>
+
+                                    <description>
+                        <![CDATA[New study casts doubt on how we read atmospheric gases to find extraterrestrial life.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Where do the clues that might point to <a href="https://www.wired.com/story/this-star-system-contains-five-potentially-habitable-planets/">signs of life</a> on other worlds come from? One regularly used technique is to search the <a href="https://www.wired.com/story/6000-planets-have-been-found-outside-the-solar-system/">atmospheres of exoplanets</a> for specific combinations of gases that, here on our planet, are associated with biological activity. But a new study from the University of California, Riverside, warns that even if these substances are detected together in the atmosphere of an exoplanet, this doesn’t necessarily imply the <a href="https://www.wired.com/story/the-search-for-alien-artifacts-is-coming-into-focus/">existence of life</a>.</p>
+<p>The study, published this week in <a href="https://iopscience.iop.org/article/10.3847/1538-4357/aeb937">The Astrophysical Journal</a>, shows that a star’s ultraviolet (UV) radiation can radically alter the atmospheric chemistry of the planets orbiting it, generating signals that can be mistaken for <a href="https://www.wired.com/story/scientists-observe-for-the-first-time-carbon-dioxide-on-other-planets-outside-the-solar-system/">biological indicators</a>.</p>
+<p>To investigate this phenomenon, the scientists chose to study the TRAPPIST-1 system, located about 40 light-years from Earth. This planetary system is a favorite among the astronomical community because several of its planets lie within the habitable zone—that is, at a distance from their star that could allow for the <a href="https://www.wired.com/story/ancient-fragment-from-mars-found-in-the-sahara-holds-secrets-about-the-planets-watery-past/">existence of liquid water</a> under certain conditions—making them prime candidates in the relentless search for <a href="https://www.wired.com/story/dont-expect-big-surprises-in-the-governments-alien-files/">signs of extraterrestrial life</a>.</p><p><a href="https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>39</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-1152x648.webp" type="image/webp" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-500x500.webp" width="500" height="500" />
+<media:credit>Photo-illustration: Education Images/Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>El Niños can trigger disease outbreaks. Can surveillance get ahead of it?</title>
+                <link>https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Amisha Kumar, Inside Climate News]]>
+                </dc:creator>
+                <pubDate>Sun, 13 Dec 2026 12:05:14 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[disease outbreak]]></category>
+		<category><![CDATA[El Niño]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/</guid>
+
+                                    <description>
+                        <![CDATA[As "Super El Niño” breaks records, an early-warning model can help detect disease.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p class="wp-block-paragraph">Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya. They were headed to the dambos—shallow depressions in grassy wetlands that become mosquito breeding grounds when flooded. It was a cool, cloudy day in January 2016, and they were flooded from the previous day’s rains.</p>
+<p class="wp-block-paragraph">Lying on a green patch, swarmed by a buzzing hum, they photographed an amber-brown mosquito, about half the width of an M&amp;M, that landed on Linthicum’s arm. Then, they found more in the bushes. These mosquitoes are primary vectors of Rift Valley Fever, a viral disease most common in sub-Saharan Africa. Farm livestock go to these dambos to drink water and get infected with the RVF virus, which can wipe out local livestock. Humans can get infected if they consume animal products from the infected animals or get bitten by the mosquitoes.</p>
+<p class="wp-block-paragraph">Despite swarms of RVF-carrying mosquitoes in 2016, there were no reported outbreaks in livestock or people, said Anyamba, a geospatial scientist at NASA. That’s because his analysis of El Niño and regional weather patterns, five months prior, predicted increased rainfall— conditions ideal for breeding mosquitoes and linked to more cases of RVF. Those findings were passed on as early warnings to Kenya’s ministries of public health and livestock, averting an outbreak through preventative, early vaccination.</p><p><a href="https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>25</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-500x500.jpg" width="500" height="500" />
+<media:credit>Jose Bogado / AFP via Getty Images</media:credit><media:text>This aerial view shows flooded streets and houses in the flood-affected Banado Sur neighborhood of Asuncion, on December 11, 2026, amid flooding caused by the rising Paraguay River linked to the El Nino weather phenomenon. </media:text></media:content>
+            </item>
+                    <item>
+                <title>Want to avoid mosquito bites? Skip the beer and sleep alone.</title>
+                <link>https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/</link>
+                                    <comments>https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Fri, 11 Dec 2026 16:25:10 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[disease vectors]]></category>
+		<category><![CDATA[entomology]]></category>
+		<category><![CDATA[mosquitoes]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/</guid>
+
+                                    <description>
+                        <![CDATA["If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen."]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<figure class="video ars-wp-video ars-wp-video--horizontal">
+  <div class="" style="">
+    <div class="wrapper ars-wp-video-wrapper relative" style="aspect-ratio: 1.7789473684211;">
+      <video class="wp-video-shortcode absolute w-full h-full object-contain left-0 top-0" id="video-2185114-3" width="2704" height="1520" preload="metadata" controls="controls"><source type="video/mp4" src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/LL123.mp4?_=3"></source>Credit: Lowlands Science/CC-BY 4.0</video>
+    </div>
+
+    <figcaption>
+      <span class="icon caption-arrow icon-drop-indicator"></span>
+      <div class="caption font-impact dusk:text-gray-300 mb-4 mt-2 inline-flex flex-row items-stretch gap-1 text-base leading-tight text-gray-400 dark:text-gray-300">
+    <div class="caption-icon bg-[left_top_5px] w-[10px] shrink-0"></div>
+    <div class="caption-content">
+      Credit: Lowlands Science/CC-BY 4.0
+
+          </div>
+  </div>
+    </figcaption>
+  </div>
+</figure>
+
+<p>It's common wisdom that mosquitoes seem to swarm around certain people more than others. If you are among the unlucky group who are irresistible to the tiny bloodsuckers, take heart: scientists are on the case, trying to identify what factors are most attractive to mosquitoes. According to a <a href="https://doi.org/10.1371/journal.pntd.0014875">new paper</a> published in the journal PLOS Neglected Tropical Diseases, those factors include beer-drinking, cannabis-use, sharing a bed, and skipping sunscreen. In other words, the harder you party, the more likely a mosquito is to bite you.</p>
+<p>"We investigated the age-old question of why mosquitoes prefer some people over others," said co-author Felix Hol, of Radboud University Medical Center in the Netherlands, of the rationale for their study. "It’s a very annoying fact of life, and we wanted to get a bit closer to the mechanistic basis of it."</p>
+<p>There has been prior research on this subject, particularly since mosquitoes can transmit dangerous pathogens like malaria and dengue fever. Scientists know that mosquitoes can detect the CO<sub>2</sub> humans exhale while breathing, and this triggers a complex sensory process that leads the insects to bite human hosts. Body heat could be a factor, along with a given person's distinct odor, which in turn depends on one's skin microbiome. There has also been research into whether mosquitoes prefer certain blood types, but there have been conflicting findings.</p><p><a href="https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/">Read full article</a></p>
+<p><a href="https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>95</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/mosquito1-1152x648-1796664032.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/mosquito1-500x500-1796664048.jpg" width="500" height="500" />
+<media:credit>Radboud university Medical Center/CC-BY 4.0</media:credit></media:content>
+            </item>
+                    <item>
+                <title>We may have spotted the first exomoons</title>
+                <link>https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Fri, 11 Dec 2026 16:08:58 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[astronomy]]></category>
+		<category><![CDATA[exomoon]]></category>
+		<category><![CDATA[exoplanet]]></category>
+		<category><![CDATA[moon]]></category>
+		<category><![CDATA[planet]]></category>
+		<category><![CDATA[transit method]]></category>
+		<category><![CDATA[Webb telescope]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/</guid>
+
+                                    <description>
+                        <![CDATA[We're not sure if the planet they're orbiting orbits a star.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Most of the planets in our Solar System have moons, and models of planet formation suggest that they should be common. But, having discovered thousands of exoplanets, we still don't have clear evidence of a single exomoon. That may have changed this week, as researchers released a paper suggesting there may be large exomoons orbiting a planet in a star-forming region of the Orion Nebula.</p>
+<p>Definitely keep that "may" in mind, because there is a whole lot of uncertainty about some aspects of the results. But it's an interesting potential find because it highlights that we might be able to spot some moons through the same means that we have identified exoplanets.</p>
+<h2>Spotting a moon</h2>
+<p>Exomoons can be spotted in a number of ways, but most of them require a lot of data. For example, many of the exoplanets we know about were detected because they transit between their host star and the Earth, dimming the star's light slightly. If there is a large enough moon orbiting that planet, then the light may dim a little bit more as both the planet and moon block some light—but only sometimes. At other times, the moon will be in front of or behind the planet from the perspective of the star, and so incapable of blocking any additional light.</p><p><a href="https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>25</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1000x648.jpeg" type="image/jpeg" medium="image" width="1000" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-500x500.jpeg" width="500" height="500" />
+<media:credit>NASA/JPL-Caltech</media:credit></media:content>
+            </item>
+            </channel>
+</rss>

@@ -1,0 +1,1564 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>CalMatters</title>
+	<atom:link href="https://calmatters.org/feed/" rel="self" type="application/rss+xml" />
+	<link>https://calmatters.org/</link>
+	<description>California, explained</description>
+	<lastBuildDate>Thu, 24 Dec 2026 18:02:19 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://calmatters.org/wp-content/uploads/2025/12/cropped-calmatters-favicon-32x32.png</url>
+	<title>CalMatters</title>
+	<link>https://calmatters.org/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">163013142</site>	<item>
+		<title>Kelp forests off San Diego coast perish in seas warmed by El Niño: &#8216;It’s as if you clear cut a rainforest&#8217;</title>
+		<link>https://calmatters.org/environment/2026/12/kelp-forest-san-diego-die-off/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Deborah Brennan]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Climate Change]]></category>
+		<category><![CDATA[Environment]]></category>
+		<category><![CDATA[San Diego]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519061</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An underwater view of dead and denuded stalked kelp plants bleaching turf algae on an ocean floor." decoding="async" fetchpriority="high" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Kelp forests have died off, along with sea urchins, seastars and abalone, in a “generational disaster” for marine life off the San Diego coast.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An underwater view of dead and denuded stalked kelp plants bleaching turf algae on an ocean floor." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">Kelp forests have died off, along with sea urchins, seastars and abalone, in a “generational disaster” for marine life off the San Diego coast.</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">A few months ago, thick kelp fronds flowed through the ocean off San Diego, forming a canopy over the ocean floor.</p>
+
+
+
+<p class="wp-block-paragraph">Now, broken sticks litter the bottom: the last remains of the giant kelp that perished in abnormally warm water this fall. Entire populations of sea urchins and sea stars were wiped out with them, in what one marine biologist calls a “generational disaster.”</p>
+
+
+
+<p class="wp-block-paragraph">“What used to be a lush kelp forest is basically not a forest anymore,” said Ed Parnell, a researcher with Scripps Institution of Oceanography, at UC San Diego. “It’s as if you clear cut a rainforest. It looks like a bomb went off in some areas.”</p>
+
+
+
+<p class="wp-block-paragraph">Giant kelp off of La Jolla and Point Loma make up the largest continuous kelp forest on the West Coast, spanning 7.3 square miles as of last spring. The species is one of the fastest growing algae, shooting up as much as two feet per day. Most top out between 50 to 80 feet, but the biggest specimens can reach lengths of 100 feet or more.</p>
+
+
+
+<p class="wp-block-paragraph">Despite their prodigious growth, giant kelp have languished for more than a decade amid climate change and warming ocean water.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=780%2C519&#038;ssl=1" alt="An underwater view dead stalked kelp plants and strawberry anemones on a reef 60 feet deep in the ocean." class="wp-image-519018" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="(max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Dead stalked kelp plants and strawberry anemones on a reef 60 feet deep off Point Loma in San Diego on Nov. 23, 2026. Photo by Ed Parnell, Scripps Institution of Oceanography</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">“With each El Niño, there has been less and less recovery,” Parnell said.</p>
+
+
+
+<p class="wp-block-paragraph">Kris Alberts, a recreational fisherman from Carlsbad, watched as kelp forests vanished this year.</p>
+
+
+
+<p class="wp-block-paragraph">“Off the coast of Point Loma the kelp is usually so thick that at low tide you can’t even drive through it, because it will get stuck all over your propeller,” he said.</p>
+
+
+
+<p class="wp-block-paragraph">Recently, he noticed the upper canopy had disappeared. “We didn’t see any on the surface, or on the sonar either. It was a complete die-off.”</p>
+
+
+
+<p class="wp-block-paragraph">This winter’s super El Niño has left seawater off of San Diego between 10 to 20 degrees higher than normal, as ocean temperatures have broken records almost daily since September, Parnell said.</p>
+
+
+
+<p class="wp-block-paragraph">That stresses the plants thermally, and also deprives them of nitrogen, which they need to grow. Kelp like water in the range of 54 to 59 degrees Fahrenheit. This year the ocean has remained stubbornly above 70 degrees Fahrenheit.</p>
+
+
+
+<p class="wp-block-paragraph">That quickly took its toll on kelp beds.</p>
+
+
+
+<p class="wp-block-paragraph">“The giant kelp started looking very stressed by August with the really warm temperatures,” Parnell said. “And by mid-September there was no longer any significant kelp canopy at the surface, just a few straggly fronds.”</p>
+
+
+
+<p class="wp-block-paragraph">Not only did the canopy disappear, but understory kelp also deteriorated, Parnell said: “I’ve never seen this kind of mortality.”</p>
+
+
+
+<p class="wp-block-paragraph">As the kelp withered away, marine animals that rely on it perished too. Sea urchins, a specialty fishery in California, have vanished.</p>
+
+
+
+<p class="wp-block-paragraph">On a recent dive, Parnell said, “I did not see one urchin. There’s no sea urchins left, no sea stars and no sea cucumbers.”</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=780%2C519&#038;ssl=1" alt="" class="wp-image-519017" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="(max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">A dead purple sea urchin on the ocean floor of Point Loma in San Diego on Nov. 23, 2026. Photo by Ed Parnell, Scripps Institution of Oceanography</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">San Diego urchin diver Luke Halmay said that by August the water was so hot he was sweating in his wetsuit. His diving watch recorded temperatures above 75 degrees Fahrenheit at the bottom: warmer than the surface. Within weeks, the kelp forest crashed, along with its inhabitants.</p>
+
+
+
+<p class="wp-block-paragraph">“I have a picture from August and it looks like Birch Aquarium, lively and lush,” he said. “In two weeks it was all gone.”</p>
+
+
+
+<p class="wp-block-paragraph">By October, he said, “I would see sea urchins with scars and their spines falling off.”</p>
+
+
+
+<p class="wp-block-paragraph">Other commercial urchin divers in San Diego have quit diving and are hustling to find other species, Halmay said. He plans to look for urchins at San Nicolas Island off of Ventura, despite the long ride and high gas prices. And he hopes some reappear after El Niño recedes.</p>
+
+
+
+<p class="wp-block-paragraph">“My hope is they traveled super deep and are just waiting it out.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Red sea urchins, prized in sushi markets, are gone, along with the smaller purple variety, Parnell said. These are slow-growing animals that can live up to 50 years in Southern California, and even longer in colder waters, according to <a href="https://www.aquariumofpacific.org/onlinelearningcenter/species/red_sea_urchin">Aquarium of the Pacific</a>. And they can take up to 10 years to reach harvestable size, Parnell said.</p>
+
+
+
+<p class="wp-block-paragraph">“We’re talking about a fishery that’s going to be nonexistent for the next decade, or if not longer,” he said. “The speed of this disaster is unprecedented for California, and especially for San Diego.”</p>
+
+
+
+<p class="wp-block-paragraph">Sea stars have died off too, leaving the offshore ecosystem without important predators. And abalone, another popular commercial fishery, “has already taken a hit,” Parnell said. Meanwhile the collapse of kelp forests ripples out to other parts of the marine community.</p>
+
+
+
+<p class="wp-block-paragraph">Giant kelp produces food for animals in deep marine canyons, while fish nibble on smaller organisms that attach to its strands. Kelp fronds that wash ashore shelter worms and crustaceans, which feed migratory birds.</p>
+
+
+
+<p class="wp-block-paragraph">The excess heat trapped in the ocean won’t dissipate anytime soon, so the ecological instability it has generated is going to persist. The best scientists can do is track the decline, and try to foster kelp growth in protected areas, such as the South La Jolla State Marine Reserve. Other researchers at Scripps are looking at heat-tolerant kelp varieties, and studying ways to cultivate kelp to speed its recovery.</p>
+
+
+
+<p class="wp-block-paragraph">“We&#8217;re not just tracking what&#8217;s happening in the water, but we&#8217;re also collecting kelp and bringing them into the lab, and we&#8217;re assessing their temperature sensitivity,” Scripps marine ecologist Jennifer Smith wrote.</p>
+
+
+
+<p class="wp-block-paragraph">Although giant kelp can grow back in a year, persistent warm water could suppress that. And other marine species that co-exist with it won’t recover as fast, Parnell said.</p>
+
+
+
+<p class="wp-block-paragraph">“We’re lost major pieces of the ecosystem with this El Niño,” he said. “We’ve taken major players out of the play.”</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519061</post-id><dc:modified>Thu, 24 Dec 2026 10:02:19 -0800</dc:modified>	</item>
+		<item>
+		<title>There&#8217;s too much at stake in California for Newsom to spurn Trump&#8217;s education tax credit</title>
+		<link>https://calmatters.org/commentary/2026/12/newsom-trump-education-tax-credit/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Arne Duncan]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Education]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[education]]></category>
+		<category><![CDATA[Gavin Newsom]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519069</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Young children work with various school supplies inside a classroom as an instructor stand nearby. The classroom is decorated with biology posters, shelves of books and two kites." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>If Democratic-led states sit it out, they risk concentrating the program's benefits in other states, while public school students back home lose access to additional federal tax dollars.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Young children work with various school supplies inside a classroom as an instructor stand nearby. The classroom is decorated with biology posters, shelves of books and two kites." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/040226_Orick-School_AH_CM_15.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<div class="wp-block-group cm-author-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+<p class="cm-detail-03 wp-block-paragraph">Guest Commentary written by</p>
+
+
+
+<div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img data-recalc-dims="1" loading="lazy" decoding="async" width="380" height="380" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Arne-Duncan.jpg?resize=380%2C380&#038;ssl=1" alt="Arne Duncan" class="wp-image-519088 size-full" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Arne-Duncan.jpg?w=380&amp;ssl=1 380w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Arne-Duncan.jpg?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Arne-Duncan.jpg?resize=60%2C60&amp;ssl=1 60w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Arne-Duncan.jpg?resize=200%2C200&amp;ssl=1 200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Arne-Duncan.jpg?w=370&amp;ssl=1 370w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Arne-Duncan.jpg?w=400&amp;ssl=1 400w" sizes="auto, (max-width: 380px) 100vw, 380px" /></figure><div class="wp-block-media-text__content">
+<h3 id="h-name" class="wp-block-heading">Arne Duncan</h3>
+
+
+
+<p class="wp-block-paragraph">Arne Duncan served as education secretary under President Obama. Prior to that, he worked in and around Chicago Public Schools since 1992.</p>
+</div></div>
+</div></div>
+
+
+
+<p class="wp-block-paragraph">President Donald Trump and congressional Republicans have created a federal scholarship program that could produce the largest increase in K-12 education funding in a generation. Democratic governors now face a choice: accept the money and make the program work for public school students in their states, or opt out and risk helping the majority of the benefits go to private school students in other states.</p>
+
+
+
+<p class="wp-block-paragraph">Nowhere are the stakes higher than California, where <a href="https://edsource.org/2026/california-school-choice-tax-credit/772841" data-type="link" data-id="https://edsource.org/2026/california-school-choice-tax-credit/772841" target="_blank" rel="noreferrer noopener">Gov. Gavin Newsom must decide whether to give students access</a> to billions in potential educational contributions, or allow those dollars to automatically leave his state.</p>
+
+
+
+<p class="wp-block-paragraph">The governor has until Jan. 1 to opt California into the new Federal Scholarship Tax Credit program. The program <a href="https://learningpolicyinstitute.org/blog/what-does-the-new-federal-scholarship-tax-credit-program-mean-for-states" data-type="link" data-id="https://learningpolicyinstitute.org/blog/what-does-the-new-federal-scholarship-tax-credit-program-mean-for-states" target="_blank" rel="noreferrer noopener">allows taxpayers to receive a federal tax credit</a> of up to $1,700 for contributions to so-called scholarship granting educational nonprofits. By one estimate, California taxpayers are projected to generate $6.2 billion in contributions, which can support a wide range of educational expenses, including tutoring, special education services, technology, after-school programming for students attending public schools and private school tuition.</p>
+
+
+
+<p class="wp-block-paragraph">When I was education secretary during the Obama administration, we launched Race to the Top, an <a href="https://www.educationnext.org/results-president-obama-race-to-the-top-reform/" data-type="link" data-id="https://www.educationnext.org/results-president-obama-race-to-the-top-reform/" target="_blank" rel="noreferrer noopener">initiative that challenged states to innovate and improve</a> public education. California received $75 million from it. </p>
+
+
+
+<p class="wp-block-paragraph">The Federal Scholarship Tax Credit could generate more than 80 times that amount in annual educational contributions for California alone.</p>
+
+
+
+<p class="wp-block-paragraph">Opting out will not protect public education and it will not keep the money in California taxpayers’ pockets. If Newsom declines, California taxpayers will still have to pay — but California students will be shut out.</p>
+
+
+
+<p class="wp-block-paragraph">The Democratic governors of Colorado, Connecticut, New Jersey, New Mexico, New York and Pennsylvania have opted in. California should do the same.</p>
+
+
+
+<p class="wp-block-paragraph">The consequences extend far beyond California. Many of the Republican states that have already opted in to the program have longstanding school-choice programs and scholarship organizations positioned to attract contributions from across the country.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">If Democratic-led states sit out, they risk concentrating the program&#8217;s benefits in those states, while public school students in their own states lose access to additional federal tax dollars. The result could be a federal program that widens educational inequities rather than closes them.</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;ve seen what happens when politics gets in the way of helping children — remember when <a href="https://apnews.com/events-united-states-presidential-election-553476353876416f89e3701fac5ed267" data-type="link" data-id="https://apnews.com/events-united-states-presidential-election-553476353876416f89e3701fac5ed267" target="_blank" rel="noreferrer noopener">Republican governors were opting out</a> of the almost-free Obamacare Medicaid expansion? If there&#8217;s a way to put additional resources into the hands of families whose children are struggling, we have an obligation to pursue it.</p>
+
+
+
+<p class="wp-block-paragraph">Consider a third grader in Los Angeles who is two years behind in reading. Her teacher knows she needs intensive tutoring, but her school and her parents don’t have the resources to provide it. Or a student with dyslexia in Fresno whose parents cannot afford specialized academic support.</p>
+
+
+
+<p class="wp-block-paragraph">If Newsom wants to support public education in California and across the country, he should keep California taxpayer funds where public school champions can direct those dollars to the students with most need. The philanthropies that support some of the largest school districts in the state are already preparing to do just that, in hopes that California opts in.</p>
+
+
+
+<p class="wp-block-paragraph">There are legitimate concerns about accountability, equity and whether scholarship dollars will reach students with the greatest needs. Those concerns are reasons to participate and lead, not reasons to walk away.</p>
+
+
+
+<p class="wp-block-paragraph">The state should work with school districts, educators and community organizations to ensure the money reaches economically disadvantaged neighborhoods, Black and brown communities, and rural districts. It should prioritize transparency, expand access for underserved families and encourage donors to support organizations with a demonstrated commitment to students who need additional help.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom should opt in to ensure California public school students have access to these resources and aren’t left behind.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519069</post-id><dc:modified>Wed, 23 Dec 2026 12:42:18 -0800</dc:modified>	</item>
+		<item>
+		<title>Some classic cars no longer need smog checks under a new California law. Thank Jay Leno</title>
+		<link>https://calmatters.org/environment/2026/12/lenos-law-california-smog-checks-2027/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Katie Rodriguez]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Climate Change]]></category>
+		<category><![CDATA[Environment]]></category>
+		<category><![CDATA[Air Pollution]]></category>
+		<category><![CDATA[San Joaquin Valley]]></category>
+		<category><![CDATA[transportation]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518845</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="684" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?fit=1024%2C684&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A view of the back of an orange lowrider with the door propped open at Embarcadero Plaza, with more cars on display in the background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=1024%2C684&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=768%2C513&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=1536%2C1026&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=1200%2C802&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=780%2C521&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?fit=1024%2C684&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Your old 1970s early 80s car? It no longer needs a smog check.
+]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="684" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?fit=1024%2C684&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A view of the back of an orange lowrider with the door propped open at Embarcadero Plaza, with more cars on display in the background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=1024%2C684&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=768%2C513&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=1536%2C1026&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=1200%2C802&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=780%2C521&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062026-Juneteenth-SF-MU-CM-05.jpg?fit=1024%2C684&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph"><em>This story is part of a partnership between CalMatters and</em> <a href="http://grist.org/" target="_blank" rel="noopener"><u><em>Grist</em></u></a><em>, a nonprofit environmental media organization</em>.</p>
+
+
+
+<p class="wp-block-paragraph">A Chevrolet Monte Carlo, a Porsche 911 G-series and a Cadillac Coupe DeVille have a few things in common: They’re collector cars from the late 1970s and early 1980s, and in California, they still have to pass a smog check every two years.</p>
+
+
+
+<p class="wp-block-paragraph">That’s set to change, slowly. Under a new law, signed in September and known as <a href="https://calmatters.digitaldemocracy.org/bills/b-32269">“Jay Leno’s Law,”</a> qualifying collector cars from 1976 through the 1985 model years will begin aging out of smog checks in 2028, one model year at a time, through 2033.</p>
+
+
+
+<p class="wp-block-paragraph">It moves California a step closer to much of the country: Many states exempt cars once they turn 25, and most don’t test emissions at all.</p>
+
+
+
+<p class="wp-block-paragraph">“This law has been talked about for years and years,” said San Joaquin County Supervisor Mario Gardea, a supporter of the bill whose district includes Stockton, a hub for the Central Valley’s classic car communities. “But I think because Jay Leno (backed the bill) it got past the finish line.”</p>
+
+
+
+<p class="wp-block-paragraph">The exemption is a rare carve-out for a state that has <a href="https://calmatters.org/explainers/california-auto-emissions-standards-fight-with-donald-trump-explained/">spent decades tightening tailpipe rules</a>. Lawmakers and Gov. Gavin Newsom argued that limiting it to rarely driven collector cars keeps the state’s environmental goals intact.</p>
+
+
+
+<p class="wp-block-paragraph">But the cars aren’t clean. A 1982 passenger car that still passes a smog check emits about 123 times the smog-forming nitrogen oxides of a 2025 car, <a href="https://atrn.assembly.ca.gov/system/files/2025-07/sb-712-grove.pdf#page=3">according to the California Air Resources Board</a>. That matters most in places like the San Joaquin Valley, the southern half of the Central Valley, which has <a href="https://www.epa.gov/sanjoaquinvalley/air">some of the worst air in the nation</a>.</p>
+
+
+
+<p class="wp-block-paragraph">To qualify, a car must be used mainly for shows, parades and similar events, not as the owner&#8217;s daily drive, and must carry collector-car insurance. Starting in 2030, owners can instead show they drive it fewer than 1,000 miles a year.</p>
+
+
+
+<p class="wp-block-paragraph">Whether those limits hold depends largely on rules the state Bureau of Automotive Repair will write in 2027, including how owners prove their insurance and mileage.</p>
+
+
+
+<p class="wp-block-paragraph">Some car enthusiasts and supporters of the law argue the mileage cap is too low, while environmental groups argue the limits are necessary to keep emissions in check.</p>
+
+
+
+<h2 id="car-shows-and-mom-and-pop-shops" class="wp-block-heading"><strong>Car shows and mom-and-pop shops</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Gardea has a specific reason he loves the Chevrolet C10 and classic pickup-truck community: his dad. “I’ve been involved in classic cars since I was probably 12 years old,” he said.</p>
+
+
+
+<p class="wp-block-paragraph">Whether it’s vintage trucks with 50 years of patina, lowriders hovering an inch above the ground or muscle cars with a deep engine growl, classic cars are often multigenerational, and fixing up an old car means keeping a piece of history alive.</p>
+
+
+
+<p class="wp-block-paragraph">It’s a family affair, said Joseph Mendez, a Bakersfield resident who runs the Lowrider Grind podcast. It’s also a business he says the region can’t afford to lose.</p>
+
+
+
+<p class="wp-block-paragraph">Car shows routinely draw hundreds, if not thousands, of people, grandmas and little kids alike, he said. Visitors come from all over to see lowriders tilt and hop, ogle the custom paint jobs, eat street tacos and listen to live music.</p>
+
+
+
+<p class="wp-block-paragraph">“As far as commerce is concerned, it&#8217;s tremendous,” Mendez said. “All we want to do is get together with other people that like these cars, barbecue, talk, and grab ideas on how to build these cars. That’s the culture today.”</p>
+
+
+
+<p class="wp-block-paragraph">Supporters of the law say smog checks have become one of the hobby&#8217;s biggest headaches, because fewer stations have the equipment to test older cars. Former state Sen. Shannon Grove, a Bakersfield Republican who wrote an earlier version of the bill, <a href="https://calmatters.digitaldemocracy.org/hearings/h-11451?t=136&amp;f=bebd7ffad18d268795f44c82942b8ff0">told a Senate committee</a> that one of her constituents waited almost six months to get a test.</p>
+
+
+
+<p class="wp-block-paragraph">“The economic engine that these cars create is specifically tire shops, paint shops, upholstery shops, and all of that is lost when these cars leave our state,” Grove said, at an April 2025 <a href="https://calmatters.digitaldemocracy.org/hearings/h-11451?t=136&amp;f=bebd7ffad18d268795f44c82942b8ff0">hearing</a>.</p>
+
+
+
+<h2 id="a-stall-then-a-second-try" class="wp-block-heading"><strong>A stall, then a second try</strong></h2>
+
+
+
+<p class="wp-block-paragraph">California once let old cars age out of smog checks. A 1997 law created a rolling exemption that freed cars from testing once they turned 30. But in 2004, lawmakers repealed it, arguing it would let a growing number of high-polluting cars out of the program. Under that law, signed by Gov. Arnold Schwarzenegger, the exemption was frozen at 1975 and older models starting in 2005.</p>
+
+
+
+<p class="wp-block-paragraph">That cutoff stood for two decades, even as other states took the opposite approach. Georgia, Connecticut and New York, for example, exempt cars once they turn 25, which this year means anything built in 2001 or earlier. Georgia tests only in the 13 counties around Atlanta.</p>
+
+
+
+<p class="wp-block-paragraph">In 2026, Sen. Dave Cortese, a San Jose Democrat, took the lead on a new version with Grove as a joint author. Lawmakers narrowed Grove’s original proposal, eliminating the rolling exemption and adding in the 1,000-mile driving limit as an alternative eligibility pathway. The adjustments worked, and Gov. Gavin Newsom signed into law.</p>
+
+
+
+<h2 id="the-road-to-2028" class="wp-block-heading"><strong>The road to 2028</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Opponents worry the exemption could still become a loophole. An owner could pay a few hundred dollars more for collector-car insurance to qualify, then keep driving the car every day.</p>
+
+
+
+<p class="wp-block-paragraph">State agencies worried the extra pollution would make it harder for California to meet its clean-air standards, said Alan Abbs, interim director of the California Air Pollution Control Officers Association. “When you’re looking at 1970s and early ’80s cars, up to 20% of those cars fail their smog check and have to get tuned up and retested,” he said.</p>
+
+
+
+<p class="wp-block-paragraph">Other states are far more permissive about which vehicles qualify for smog check exemptions. In Maryland, <a href="https://www.wsj.com/us-news/bad-news-drivers-maryland-doesnt-think-your-2005-toyota-camry-is-historic-e9a803de">thousands of people registered</a> their Honda Accords, Toyota Camrys and other daily drivers as historic vehicles. In Nevada, the number of classic cars registered in just Washoe and Clark counties increased 360% in 10 years. Nevada imposes a 5,000-mile cap on these cars, <a href="https://lasvegassun.com/news/2021/feb/12/nevada-could-close-classic-car-loophole-pollution/">though enforcement has been a struggle</a>.</p>
+
+
+
+<p class="wp-block-paragraph">California’s mileage limits or collector-car insurance rules are meant to head off these problems. But its most significant guardrail may be the age cutoff. Nevada’s classic plates are open to any car at least 25 years old, and Maryland, after briefly freezing eligibility at 1999 models, will return to a rolling 25-year rule in July 2027. California’s exemption stops at 1985 models, so newer everyday cars will never age into it.</p>
+
+
+
+<p class="wp-block-paragraph">Thomas Fox, executive director of Valley Clean Air Now, a nonprofit that helps San Joaquin Valley residents cut vehicle emissions, sees a bigger problem in the older, high-mileage cars that working families drive every day. He said the law strikes a necessary balance between environmental concerns and pragmatism.</p>
+
+
+
+<p class="wp-block-paragraph">“If you’re not smart about how to evolve these regulations, then you just force people to work around the law, or evade the law,” said Fox. “There’s always these gray areas where it’s probably better to be flexible.”</p>
+
+
+
+<p class="wp-block-paragraph">How flexible California will be depends in part on the rules that the Bureau of Automotive Repair writes next year, before the first cars become exempt in 2028.</p>
+
+
+
+<p class="wp-block-paragraph">Some supporters of the law already say they want more room. San Joaquin County Supervisor Robert Rickman, who worked with Grove throughout the process, said the mileage cap is too low.</p>
+
+
+
+<p class="wp-block-paragraph">“I think people would like to see a little bit more in the years ahead,” he said. “But hey, right now it’s a win.”</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518845</post-id><dc:modified>Mon, 21 Dec 2026 22:27:31 -0800</dc:modified>	</item>
+		<item>
+		<title>How Newsom reshaped California’s relationship with tribes — and where he drew the line</title>
+		<link>https://calmatters.org/politics/2026/12/newsom-tribal-legacy-apology-vetoes/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Melanie Henshaw, CalMatters-ICT]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Environment]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Gavin Newsom]]></category>
+		<category><![CDATA[Indigenous Affairs]]></category>
+		<category><![CDATA[water]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519150</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Sunlight illuminates flags representing the various Native American tribes. The photo focus on a blue flag in the middle that includes a seal of the Big Pine Paiute Tribe." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Gov. Gavin Newsom apologized for the state's genocide of Native Americans and helped return land to tribes. But he vetoed bills that would have given tribes a say in state water and sacred-site decisions, and a promised truth and healing report remains unfinished.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Sunlight illuminates flags representing the various Native American tribes. The photo focus on a blue flag in the middle that includes a seal of the Big Pine Paiute Tribe." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/092526_CA-Native-American-Day_MG_CM_26.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">When Gov. Gavin Newsom stood before tribal leaders in 2019 and called California’s treatment of Native Americans a genocide, he promised the state would follow its apology with action.</p>
+
+
+
+<p class="wp-block-paragraph">That action would start with a council to document that history and recommend how to repair it.</p>
+
+
+
+<p class="wp-block-paragraph">Seven years later, that council’s final report has yet to be released.</p>
+
+
+
+<p class="wp-block-paragraph">It’s one of several pieces of Newsom’s tribal legacy still unfinished as he leaves office. Over two terms he made strides in increasing the visibility of issues affecting Native American communities and entered into voluntary agreements with tribal governments, but he stopped short of approving measures that would’ve required the state to share decision-making power with tribes on water projects and sacred site management.</p>
+
+
+
+<p class="wp-block-paragraph">He issued the state’s first formal apology, made Native American Day a state holiday, <a href="https://calmatters.digitaldemocracy.org/bills/b-30276">made</a> the governor&#8217;s tribal affairs office permanent and, according to his office, helped return more than 100,000 acres to tribes.</p>
+
+
+
+<p class="wp-block-paragraph">But this fall, days after signing a law formalizing that apology, he vetoed bills on tribal water rights, sacred sites on state land and a state program for missing and murdered Indigenous people.</p>
+
+
+
+<p class="wp-block-paragraph">The holiday isn&#8217;t paid yet: State workers will get the day off only once the Legislature funds it, though unions can negotiate it into their contracts.</p>
+
+
+
+<p class="wp-block-paragraph">“Governor Newsom’s work with Native American communities and on tribal affairs has been grounded in a deep respect for and understanding of tribal sovereignty, reckoning with California’s history to begin to implement policies that address historic harms in the spirit of truth and healing,” wrote Lindsay Bribiescas, a spokesperson for the governor’s office, in a prepared statement to CalMatters/ICT.</p>
+
+
+
+<p class="wp-block-paragraph">Asked more specifically about some of the more contentious aspects of the Governor’s legacy on tribal issues, including the Truth and Healing Council and some elements of tribal gaming, Newsom’s office did not respond on the record.</p>
+
+
+
+<p class="wp-block-paragraph">Lauren van Schilfgaarde, a UCLA School of Law assistant professor who specializes in tribal sovereignty and federal Indian law, says Newsom made impacts on various tribal issues.</p>
+
+
+
+<p class="wp-block-paragraph">“He’s been pretty good — probably one of the best governors in California history when it comes to tribal issues,” said van Schilfgaarde, who is Cochiti Pueblo. “But that’s a pretty low bar.”</p>
+
+
+
+<h2 id="state-apology-and-office-of-tribal-affairs" class="wp-block-heading"><strong>State apology and Office of Tribal Affairs</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Newsom&#8217;s 2019 executive order apologized on the state&#8217;s behalf for a history of “violence, maltreatment and neglect” against Native Americans. “Genocide,” he said at the time. “No other way to describe it.”</p>
+
+
+
+<p class="wp-block-paragraph">The same order created the Truth and Healing Council, made up of tribal leaders, to document the state’s historical relationship with Native Americans and produce a report, which would propose recommendations for reparation, restoration and preventing future harms. The Council originally <a href="https://ictnews.org/news/california-truth-healing-council-begins-historic-work/">was to receive</a> $450,000 in funding, which was cut to $100,000, ICT reported.</p>
+
+
+
+<p class="wp-block-paragraph">“A budget is a moral document,” Kouslaa Kessler-Mata, a council member and member of the Yak Tityu Tityu Northern Chumash and Yokut tribes, <a href="https://publicintegrity.org/inequality-poverty-opportunity/pondering-state-reparations-for-tribes-a-council-documents-history-of-harms/">told</a> the Center for Public Integrity in 2023. “That absence of funding has serious consequential results in our work. We can’t achieve our objectives in a really thorough way without additional support.”</p>
+
+
+
+<p class="wp-block-paragraph">Kessler-Mata, who is also a University of San Francisco associate professor, said then that tribes were not central to the process.</p>
+
+
+
+<p class="wp-block-paragraph">The council’s final report was due in 2025. In September, the governor promised it for later this fall. It had not been released as of Dec 23. The governor’s office did not provide a response on the record regarding the release of the final report.</p>
+
+
+
+<h2 id="limits-on-shared-authority" class="wp-block-heading"><strong>Limits on shared authority</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Tribal governments have sought more than funding and recognition — they want formal roles in decisions about state water projects and sacred sites. Three bills that would have moved in that direction reached Newsom’s desk this fall. He vetoed all three.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?resize=780%2C519&#038;ssl=1" alt="A close-up of a person with their eyebrows raised as they speak to reporter during a press conference. The person has gray and white hair and wears a navy suit with a white shirt." class="wp-image-493309" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/04/020226_Newsom-Housing_MO_CM_33-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Gov. Gavin Newsom speaks during a press conference in Hayward on March 2, 2026. Photo by Manuel Orbegozo for CalMatters</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">The first, <a href="https://calmatters.digitaldemocracy.org/bills/b-29955">AB 2218</a>, would have required state water agencies to address inequities affecting tribes and send disputes over water projects in a tribe&#8217;s ancestral territory to mediation by the Governor&#8217;s Office of Tribal Affairs. It passed both houses without a single no vote. In his veto message, Newsom wrote that the bill was not clear enough about how it would be carried out and that new uncertainty would delay the state&#8217;s effort to secure water supplies.</p>
+
+
+
+<p class="wp-block-paragraph">The Association of California Water Agencies opposed the bill, arguing it created a new and poorly defined standard under the state Water Code and that its mediation process would be inadequate because it wasn&#8217;t binding.</p>
+
+
+
+<p class="wp-block-paragraph">Malissa Tayaba, vice chair of the Shingle Springs Band of Miwok Indians, <a href="https://calmatters.org/politics/capitol/2026/10/newsom-vetoes-tribal-bills-apology/">called</a> the veto a &#8220;backhanded betrayal&#8221; of California tribes and a contradiction of the state’s apology.</p>
+
+
+
+<p class="wp-block-paragraph">The second, <a href="https://calmatters.digitaldemocracy.org/bills/b-29580">AB 1881</a>, would have strengthened protections for sacred sites on state land. Its author, Assemblymember <a href="https://calmatters.digitaldemocracy.org/legislators/james-ramos-p-85181">James Ramos</a>, a Democrat from San Bernardino, is Serrano and Cahuilla and a lifelong resident of the San Manuel Indian Reservation. Newsom wrote that he was “sympathetic to the goals of this measure” but that it could have “far-reaching impacts” on state operations.</p>
+
+
+
+<p class="wp-block-paragraph">The third, SB 891, would have <a href="https://calmatters.org/politics/2026/10/alcatraz-sunrise-gathering-tribal-rights/">created</a> a Missing and Murdered Indigenous Persons Justice Program in the state Department of Justice. It was the third such attempt in as many years. Newsom wrote that it would create an unfunded program duplicating existing state efforts, including a grant program and the Feather Alert system for missing Native people.</p>
+
+
+
+<p class="wp-block-paragraph">Wenona Singel, an associate professor at Michigan State University College of Law who studies Indian law and is a citizen of the Little Traverse Bay Bands of Odawa Indians, wrote that the vetoes exposed the limits of the state’s commitments to tribes.</p>
+
+
+
+<p class="wp-block-paragraph">“The state will apologize, consult, and enter voluntary partnerships with Tribal Nations, but when legislation would constrain the state’s unilateral authority through consent, strict scrutiny, injunctions, mediation, or a temporary stay, Newsom draws the line,” Singel wrote.</p>
+
+
+
+<p class="wp-block-paragraph">“Monumental changes have occurred since he took office,” Ramos wrote in a Dec. 23 statement to CalMatters/ICT. “More must be done, but honest and constructive conversations have taken place and resulted in positive change.&#8221;</p>
+
+
+
+<h2 id="voluntary-partnerships-and-land-return" class="wp-block-heading"><strong>Voluntary partnerships and land return</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Instead, the Newsom administration pursued shared management through voluntary agreements with tribes, and through returning land. The most visible example came on the Klamath River, where tribes credited Newsom’s personal involvement in a yearslong campaign to remove four hydroelectric dams. As reservoirs drained in 2024, land re-emerged in the ancestral territory of the Shasta Indian Nation, which was displaced when the dams flooded it. Newsom backed returning more than 2,800 acres to the tribe.</p>
+
+
+
+<p class="wp-block-paragraph">“By listening to and working with tribes across the state, including to return ancestral homelands and restore the environment, we are healing deep wounds and rebuilding trust between our people,” Newsom said in a 2025 statement on the land transfer.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=780%2C519&#038;ssl=1" alt="" class="wp-image-311699" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2023/08/071923_Yurok-Bug-Sampling_SN_CM_26-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">A view of the Klamath River on July 19, 2023. Photo by Semantha Norris, CalMatters</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">On Dec. 1, the state signed its first agreement to co-govern and co-manage coastal waters with tribes: about 375 square miles off the North Coast, with the Tolowa Dee-ni&#8217; Nation, the Pulikla Tribe of Yurok People and the Trinidad Rancheria.</p>
+
+
+
+<p class="wp-block-paragraph">But the agreement doesn&#8217;t change the legal authority of tribes or state agencies or create new regulations, according to the Natural Resources Agency. Instead, the agreement emphasizes shared decision-making between the sovereigns. The Yurok Tribe, the state’s largest, isn&#8217;t a party; in 2025, it opposed the stewardship area&#8217;s boundaries, which include parts of its ancestral territory.</p>
+
+
+
+<p class="wp-block-paragraph">“We cannot in good conscience support this initiative in our ancestral territory,” Yurok Chairman Joseph L. James said in a 2025 statement. The Yurok Tribe did not respond to a request for comment on the final agreement. The signatory tribes say no single tribe represents the Yurok people — several tribes have ancestral ties to Yurok peoples, including those enrolled in neighboring Northern California tribal nations.</p>
+
+
+
+<h2 id="a-governor-on-both-sides-of-gaming-issues" class="wp-block-heading"><strong>A governor on both sides of gaming issues</strong></h2>
+
+
+
+<p class="wp-block-paragraph">On tribal casinos, Newsom has sided with some tribes against federal officials and in other instances gone against tribes — while tribal governments themselves disagree over which side was right.</p>
+
+
+
+<p class="wp-block-paragraph">In 2022, a federal appeals court ruled that the state had negotiated in bad faith with the Chicken Ranch Rancheria of Me-Wuk Indians and four other tribes, in violation of the federal Indian Gaming Regulatory Act, by pressing for terms unrelated to gaming.</p>
+
+
+
+<p class="wp-block-paragraph">That same summer, the U.S. Department of the Interior rejected state-negotiated gaming compacts with the Middletown Rancheria and the Santa Rosa Rancheria. Newsom said the decision threatened “the ability of these and other tribes to invest and maintain jobs in many of California’s economically disadvantaged communities.”</p>
+
+
+
+<p class="wp-block-paragraph">Middletown Chairman Jose &#8220;Moke&#8221; Simon backed the governor, saying the compacts showed Newsom following through on his apology. “When Governor Newsom apologized recently to California Indian tribes for its historical mistreatment of tribes, I told him that actions will speak louder than words,” Simon said, in 2022.</p>
+
+
+
+<p class="wp-block-paragraph">Other tribes sided with the Interior Department. James Siva, chair of the California Nations Indian Gaming Association, said the compacts gave the state too much power. The Rincon Band of Luiseño Indians applauded Interior “for standing up to Governor Newsom’s misguided and illegal gaming compact policy” and noted that more than two dozen tribes were suing the state. Some of those lawsuits are ongoing.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="520" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=780%2C520&#038;ssl=1" alt="A rack of poker chips rests on a burgundy felt table with “Three Card Poker” printed in yellow letters. The clear rack holds stacks of chips in different colors and denominations, including white, red, and purple. More poker chips and a deck of cards are visible in the background." class="wp-image-475882" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/09/031423_SoCal-Cardrooms_TS_CM_56-1024x683.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">A card table at Gardens Casino in Hawaiian Gardens on March 14, 2024. Photo by Ted Soqui for CalMatters</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">In 2024, Newsom signed <a href="https://calmatters.digitaldemocracy.org/bills/b-27371">Senate Bill 549</a>, backed by tribal gaming interests, which gave tribes a one-time window to sue non-tribal cardrooms they accuse of violating exclusive tribal gaming rights. A judge ruled in 2025 that tribes could not sue under the law, though they praised the effort.</p>
+
+
+
+<p class="wp-block-paragraph">In 2025, the state sued the federal government over its approval of the Koi Nation’s planned Shiloh Resort and Casino in Sonoma County, arguing the tribe lacked the required historical ties to the land. The Koi Nation, which has no land base and has tried twice before to open a casino, said the governor’s opposition “reflects a fundamental misunderstanding of federal law.”</p>
+
+
+
+<p class="wp-block-paragraph">Dry Creek Rancheria and the Federated Indians of Graton Rancheria, which both operate casinos in Sonoma County, also opposed the project. Graton, whose casino is about 15 miles from the proposed site, has contributed heavily to the governor’s interests, including a fund opposing Newsom’s recall and and <a href="https://calmatters.org/politics/2026/06/gavin-newsom-trump-investigation/">a nonprofit run</a> <a href="https://www.latimes.com/california/story/2026-06-25/newsom-says-wife-is-target-of-trump-heres-what-we-know-of-her-finances">by the governor’s wife</a>.</p>
+
+
+
+<h2 id="looking-ahead" class="wp-block-heading"><strong>Looking ahead</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Several commitments made during Newsom’s tenure remain unfinished, including the Truth and Healing Council’s final report, billed as the follow-through to the state’s apology. The state also faces ongoing lawsuits related to gaming compacts and court fights over card room restrictions.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom, meanwhile, has said he will decide early next year whether to run for president in 2028.</p>
+
+
+
+<p class="wp-block-paragraph">“Historically, the president has rarely been a force for good for tribes — but in the instances it has, the president has had at least a basic understanding of the issues and the importance of tribal sovereignty,” van Schilfgaarde said. “In that regard, I’m optimistic for Newsom.”</p>
+
+
+
+<p class="wp-block-paragraph"><em>This story is co-published by CalMatters and ICT, a news partnership that covers Indigenous communities in California.</em><br></p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519150</post-id><dc:modified>Wed, 23 Dec 2026 22:59:58 -0800</dc:modified>	</item>
+		<item>
+		<title>California bans child marriage as new law takes effect, culminating decade-long push</title>
+		<link>https://calmatters.org/justice/2026/12/child-marriage-ban-new-law-2/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Lynn La]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 12:50:00 +0000</pubDate>
+				<category><![CDATA[Justice]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[children-and-youth]]></category>
+		<category><![CDATA[criminal justice]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518910</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="696" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?fit=1024%2C696&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A close-up view of a person wearing a white wedding dress with a red sign reading, &quot;Stop Child Marriage in CA&quot; while they wear chains around their wrist." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=300%2C204&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=1024%2C696&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=768%2C522&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=1536%2C1044&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=1200%2C815&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=780%2C530&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=400%2C272&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?fit=1024%2C696&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>A new law makes California the 18th state to prohibit marriage for people younger than 18. The ACLU fought the proposal for years, arguing it infringed on the rights of young people.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="696" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?fit=1024%2C696&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A close-up view of a person wearing a white wedding dress with a red sign reading, &quot;Stop Child Marriage in CA&quot; while they wear chains around their wrist." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=300%2C204&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=1024%2C696&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=768%2C522&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=1536%2C1044&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=1200%2C815&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=780%2C530&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?resize=400%2C272&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/062223-Child-Marriage-Presser-RL-CM-03.jpg?fit=1024%2C696&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">A new law makes California the 18th state to prohibit marriage for people younger than 18. The ACLU fought the proposal for years, arguing it infringed on the rights of young people.</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">The day advocates against <a href="https://calmatters.org/politics/2026/09/child-marriage-ban-new-law/" target="_blank" rel="noreferrer noopener">child marriages</a> in California have long been waiting for will soon come: Starting Jan. 1, new marriages with anyone under the age of 18 will be illegal.</p>
+
+
+
+<p class="wp-block-paragraph">“It’s incredibly exciting,” said Assemblymember Gail Pellerin, a Santa Cruz Democrat who authored the law, in a statement. “Girls will face one less obstacle in pursuing their dreams. … Our personal goals and ambitions matter.”</p>
+
+
+
+<p class="wp-block-paragraph">Gov. Gavin Newsom signed the measure into law in September, making California the 18th state to outlaw the practice.</p>
+
+
+
+<p class="wp-block-paragraph">The ban came after nearly a decade of unsuccessful legislative attempts. Before then, California was one of only three states — along with New Mexico and Mississippi — with no minimum age to wed. Children could marry as long as they had their parents’ permission and a judge’s approval.</p>
+
+
+
+<p class="wp-block-paragraph">This led to roughly 35,000 minors being married in California, most of them girls, between 2000 and 2021, according to the <a href="https://women.ca.gov/ab-1267-banning-child-marriage/" target="_blank" rel="noreferrer noopener">California Commission on the Status of Women and Girls</a>.</p>
+
+
+
+<p class="wp-block-paragraph">But critics of the practice argued that children cannot fully consent to marriage, and that forcing them into one is a <a href="https://travel.state.gov/en/international-travel/living-abroad/marriage.html" target="_blank" rel="noreferrer noopener">form of abuse</a>. Because the age of consent in California is 18, advocates said marriage between an adult and a child is a loophole that essentially legalizes statutory rape.</p>
+
+
+
+<p class="wp-block-paragraph">Child marriage is still legal in 32 other states, with New Mexico recently ranking as the worst state for protecting minors against marriage, according to <a href="https://www.tahirih.org/news/new-scorecard-finds-new-mexico-marriage-law-most-dangerous-in-the-united-states-for-children/" target="_blank" rel="noreferrer noopener">Tahirih Justice Center</a>, an advocate group for survivors of sexual violence.</p>
+
+
+
+<p class="wp-block-paragraph">“I’m disappointed that many other states aren’t working to send the same message,” said Pellerin, adding that Ohio’s legislature <a href="https://www.cleveland19.com/2026/11/24/ohio-bill-end-child-marriage-stalls-senate/" target="_blank" rel="noreferrer noopener">stalled its own version</a> of the bill months after California passed its ban.</p>
+
+
+
+<p class="wp-block-paragraph">Two major social justice groups, the American Civil Liberties Union and Planned Parenthood, long opposed California’s efforts to outlaw marriage for people under age 18. In 2017 they both helped water down a bill that would have banned the practice outright. Similar proposals in 2023 and 2024 also failed.</p>
+
+
+
+<p class="wp-block-paragraph">Planned Parenthood did not oppose the measure this year, but ACLU did, and said that just as minors have the right to decide whether to have an abortion or seek a restraining order on their own, they should also have the right to marry, as long as there are guardrails in the law to protect against coercion and abuse.</p>
+
+
+
+<p class="wp-block-paragraph">The ACLU said it supports “self-determination and bodily autonomy for all people,” and argued that marriage can provide critical benefits and legal protections for young people who are pregnant or are parents.</p>
+
+
+
+<p class="wp-block-paragraph">Nonetheless, the law takes effect next month, during which Pellerin plans to introduce a resolution proclaiming January as Human Trafficking Awareness Month. It’s a crime “weak marriage laws can enable,” she said.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518910</post-id><dc:modified>Tue, 22 Dec 2026 13:59:09 -0800</dc:modified>	</item>
+		<item>
+		<title>Becerra taps former classroom teacher as new education commissioner</title>
+		<link>https://calmatters.org/education/k-12-education/2026/12/california-education-commissioner/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Carolyn Jones]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 20:49:36 +0000</pubDate>
+				<category><![CDATA[Education]]></category>
+		<category><![CDATA[K-12 Education]]></category>
+		<category><![CDATA[education]]></category>
+		<category><![CDATA[K-12 education]]></category>
+		<category><![CDATA[Xavier Becerra]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519120</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person with dark curly hair tied up in a bun and wearing glasses and a black blazer, gestures with their left hand while speaking into a microphone. Other people can be seen in the blurry background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>The commissioner will be responsible for streamlining the state’s fragmented K-12 education system, reducing bureaucracy, adding transparency and accountability, and eliminating redundancies.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person with dark curly hair tied up in a bun and wearing glasses and a black blazer, gestures with their left hand while speaking into a microphone. Other people can be seen in the blurry background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/12224_Karla-Estrada_GETTY_CM_01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">The commissioner will be responsible for streamlining the state’s fragmented K-12 education system, reducing bureaucracy, adding transparency and accountability, and eliminating redundancies.</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">Governor-elect Xavier Becerra appointed a former Los Angeles Unified deputy superintendent to be the state’s first-ever education commissioner, tasked with streamlining California’s <a href="https://calmatters.org/education/k-12-education/2026/10/california-k-12-schools-2/">convoluted school governance system</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Karla Estrada, a former classroom teacher who has 25 years experience as an administrator in Los Angeles and Boston public schools, will start work in January. Becerra announced her appointment today along with nine others to serve as senior leaders in his administration.</p>
+
+
+
+<p class="wp-block-paragraph">“This team brings deep operational experience, technical expertise, and a shared commitment to working alongside communities across the state,” Becerra said in a statement. “Together, they will anchor our administration to work and govern effectively from day one.”</p>
+
+
+
+<p class="wp-block-paragraph">Estrada brings a unique perspective to the role. A daughter of immigrants who once experienced homelessness, she graduated from an alternative high school before earning a doctorate in education and rising to some of the country’s highest education positions, according to her <a href="https://www.cast.org/about/board/karla-estrada/">biography</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Estrada has a tough job ahead of her. By June, she must deliver a draft report to the Legislature on how she plans to overhaul the state’s fragmented K-12 education system, reducing bureaucracy, adding transparency and accountability, and eliminating redundancies. A final report is due in the fall.</p>
+
+
+
+<p class="wp-block-paragraph">The task will be politically tricky, as she’ll have to negotiate competing demands from unions, school boards, administrators, advocates, legislators, parents, students and the general public.</p>
+
+
+
+<h2 id="h-what-they-re-saying" class="wp-block-heading">What they’re saying</h2>
+
+
+
+<p class="wp-block-paragraph">So far, Estrada’s appointment has generated positive reviews.</p>
+
+
+
+<p class="wp-block-paragraph">“This is a historic moment for public education in California, and we are especially proud to see a school administrator selected to serve as the state&#8217;s first education commissioner,&#8221; said Rene Rickard, president of the Association of California School Administrators and an administrator at Ventura Unified. “We celebrate this extraordinary milestone with Dr. Estrada and applaud her continued commitment to serving California’s students and public schools.”</p>
+
+
+
+<p class="wp-block-paragraph">The California Teachers Association, the state’s largest teachers union, was originally against the idea of an education commissioner, saying it took away power from the voter-elected state superintendent of public instruction. But today, union president David Goldberg appeared conciliatory.</p>
+
+
+
+<p class="wp-block-paragraph">“We look forward to working with her to ensure our public schools are fully funded, staffed and resourced for students and communities,” Goldberg said. He added that he hopes she fights against the Trump administration’s push for school vouchers.</p>
+
+
+
+<p class="wp-block-paragraph">Some of the state’s leading advocates for English learners, who represent about 20% of student enrollment, applauded Estrada’s appointment and credited her with Los Angeles Unified’s strong academic gains among most student groups in recent years.</p>
+
+
+
+<p class="wp-block-paragraph">“Her leadership reflects an important lesson for California: when we set high expectations, invest in effective instruction, and focus on the success of every student, meaningful progress is possible,” said Yolie Flores, chief executive of Families in Schools, which advocates for low-income children in schools.</p>
+
+
+
+<p class="wp-block-paragraph">Charter school advocates also cheered Estrada’s appointment.</p>
+
+
+
+<p class="wp-block-paragraph">“An accomplished educator and instructional leader, Dr. Estrada brings a wealth of experience and a demonstrated commitment to raising academic achievement for all students,” said Myrna Castrejón, president of the California Charter Schools Association. “(She) brings both instructional expertise and a deep personal understanding of the communities our public schools serve.”</p>
+
+
+
+<p class="wp-block-paragraph">The role of education commissioner was created by <a href="https://calmatters.digitaldemocracy.org/bills/ca_202520260ab181">AB 181</a>, which Newsom signed in July as part of his vision to simplify K-12 governance. Researchers had said for years that the previous system was <a href="https://edpolicyinca.org/publications/tk-12-education-governance-california">overly complicated</a>, leaving it unclear who was responsible for what. The state would propose a new literacy policy, for example, but local school boards had the option whether or how to adopt it. And if it didn’t pan out, it was easy to blame someone else.</p>
+
+
+
+<p class="wp-block-paragraph">Estrada will have the opportunity to fix that system.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519120</post-id><dc:modified>Wed, 23 Dec 2026 12:49:41 -0800</dc:modified>	</item>
+		<item>
+		<title>Un nuevo impuesto en California hará que pagues más por el software en 2027</title>
+		<link>https://calmatters.org/calmatters-en-espanol/2026/12/impuesto-software-california/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Levi Sumagaysay]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 16:33:13 +0000</pubDate>
+				<category><![CDATA[CalMatters en Español]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519005</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="People commute to and from a large staircase decorated with blue graphics at a conference." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>California se suma a decenas de otros estados que gravan con impuestos el software como Salesforce y Photoshop como servicio. La mayoría de la gente lo pagará a través de sus proveedores.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="People commute to and from a large staircase decorated with blue graphics at a conference." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/091526_Dreamforce-2026_AHK_CM_22.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">This article is also available in English. <a href="?p=518777">Read it here</a>.</p>
+
+
+
+<p class="wp-block-paragraph">California gravará el software como servicio a partir de 2027, sumándose a otros 32 estados que ajustaron sus políticas para tener en cuenta que los consumidores descargan aplicaciones en lugar de comprar productos físicos.</p>
+
+
+
+<p class="wp-block-paragraph"> Tanto los particulares como las empresas se enfrentarán a un aumento de los costes.</p>
+
+
+
+<p class="wp-block-paragraph"> La mayoría no recibirá una factura del departamento de impuestos estatal. En cambio, el impuesto será recaudado por los proveedores de software, quienes han enviado notificaciones a sus clientes en las últimas semanas. Si su empresa utiliza Salesforce u otro software de gestión de relaciones con el cliente, debería haber recibido una notificación. Si usted es un particular que paga por un servicio o producto entregado a través de software, como Microsoft Word para procesamiento de textos o Adobe Photoshop para edición de fotos, también debería haber recibido una notificación.</p>
+
+
+
+<p class="wp-block-paragraph"> La <a href="https://calmatters.digitaldemocracy.org/bills/b-32078">nueva ley</a> no se aplica a los servicios de streaming, la música digital, los libros ni los videojuegos, que muchos estados ya gravan con impuestos.</p>
+
+
+
+<p class="wp-block-paragraph"> A menos que compren más de 5 millones de dólares en servicios de software al mismo proveedor cada año, los consumidores comunes no deberían tener que preocuparse por pagar el nuevo impuesto directamente al estado, dijo Chris Schutz, asesor jurídico principal del Departamento de Administración de Impuestos y Tasas de California, en una entrevista con CalMatters.</p>
+
+
+
+<p class="wp-block-paragraph"> “Sería un escenario muy raro e improbable”, dijo.</p>
+
+
+
+<p class="wp-block-paragraph"> El nuevo impuesto, basado en la tasa impositiva local del lugar donde se vende el software, podría generar cientos de millones de dólares el próximo año y alrededor de 2 mil millones de dólares anuales en impuestos locales y estatales en los años siguientes, según estimaciones estatales. Los grupos tributarios elevan aún más esa estimación, y sus preocupaciones coinciden con las de los legisladores que se manifestaron en contra de la propuesta de la administración del gobernador Gavin Newsom a principios de este año.</p>
+
+
+
+<p class="wp-block-paragraph"> “Esto extiende el impuesto sobre las ventas de California a… las herramientas de las que dependen las pequeñas empresas para sobrevivir”, declaró la senadora estatal <a href="https://calmatters.digitaldemocracy.org/legislators/suzette-martinez-valladares-p-99663">Suzette Martinez Valladares</a> , republicana de Lancaster, durante una <a href="https://calmatters.digitaldemocracy.org/hearings/h-13919?t=155&amp;f=a06551b4e8f0cc6db97ab0caa244ee53">audiencia</a> en junio. “Software de nómina, sistemas de inventario, herramientas de gestión de la construcción, plataformas de atención médica. Esto afecta a personas reales, a empresas reales”.</p>
+
+
+
+<p class="wp-block-paragraph"> En esa misma audiencia, el senador estatal <a href="https://calmatters.digitaldemocracy.org/legislators/john-laird-p-2721">John Laird</a> , demócrata de Santa Cruz, dijo: “La mayoría de nosotros ya no recibimos software preescrito en un disco físico. El mundo entero ha superado esa etapa, pero nuestro código tributario no se ha actualizado”.</p>
+
+
+
+<p class="wp-block-paragraph">Según un análisis encargado por el Silicon Valley Tax Directors Group, el nuevo impuesto podría ascender a 6,000 millones de dólares al año.</p>
+
+
+
+<p class="wp-block-paragraph"> Una diferencia tan grande con respecto a la estimación estatal sorprendería a Seth Kerstein, economista de la Oficina del Analista Legislativo, un organismo no partidista que <a href="https://www.lao.ca.gov/LAOEconTax/article/Detail/859">examinó</a> la ley cuando la administración de Newsom la propuso.</p>
+
+
+
+<p class="wp-block-paragraph"> «Las políticas definen las nuevas incorporaciones a la base impositiva de maneras que no coinciden con lo que podemos observar en los datos», declaró Kerstein a CalMatters. «Utilizar datos para elaborar tales estimaciones de ingresos no es nada sencillo; requiere una serie de supuestos».</p>
+
+
+
+<p class="wp-block-paragraph"> Si no ha recibido un correo electrónico sobre el nuevo impuesto, es posible que la empresa que espera aún esté definiendo su estrategia de comunicación. Esto incluye a las empresas de otros estados que realizan negocios anuales en California por un valor mínimo de $500,000. La agencia tributaria estatal indicó que es probable que las empresas que deben recaudar el impuesto estén al tanto de su existencia; y, de no ser así, la agencia sabe cómo localizarlas si han realizado negocios en el estado.</p>
+
+
+
+<p class="wp-block-paragraph"> “No se trata de algo como ‘súbete a la montaña, grita tan fuerte como puedas y espera que todo el mundo te oiga’”, dijo Tamma Adamek, portavoz del departamento de impuestos.</p>
+
+
+
+<p class="wp-block-paragraph"> Algunas empresas podrían pensar erróneamente que el impuesto les aplica, o podrían creer incorrectamente que están exentas. Deberían solicitar orientación al departamento de impuestos, dijo David Hafner, otro portavoz del departamento.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519005</post-id><dc:modified>Wed, 23 Dec 2026 08:33:15 -0800</dc:modified>	</item>
+		<item>
+		<title>San Diego se prepara para mareas récord mientras El Niño causa estragos en la costa</title>
+		<link>https://calmatters.org/calmatters-en-espanol/2026/12/san-diego-mareas-record-el-nino/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Deborah Brennan]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 14:02:01 +0000</pubDate>
+				<category><![CDATA[CalMatters en Español]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518999</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="683" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?fit=1024%2C683&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person jumps away from a towering wave crashing onto a rock-strewn coastal street lined with palm trees and residential buildings." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?fit=1024%2C683&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Las casas situadas en lo alto de los acantilados, las vías férreas costeras y las carreteras junto al mar están en peligro, ya que las mareas récord y las olas feroces azotan algunas de las propiedades más valiosas de California.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="683" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?fit=1024%2C683&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person jumps away from a towering wave crashing onto a rock-strewn coastal street lined with palm trees and residential buildings." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100929-Kelvin-Waves-Oceanside-AP-CM.jpg?fit=1024%2C683&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">This article is also available in English. <a href="?p=518880">Read it here</a>.</p>
+
+
+
+<p class="wp-block-paragraph">San Diego se esfuerza por estabilizar un acantilado cerca de La Jolla, después de que el malecón que lo sostenía se derrumbara en medio de mareas récord y un fuerte oleaje.</p>
+
+
+
+<p class="wp-block-paragraph"> En Oceanside, la Comisión Costera ha ordenado a una urbanización privada que pague 22 millones de dólares para reconstruir su deteriorado muro de contención frente al mar, ya que las tormentas amenazan las viviendas costeras.</p>
+
+
+
+<p class="wp-block-paragraph"> A lo largo de la costa de San Diego, algunas de las propiedades más valiosas del estado se ven amenazadas por las tormentas previstas del fenómeno de El Niño, las condiciones marinas inusuales y los niveles de agua excepcionalmente altos conocidos como mareas vivas.</p>
+
+
+
+<p class="wp-block-paragraph">Se prevé que alcancen su punto máximo en Nochebuena, elevando la marea alta en La Jolla a 2.5 metros (8.21 pies). Esto representa casi el doble de la marea alta media diaria de 1.4 metros (4.6 pies) y supera el récord anterior de marea alta en La Jolla, de 2.47 metros (8.11 pies), según el <a href="https://www.weather.gov/sgx/">Servicio Meteorológico Nacional</a> . Es probable que la crecida del agua provoque inundaciones y podría dañar los frágiles acantilados que sustentan viviendas, carreteras y vías férreas en las comunidades costeras.</p>
+
+
+
+<p class="wp-block-paragraph"> “Vamos a presenciar un fenómeno de El Niño muy intenso que ya ha causado bastante daño a la infraestructura y los ecosistemas del condado de San Diego en noviembre y principios de diciembre, y luego veremos otra ronda en camino”, dijo Shana Udvardy, analista de políticas climáticas de la Unión de Científicos Preocupados.</p>
+
+
+
+<p class="wp-block-paragraph"> Mientras las comunidades de California se recuperan de las pérdidas y los daños causados por las inundaciones de noviembre, se avecina el próximo golpe. </p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=780%2C519&#038;ssl=1" alt="Vista aérea de casas al borde de un acantilado con vistas a una playa." class="wp-image-479430" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/090324_Coastal-Erosion_AH_CM_04-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption"> Vista aérea de casas a lo largo de un acantilado costero en Boneyard Beach, Encinitas, el 3 de septiembre de 2024. Fotografía de Adriana Heldiz, CalMatters.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph"> «Las condiciones de El Niño pueden generar una triple amenaza para los riesgos costeros en California», escribió Adam Young, geomorfólogo costero del Instituto Scripps de Oceanografía de la UC San Diego, en un blog. «El aumento de las lluvias provoca deslizamientos de tierra; las olas potentes pueden acelerar la erosión de playas, acantilados y riscos, y causar inundaciones costeras; y las fuertes condiciones de El Niño pueden elevar el nivel del mar en la costa de California entre 15 y 30 centímetros».</p>
+
+
+
+<p class="wp-block-paragraph">Las mareas altas de esta semana son el resultado de una combinación de factores adversos en el medio marino. El cambio climático provocado por la combustión de combustibles fósiles ha elevado <a href="https://scripps.ucsd.edu/research/climate-change-resources/faq-ocean-warming">la temperatura media global de la superficie del mar</a> en aproximadamente 1.5 grados Fahrenheit.</p>
+
+
+
+<p class="wp-block-paragraph"> El fenómeno de El Niño extremo de este año agrava la situación, dejando las temperaturas del océano en San Diego al menos 10 grados Fahrenheit más altas de lo normal. El agua caliente se expande, por lo que el calor adicional provoca que los niveles de agua sean más altos de lo habitual. Además, una onda Kelvin —un pulso de agua de mar cálida causado por un cambio en la dirección de los vientos del oeste— acumula más agua en la columna de agua y se espera que aumente esta semana hasta el 26 de diciembre.</p>
+
+
+
+<p class="wp-block-paragraph"> Mientras tanto, las mareas vivas, causadas por la atracción gravitatoria combinada del sol y la luna en su punto más cercano a la Tierra, alcanzarán su punto máximo entre el 22 y el 26 de diciembre.</p>
+
+
+
+<p class="wp-block-paragraph"> “En lo que respecta a la infraestructura, se tratará de daños adicionales que pueden debilitar gravemente todo lo que ya esté dañado, incluidos los malecones, las vías férreas y las carreteras”, dijo Udvardy.</p>
+
+
+
+<p class="wp-block-paragraph"> Eso ya está sucediendo.</p>
+
+
+
+<p class="wp-block-paragraph"> Los equipos municipales de San Diego están realizando reparaciones de emergencia en un malecón que se derrumbó cerca de la playa Windansea en La Jolla, debido a la marea alta y el fuerte oleaje. Mientras tanto, cerraron la playa al público y advirtieron a la gente que se mantuviera alejada del peligroso acantilado.</p>
+
+
+
+<p class="wp-block-paragraph"> “Estas reparaciones de emergencia son necesarias porque el acantilado natural está formado por sedimentos bastante sueltos que pueden dañarse fácilmente con las olas fuertes y las mareas altas”, escribió el portavoz de la ciudad, Tyler Becker, en un correo electrónico a CalMatters.</p>
+
+
+
+<p class="wp-block-paragraph"> El derrumbe del malecón pareció ocurrir de forma repentina el 6 de diciembre, pero la erosión posterior probablemente se produjo lentamente, explicó. El contratista está estabilizando el acantilado con un filtro de tela, seguido de un muro de escollera (rocas y cantos rodados) para protegerlo de las olas fuertes. Posteriormente, los operarios verterán hormigón entre las rocas y estabilizarán el interior del acantilado.</p>
+
+
+
+<p class="wp-block-paragraph"> “El objetivo es lograr un progreso significativo antes del próximo evento de marea alta excepcional”, dijo Becker.</p>
+
+
+
+<p class="wp-block-paragraph"> Se trata de uno de los numerosos deslizamientos de tierra que los científicos han registrado este año en las playas del área de San Diego, en Encinitas, La Jolla y Point Loma.</p>
+
+
+
+<p class="wp-block-paragraph"> “Tuvimos varios deslizamientos de tierra durante la última ronda de fuertes lluvias, y luego unas semanas después”, dijo Young a CalMatters en una entrevista. “Básicamente, tuvimos grandes olas que erosionaron la base del acantilado, y eso en sí mismo puede causar inestabilidad y derrumbes”.</p>
+
+
+
+<p class="wp-block-paragraph">Un poco más al norte, en la costa, los propietarios de viviendas en la comunidad de St. Malo, en Oceanside, desean reconstruir un muro de contención de rocas de 610 metros de largo frente al mar que se encuentra en mal estado. La <a href="https://www.sandiegouniontribune.com/2026/12/13/oceanside-homeowners-want-to-rebuild-failing-beachfront-wall-coastal-commission-says-it-will-cost-them-22-million/">Comisión Costera</a> votó por unanimidad a favor de imponer tarifas por valor de 22 millones de dólares, o aproximadamente 735,000 dólares por lote, para autorizar las reparaciones.</p>
+
+
+
+<p class="wp-block-paragraph"> Ese proyecto ilustra la tensión entre defender las viviendas frente al retroceso de la costa y proteger las playas. Los diques, las escolleras y otras barreras utilizadas para prevenir la erosión pueden, paradójicamente, acelerarla, ya que las olas golpean la base de las estructuras y erosionan la arena que hay debajo.</p>
+
+
+
+<p class="wp-block-paragraph"> El desmoronamiento de los acantilados puede llegar a amenazar las codiciadas casas situadas en la ladera que dominan la costa de San Diego. Si alguna se vuelve demasiado peligrosa, las autoridades podrían declararla inhabitable, lo que indicaría que no es seguro entrar en ella. En ese caso, los propietarios podrían sufrir grandes pérdidas.</p>
+
+
+
+<p class="wp-block-paragraph"> Por lo general, los seguros no cubren los daños por inundación a menos que el propietario tenga una póliza de seguro contra inundaciones por separado, dijo Allison Castro Hensley, portavoz del Departamento de Seguros de California.</p>
+
+
+
+<p class="wp-block-paragraph"> «En lo que respecta a las viviendas que han sido señalizadas con una etiqueta roja debido a la erosión severa o al riesgo de derrumbe de acantilados, dicha designación por sí sola no necesariamente activaría la cobertura para una reclamación de seguro», escribió en un correo electrónico a CalMatters. «Las pólizas de seguro de vivienda estándar generalmente excluyen las pérdidas causadas por movimientos de tierra, incluidos deslizamientos, erosión y fallas del terreno similares».</p>
+
+
+
+<p class="wp-block-paragraph"> Las inundaciones y la erosión costera que actualmente afectan a San Diego podrían prolongarse durante el invierno, ya que el fenómeno de El Niño provoca más tormentas y un aumento del nivel del mar. Los expertos afirman que esto ofrece una muestra de los patrones climáticos y los riesgos que conlleva el avance del cambio climático.</p>
+
+
+
+<p class="wp-block-paragraph"> “Lo que estamos viendo ahora con este fenómeno de El Niño extremo es un anticipo de lo que veremos como consecuencia de la quema de combustibles fósiles, en términos de aumento del nivel del mar para mediados de siglo”, dijo Udvardy.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518999</post-id><dc:modified>Wed, 23 Dec 2026 06:02:03 -0800</dc:modified>	</item>
+		<item>
+		<title>Newsom says CA’s economy and budget are better than you give him credit for</title>
+		<link>https://calmatters.org/newsletter/newsom-economy-final-weeks/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Lynn La]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Newsletters]]></category>
+		<category><![CDATA[WhatMatters]]></category>
+		<category><![CDATA[California Budget]]></category>
+		<category><![CDATA[economy]]></category>
+		<category><![CDATA[Gavin Newsom]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?post_type=newspack_nl_cpt&#038;p=518944</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A suited public official speaks at a podium during a press conference, framed between blurred figures in the foreground. An American flag and part of the California state seal appear behind them as they gesture with their left hand while addressing the audience. A monitor with the words &quot;California 2027-28 Budget Balanced&quot; can be seen next to the public official." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>First up, we have a little breaking news. A California lawmaker is calling for oversight hearings on the state’s failure to report how it uses artificial intelligence. The news follows CalMatters’ reporting on shortcomings in an annual AI disclosure that’s required by law. This is our last regular issue of 2026, and we’ll return to [&#8230;]]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A suited public official speaks at a podium during a press conference, framed between blurred figures in the foreground. An American flag and part of the California state seal appear behind them as they gesture with their left hand while addressing the audience. A monitor with the words &quot;California 2027-28 Budget Balanced&quot; can be seen next to the public official." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="height:16px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=780%2C519&#038;ssl=1" alt="A suited public official speaks at a podium during a press conference, framed between blurred figures in the foreground. An American flag and part of the California state seal appear behind them as they gesture with their left hand while addressing the audience. A monitor with the words &quot;California 2027-28 Budget Balanced&quot; can be seen next to the public official." class="wp-image-500532" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/051426_May-Budget-Revise_MG_CM_17-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Gov. Gavin Newsom unveils his revised 2026-27 budget proposal at the Capitol Annex Swing Space in Sacramento on May 14, 2026. Photo by Miguel Gutierrez Jr., CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph"><em>First up, we have a little breaking news. A California lawmaker is</em> <a href="https://calmatters.org/economy/technology/2026/12/california-lawmakers-to-probe-risky-ai/"><em>calling for oversight hearings</em></a> <em>on the state’s failure to report how it uses artificial intelligence. The news follows CalMatters’ reporting on shortcomings in an annual AI disclosure that’s required by law.</em></p>
+
+
+
+<p class="wp-block-paragraph"><em>This is our last regular issue of 2026, and we’ll return to your inboxes in full form Monday, Jan. 4 for Gov.-elect Xavier Becerra’s inauguration. But look out for three special issues over the holiday break. Thank you for spending time with us this year.</em></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Gov. Jerry Brown eight years ago handed Gavin Newsom a balanced budget that allowed Newsom to take some big swings in his first year in office.</p>
+
+
+
+<p class="wp-block-paragraph">At his last press conference as governor, Newsom insisted that he’s handing Gov.-elect Xavier Becerra the same gift.</p>
+
+
+
+<p class="wp-block-paragraph">His message contrasts warnings from the state legislative analyst that California is heading into a period of persistent deficits despite windfalls from the Bay Area’s AI companies and Newsom’s own recent budgets, which included temporary pay cuts for state workers, cuts to Medi-Cal enrollment and new taxes.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Newsom:</strong> “The state is in very good fiscal health. Those that are paid to tear down California will say otherwise.”</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">In what he described as a 20-minute version of the typical two-hour budget speech (“<a href="https://www.youtube.com/watch?v=sAc5SZMl6gg">with 55 slides</a>”) he would deliver in January if he were still governor, Newsom plugged key accomplishments. He cited $9.6 billion of additional state revenue since April, California’s <a href="https://calmatters.org/economy/2026/12/gavin-newsom-record-economy/">$4.5 trillion economy</a> and the fact that the state generated about <a href="https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-november-2026/#:~:text=The%20state%20accounted%20for%2021.1%20percent%20of%20the%20nation%27s%20total%20job%20growth">21% of the country’s job growth</a> over the last year.</p>
+
+
+
+<p class="wp-block-paragraph">The governor acknowledged concerns about a possible recession, but he praised voters for passing Proposition 2, which allows the state to save more money in its rainy-day fund and lead to stronger reserves when the economy dips.</p>
+
+
+
+<p class="wp-block-paragraph">He also maintained that California is poised to be “deficit free” for the next two years and pointed to an August <a href="https://www.wsj.com/tech/ai/californias-ai-dominance-fuels-366-billion-venture-capital-bonanza-820e9bde">Wall Street Journal</a> report that found investors have poured $366 billion into California tech startups.</p>
+
+
+
+<p class="wp-block-paragraph">In a post reacting to Newsom’s presentation, Jason Sisney, a budget adviser for the California Assembly, agreed that the state’s economy is strong, but “<a href="https://jasonsisney.substack.com/p/newsom-hails-budget-revenues-and">major fiscal challenges remain</a>.” This includes a projected $2 billion deficit at the end of 2027‑28 that <a href="https://calmatters.org/politics/2026/11/california-budget-economic-outlook/">could balloon to $15 billion</a> the year after — especially if there is a dramatic drop in the stock market, which California’s revenues rely on.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom’s presser tees up Becerra’s initial state budget proposal, which he is required to deliver by Jan. 10.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Speaking of California’s economy:</strong> A new tax on software as a service will take effect Jan. 1, and will likely lead to higher costs for individuals and businesses. The tax will be collected by software providers and does not apply to streaming services, digital music, books or video games.</p>
+
+
+
+<p class="wp-block-paragraph">How much money the tax will generate varies widely depending on who you ask: The state estimates it could bring in as much as $2 billion a year, while an analysis commissioned by the Silicon Valley Tax Directors Group put the figure at $6 billion a year. <a href="https://calmatters.org/economy/2026/12/new-law-to-tax-software-in-california/">Read more</a>.</p>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<p class="wp-block-paragraph"><strong>Year-End Drive | Why CalMatters member Christianne from San Leandro gives:</strong> “I’m a long-time reader and so I thought it was high time I contributed. Good journalism isn’t free!” Join Christianne and <a href="https://give.calmatters.org/campaign/863189/donate?c_src=newsletter&amp;c_src2=whatmatters-promo">triple your gift today</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<h3 class="wp-block-heading has-text-align-center" id="h-other-stories-you-should-know" style="font-size:20px;text-transform:uppercase">Other Stories You Should Know</h3>
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<div style="height:32px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-1" class="wp-block-heading" style="font-size:24px">Help for homeowners worried about wildfire</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?resize=780%2C519&#038;ssl=1" alt="Smoke clouds cover an orange sky as a firefighter stands at the end of a ladder using a fire hose to put out flames on the roof of a house as while stepping on a ladder." class="wp-image-497965" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/05/010925_Eaton-Fire_AP_CM_01-1-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Fire crews battle the Eaton Fire in Altadena on Jan. 9, 2025. Photo by Eric Thayer, AP Photo</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph"><strong><em>From CalMatters economy reporter Levi Sumagaysay:</em></strong></p>
+
+
+
+<p class="wp-block-paragraph">Some California homeowners can qualify for funds toward a new roof or clearing the first 5 feet around a home under a state program for which the Department of Insurance released draft guidelines on Tuesday.</p>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://www.insurance.ca.gov/01-consumers/180-climate-change/Strengthen-California-Homes.cfm">program</a> came out of a <a href="https://calmatters.org/economy/2026/01/california-safe-homes-grants/">law</a> that took effect this year. It aims to help low- and middle-income homeowners in high-risk areas with wildfire mitigation. In the first phase, cities, counties and fire and special districts will apply for grants of up to $500,000 from the insurance department, then distribute them to eligible homeowners. The second phase, for which no details are yet available, will allow homeowners to apply directly.</p>
+
+
+
+<p class="wp-block-paragraph">The department is taking public comment, especially from local governments, about the draft guidelines for the first phase at <a href="mailto:stengthenCAhomes@insurance.ca.gov">stengthenCAhomes@insurance.ca.gov</a> through Jan. 29.</p>
+</div>
+</div>
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-2" class="wp-block-heading" style="font-size:24px">Fired immigration judge speaks out</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="520" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=780%2C520&#038;ssl=1" alt="A person in a dark suit and tie stands beside tall library windows, with sunlight illuminating their face and rows of books in the background." class="wp-image-518360" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03-1024x683.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Jeremiah Johnson at the University of California College of the Law, San Francisco on Dec. 16, 2026. Photo by Manuel Orbegozo for CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">Since the start of President Donald Trump’s second term, roughly 135 immigration judges nationwide have been fired.</p>
+
+
+
+<p class="wp-block-paragraph">One of those judges was <a href="https://calmatters.org/justice/2026/12/immigration-judge-last-case/">Jeremiah Johnson of San Francisco</a>, who is now the director of the Habeas Institute at UC Law San Francisco. He spoke with CalMatters’ Wendy Fry about his termination, as well as his new book detailing his search to find family members of the last asylum application he granted.</p>
+
+
+
+<p class="wp-block-paragraph">The day Johnson was fired in 2025, he had already heard of two other judges who had just been let go. He later logged onto his computer and saw an email informing him of his firing.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Johnson:</strong> “It was a PDF, a letter, and it wasn’t anything more substantive than ‘the attorney general decided to remove you,’ no reason or cause.”</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">He argues the Trump administration’s influence on judges who remain on the bench should trouble all Americans. Said Johnson: “If this administration can do this with immigration court, what’s to say they can’t do that with Social Security judges?”</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.org/justice/2026/12/immigration-judge-last-case/">Check out the whole Q&amp;A here</a>.</p>
+</div>
+</div>
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-3" class="wp-block-heading" style="font-size:24px">And lastly: Democratic socialist leads Southern CA suburb</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?resize=780%2C519&#038;ssl=1" alt="A person with short brown hair and wearing a black guayabera stands on the sidewalk of a street near a colorful mural. A pocket of sunlight illuminates their face as they look off into the distance." class="wp-image-517981" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120626_VISTA-DSA-MAYOR_ZM_CM_06-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Vista Mayor Kenneth Zuniga in Vista on Dec. 6, 2026. Photo by Zoë Meyers for CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">Republican mayors and council members have led Vista, a suburb in San Diego County, for more than 60 years. But the GOP’s streak broke in November, when residents elected 28-year-old Kenneth Zuniga, the city’s first democratic socialist and openly LGBTQ mayor. First on his to-do list: Developing a “liveable, family-friendly city” that’s affordable, well-maintained and safe, he said. <a href="https://calmatters.org/politics/2026/12/vista-mayor-democratic-socalist/">Read more</a> from CalMatters’ Deborah Brennan</p>
+</div>
+</div>
+
+
+
+<div style="height:16px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<div class="wp-block-columns has-light-gray-background-color has-background is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column email-box is-layout-flow wp-block-column-is-layout-flow">
+
+
+<h4 class="wp-block-heading has-text-align-center has-light-gray-background-color has-background" id="h-california-voices" style="font-size:20px">California Voices</h4>
+
+
+
+<p class="wp-block-paragraph"><strong>CalMatters columnist Dan Walters:</strong> By acting unilaterally, bypassing political process norms and vilifying critics, Newsom’s effort to commute death row inmates encapsulates his modus operandi <a href="https://calmatters.org/commentary/2026/12/newsom-death-penalty-clash-california/">throughout his political career</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Micro-budget productions do not benefit</strong> from Hollywood’s latest tax credit expansion, even though they spend their money locally and are where most filmmakers launch their careers, <a href="https://calmatters.org/commentary/2026/12/hollywood-tax-credit-independent-filmmakers/">writes Jayson Johnson</a>, a filmmaker and founder of Strike Five Films in Richmond.</p>
+
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<h3 class="wp-block-heading has-text-align-center" id="wm-other" style="font-size:20px">Other things worth your time:</h3>
+
+
+
+
+
+<p class="has-text-align-center cm-some-stories wp-block-paragraph">Some stories may require a subscription to read.</p>
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<div class="wp-block-columns cm-reduce-padding is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph"><strong>Newsom oversaw big changes</strong> to housing policy. What does CA have to show for it? // <a href="https://calmatters.org/housing/2026/12/gavin-newsom-housing-homelessness-policies/">CalMatters</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>New CA law bans sale of</strong> weight-loss and muscle-building supplements to minors // <a href="https://calmatters.org/health/2026/12/muscle-building-supplement-ban-minors-california-2027/">CalMatters</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Where you can go</strong> to see elephant seals giving birth right now // <a href="https://www.kqed.org/news/12115348/three-spots-in-northern-california-to-see-elephant-seals-giving-birth-right-now">KQED</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Charges filed</strong> over SoCal’s mountain of trash // <a href="https://laist.com/news/climate-environment/illegal-trash-dumping-adobe-mountain-vandalism-charges">LAist</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Ex-mayor of Oakland</strong> convicted of bribery // <a href="https://oaklandside.org/2026/12/22/thao-trial-verdict-duongs-jones-oakland-corruption/?utm_medium=email&amp;utm_campaign=OAK_News_Alert122226%3AThao-trial-verdict&amp;utm_source=ActiveCampaign&amp;utm_content=Guilty%3A+Sheng+Thao+convicted+of+bribery" data-type="link" data-id="https://oaklandside.org/2026/12/22/thao-trial-verdict-duongs-jones-oakland-corruption/?utm_medium=email&amp;utm_campaign=OAK_News_Alert122226%3AThao-trial-verdict&amp;utm_source=ActiveCampaign&amp;utm_content=Guilty%3A+Sheng+Thao+convicted+of+bribery">Oaklandside</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>New</strong> <strong>federal</strong> <strong>child</strong> <strong>care</strong> <strong>rules</strong> would cut funds for immigrants, pay stay-at-home parents // <a href="https://www.latimes.com/world-nation/story/2026-12-21/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children">Los Angeles Times</a> (paywall)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>When</strong> <strong>shelter</strong> <strong>can</strong> <strong>change</strong> <strong>a</strong> <strong>life</strong>, someone must choose. How does Sacramento decide? // <a href="https://www.abridged.org/news/sacramento-priority-housing-process/">Abridged</a> (free)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>CA</strong> <strong>sues</strong> <strong>DraftKings</strong> for allegedly running illegal sports betting platform // <a href="https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform">The Guardian</a> (free)</p>
+</div>
+</div>
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+
+
+
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518944</post-id><dc:modified>Tue, 22 Dec 2026 17:19:19 -0800</dc:modified>	</item>
+		<item>
+		<title>Un juez de inmigración despedido revisó su último caso. Esto es lo que descubrió</title>
+		<link>https://calmatters.org/calmatters-en-espanol/2026/12/juez-de-inmigracion-despedido-ultimo-caso/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Wendy Fry]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 13:57:10 +0000</pubDate>
+				<category><![CDATA[CalMatters en Español]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518990</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="683" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?fit=1024%2C683&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person in a dark suit and tie stands beside tall library windows, with sunlight illuminating their face and rows of books in the background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?fit=1024%2C683&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Jeremiah Johnson figura entre los 135 jueces de inmigración que han sido despedidos desde el inicio del segundo mandato del presidente Trump. Viajó a Centroamérica para informarse sobre su último caso.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="683" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?fit=1024%2C683&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person in a dark suit and tie stands beside tall library windows, with sunlight illuminating their face and rows of books in the background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-03.jpg?fit=1024%2C683&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">This article is also available in English. <a href="?p=518903">Read it here</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Hace poco más de un año, Jeremiah Johnson era juez de inmigración en San Francisco.</p>
+
+
+
+<p class="wp-block-paragraph"> El 21 de noviembre de 2025, poco después de conceder asilo a una familia guatemalteca, recibió un correo electrónico informándole de su despido. Ni siquiera tuvo tiempo de imprimir la carta antes de que su ordenador fuera desconectado remotamente y tuviera que recoger sus pertenencias.</p>
+
+
+
+<p class="wp-block-paragraph"> Según la Asociación Nacional de Jueces de Inmigración, la administración Trump ha despedido al menos a 135 jueces <a href="https://calmatters.org/tag/immigration/" target="_blank" rel="noreferrer noopener">de inmigración</a> , y al menos otros 100 han aceptado indemnizaciones por despido voluntario, han dimitido o se han jubilado, de los aproximadamente 700 jueces que había en todo el país cuando el presidente <a href="https://calmatters.org/tag/donald-trump/" target="_blank" rel="noreferrer noopener">Donald Trump</a> asumió el cargo.</p>
+
+
+
+<p class="wp-block-paragraph"> Desde que fue despedido, Johnson ha recorrido la ruta migratoria en sentido inverso, desde la frontera entre Estados Unidos y México hasta una aldea remota en las tierras altas de Guatemala, para encontrar a los familiares de la última persona a la que concedió asilo.</p>
+
+
+
+<p class="wp-block-paragraph"> Su libro sobre su experiencia, <em>Flowers for Lorenzo</em> , será publicado por Beacon Press en otoño de 2027. Actualmente es director del Instituto Habeas en la Facultad de Derecho de la Universidad de California en San Francisco.</p>
+
+
+
+<p class="wp-block-paragraph">Antes de las fiestas decembrinas, hablamos con Johnson sobre cómo se veía el tribunal de inmigración desde el estrado, la presión a la que se enfrentan los jueces actualmente y lo que descubrió en Guatemala.</p>
+
+
+
+<p class="wp-block-paragraph"> <em>Esta entrevista ha sido editada para mayor brevedad y claridad.</em></p>
+
+
+
+<p class="wp-block-paragraph"><strong>P: ¿Cómo era el día a día en el tribunal de inmigración <strong>hace poco más de un año</strong>?</strong></p>
+
+
+
+<p class="wp-block-paragraph"> Hace un año, antes de mi destitución y despido, la situación era increíblemente estresante. La carga de trabajo podía ser abrumadora.</p>
+
+
+
+<p class="wp-block-paragraph"> Recuerdo despertarme a las 4 de la mañana y prepararme para ir a trabajar, y mi esposa me preguntó: &#8220;¿Qué te quita el sueño?&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph"> Bueno, aquí tenemos a un chico detenido al que el gobierno acusa de estar vinculado con los talibanes. Y lo único que tenemos es esta única prueba, una carta sin firmar del FBI, frente a un testimonio que afirma que no pertenece a los talibanes y que estos lo matarán. Es una decisión que hay que tomar en una hora. O es talibán y nos va a hacer daño, o lo matarán.</p>
+
+
+
+<p class="wp-block-paragraph"> Era ese tipo de caso que te quita el sueño: &#8220;¿Y si lo hago bien? ¿Y si me equivoco?&#8221; Y encima saber que tienes que hacer seis de esos al día.</p>
+
+
+
+<p class="wp-block-paragraph"> <strong>P: Cuéntame cómo fue el día en que te enteraste de que te habían despedido.</strong></p>
+
+
+
+<p class="wp-block-paragraph"> Por alguna razón, mi agenda del viernes por la tarde fue normal. Cargada, pero normal. Así que estaba teniendo un buen día. Al final salí a tomar un chai latte para almorzar. Regresé y escuché mi caso individual esa tarde. Se trataba de una familia de cuatro personas de Guatemala… Les concedí la solicitud de asilo y el gobierno renunció a la apelación. Las últimas palabras que pronuncié en el estrado fueron: «Se les ha concedido asilo en los Estados Unidos. Esta decisión es definitiva. Bienvenidos a los Estados Unidos».</p>
+
+
+
+<p class="wp-block-paragraph"> Luego subí a ver a mi jueza adjunta principal de inmigración, Julie Nelson. Mientras charlábamos, una asistente legal supervisora asomó la cabeza en el despacho y nos dijo que otros dos jueces habían sido despedidos. Nos miramos con consternación e incredulidad. Incluso nuestra jueza supervisora desconocía los despidos de ese día.</p>
+
+
+
+<p class="wp-block-paragraph">Abrí mi cimputadora, tenía Outlook abierto y había un mensaje. Estoy casi seguro de que el asunto decía &#8220;Terminación&#8221;. Era un PDF, una carta, y no contenía nada más sustancial que &#8220;el fiscal general decidió destituirte&#8221;, sin ninguna razón ni causa. Ni siquiera tuve tiempo de imprimir la carta. El ordenador se apagó automáticamente en cuanto la abrí.</p>
+
+
+
+<p class="wp-block-paragraph">En 2025, los jueces tenían sus despachos listos para irse. … Me negué a ceder ante ese miedo, incluso hasta el último día. Conservé mi despacho. Así que empaqué. Amigos y colegas vinieron a ayudarme a empacar.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="975" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?resize=780%2C975&#038;ssl=1" alt="Una persona con chaqueta de traje azul marino y corbata estampada está sentada con las manos apoyadas en el regazo en una biblioteca con poca luz, con una luz que ilumina un lado de su rostro." class="wp-image-518364" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?resize=819%2C1024&amp;ssl=1 819w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?resize=240%2C300&amp;ssl=1 240w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?resize=768%2C960&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?resize=1229%2C1536&amp;ssl=1 1229w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?resize=1200%2C1500&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?resize=780%2C975&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?resize=400%2C500&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05.jpg?w=1600&amp;ssl=1 1600w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121626-Jeremiah-Johnson-MO-CM-05-819x1024.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption"> Jeremiah Johnson, exjuez de inmigración de San Francisco y director del Instituto Habeas de la Facultad de Derecho de la Universidad de California en San Francisco, en la facultad de derecho el 16 de diciembre de 2026. Foto de Manuel Orbegozo para CalMatters.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph"> <strong>P: Probablemente, la mayor preocupación del público ahora mismo sea la influencia indebida que se ejerce sobre los jueces que permanecen en sus cargos. ¿Qué debería saber el público al respecto?</strong></p>
+
+
+
+<p class="wp-block-paragraph">La influencia indebida es real. Siempre hemos defendido un tribunal de inmigración independiente y sólido. Estructuralmente, bajo el Departamento de Justicia simplemente no funciona.</p>
+
+
+
+<p class="wp-block-paragraph"> Un juez debe tener autoridad independiente para tomar decisiones. Esa es la función de un juez, y si uno no está de acuerdo con su decisión, puede apelar. Existe un procedimiento. Ese es el estado de derecho. Pero si el fiscal es el mismo que el juez, y el poder ejecutivo manipula el sistema mediante presiones indebidas, eso debería preocupar a todos los estadounidenses. Eso no es un sistema judicial. Eso no es un sistema de tribunales de inmigración.</p>
+
+
+
+<p class="wp-block-paragraph"> Si esta administración puede hacer esto con los tribunales de inmigración, ¿qué impide que puedan hacerlo con los jueces de la Seguridad Social? El pueblo estadounidense debería estar preocupado porque el poder ejecutivo se inmiscuye en las funciones judiciales. Se trata de funciones judiciales, y deberían ser independientes.</p>
+
+
+
+<p class="wp-block-paragraph"> <strong>P: ¿Quiénes sustituirán a los jueces despedidos y qué debería saber la gente sobre cómo se les elige, cómo se les contrata y el proceso de selección?</strong></p>
+
+
+
+<p class="wp-block-paragraph"> Mi mayor preocupación es que no hubo la formación, la tutoría ni la evaluación que yo recibí, ni las que recibieron muchos jueces experimentados, los jueces que han sido despedidos.</p>
+
+
+
+<p class="wp-block-paragraph"> También hay personas con muy poca experiencia en inmigración. Esos jueces pueden ser excelentes jueces con otro tipo de experiencia, y lo hemos visto. Pero cuando la mayoría proviene de la fiscalía o del Departamento de Seguridad Nacional, con poca experiencia o formación en inmigración, eso es problemático.</p>
+
+
+
+<p class="wp-block-paragraph"> Muchos de estos nuevos jueces también participan de forma remota. Por lo tanto, el nuevo juez remoto no puede acercarse al juez experimentado y decirle: «Tengo este problema» o «¿Cómo manejo este caso?». Si todos los jueces están aislados, participando de forma remota, tampoco se trata de un sistema judicial. Todo está diseñado para agilizar los procesos y no para tomar decisiones legítimas.</p>
+
+
+
+<p class="wp-block-paragraph"> <strong>P: ¿Por qué viajó a Guatemala para reconstruir su último caso y qué aprendió de esa experiencia?</strong></p>
+
+
+
+<p class="wp-block-paragraph"> Pensé en las personas que habían comparecido ante mí y en mi capacidad para conectar con ellas en la sala del tribunal, escuchar sus historias y brindarles el respeto y la dignidad que merecen, independientemente del resultado. Me di cuenta de que habían viajado largas distancias para llegar a la Sala 24 y contar su historia. ¿Cómo serían nuestras interacciones si yo no fuera el juez y ellos no fueran necesariamente los solicitantes de asilo?</p>
+
+
+
+<p class="wp-block-paragraph"> Así que terminé yendo primero a la frontera sur de Estados Unidos, simplemente tratando de comprender el viaje de los migrantes. Fui a Tapachula, México, la frontera entre Guatemala y México, la puerta de entrada para los migrantes. Conocí a cubanos que habían sido deportados a un tercer país, México. Conocí a haitianos que se dirigían al norte. Y terminé continuando mi viaje hacia el sur, a ese pueblo en las tierras altas de Guatemala.</p>
+
+
+
+<p class="wp-block-paragraph"> Además, en ese momento, Stephen Miller publicó en X que todo el mundo sabe que las solicitudes de asilo son falsas. Si sigues escuchando eso de tu superior, por un segundo piensas: «Un momento, ¿acaso no soy yo quien recibe esa información?».</p>
+
+
+
+<p class="wp-block-paragraph"> <strong>P: ¿Qué encontraste allí?</strong></p>
+
+
+
+<p class="wp-block-paragraph"> Cuando llegué a ese pueblo, encontré a los padres del solicitante de asilo. Y al ver la cicatriz en la barbilla del padre, la misma que se mencionaba en la declaración, me di cuenta de que esto era real.</p>
+
+
+
+<p class="wp-block-paragraph"> Esta es una familia de Guatemala, y el genocidio de 1982. Estos pueblos y aldeas fueron arrasados, quemados.</p>
+
+
+
+<p class="wp-block-paragraph"> Pero el ataque que dio origen al caso de asilo fue&#8230; El solicitante de asilo y su hermano pequeño estaban sacando agua de un pozo cuando fueron atacados por ladinos, guatemaltecos no indígenas, por motivos raciales. El solicitante de asilo escapó, pero su hermano pequeño no. Fue asesinado allí mismo, en ese pozo. En el momento en que mencioné su nombre, vi a la familia con lágrimas en los ojos y temblorosos, hablando de su hijo. Y pensé: &#8220;Esto es real&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph"> Recorrimos el cementerio y vimos el nombre del hermano, cuya fecha coincidía con la del ataque según la declaración. Comprendí que lo que hice aquel día de noviembre estuvo bien. Sé que lo que hice durante los últimos ocho años estuvo bien. Así que deposité flores en su tumba y le rendí homenaje. Sentía que debía hacerlo.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518990</post-id><dc:modified>Wed, 23 Dec 2026 05:57:11 -0800</dc:modified>	</item>
+	</channel>
+</rss>
