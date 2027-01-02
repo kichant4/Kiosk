@@ -1,0 +1,1595 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>CalMatters</title>
+	<atom:link href="https://calmatters.org/feed/" rel="self" type="application/rss+xml" />
+	<link>https://calmatters.org/</link>
+	<description>California, explained</description>
+	<lastBuildDate>Fri, 01 Jan 2027 13:00:00 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://calmatters.org/wp-content/uploads/2025/12/cropped-calmatters-favicon-32x32.png</url>
+	<title>CalMatters</title>
+	<link>https://calmatters.org/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">163013142</site>	<item>
+		<title>Here&#8217;s what Californians should expect in 2027</title>
+		<link>https://calmatters.org/politics/2027/01/ca-2027-outlook/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Richard Procter]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+				<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[California Budget]]></category>
+		<category><![CDATA[criminal justice]]></category>
+		<category><![CDATA[environment]]></category>
+		<category><![CDATA[homelessness]]></category>
+		<category><![CDATA[Housing]]></category>
+		<category><![CDATA[Xavier Becerra]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518409</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="681" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?fit=1024%2C681&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An adult carries a young child on their shoulders as soap bubbles float through the air at an outdoor community event, with palm trees and a clear blue sky in the background." decoding="async" fetchpriority="high" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=1024%2C681&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=768%2C511&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=1536%2C1022&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=1200%2C799&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=780%2C519&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=400%2C266&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?fit=1024%2C681&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>CalMatters' reporters weigh in on the economy, environment, housing and more for 2027. ]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="681" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?fit=1024%2C681&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An adult carries a young child on their shoulders as soap bubbles float through the air at an outdoor community event, with palm trees and a clear blue sky in the background." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=1024%2C681&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=768%2C511&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=1536%2C1022&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=1200%2C799&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=780%2C519&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?resize=400%2C266&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/07/071026_MacArthur-Park_SN_CM_38.jpg?fit=1024%2C681&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">CalMatters&#8217; reporters weigh in on the economy, environment, housing and more for 2027. </p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">The calendar has flipped, 2026 is gone, 2027 is here, goodbye holiday parties, hello New Year&#8217;s Resolutions. Californians have a lot on their mind: the affordability (or lackethereof) of basically everything, the state&#8217;s seemingly perpetual housing crisis, insurance, wildfires, El Niño, how Nvidia CEO Jensen Huang&#8217;s libido will affect their 401(k)&#8217;s. </p>
+
+
+
+<p class="wp-block-paragraph">Here&#8217;s what CalMatters&#8217; reporters  see on the horizon for 2027. </p>
+
+
+
+<h2 id="h-xavier-becerra" class="wp-block-heading">Xavier Becerra</h2>
+
+
+
+<p class="wp-block-paragraph">While Gov. Gavin Newsom’s signature style was ambition, Gov.-elect Xavier Becerra is measured and reluctant to make specific promises. He’ll immediately inherit the utilities’ financial situation and a mandate to lower Californians’ power bills. He’s given few hints about policy priorities but has signaled an interest in more aggressively regulating AI, and has said he wants to maintain Medi-Cal coverage for everyone who’s on it, despite federal cuts and state deficits.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Jeanne Kuang</em></p>
+
+
+
+<h2 id="h-economy" class="wp-block-heading">Economy </h2>
+
+
+
+<p class="wp-block-paragraph">How <a href="https://calmatters.org/economy/2026/11/blue-wave-california-economy/">a majority-Democrat Congress deals with the president</a> will help determine whether some industries can continue to expect elevated costs of doing business — right before Thanksgiving, the administration said it would impose <a href="https://apnews.com/article/trump-tariffs-china-european-union-367083ea32f71fd7f70029ba7df66bf0">new tariffs</a> — or whether some entrepreneurs <a href="https://calmatters.org/economy/2026/03/sba-loans-green-card-holders/">can start a business at all</a>. Stricter rules around technology might burst what is widely considered to be an AI bubble; that would mean less <a href="https://calmatters.org/economy/technology/2026/01/california-tech-tax-revenue/">tax revenue</a>, which would be bad news for the <a href="https://calmatters.org/politics/2026/11/california-budget-economic-outlook/">state budget</a>. It would also affect markets boosted by AI, like <a href="https://www.kqed.org/forum/2010101915202/sf-renters-face-buyout-offers-and-evictions-as-ai-boom-sends-prices-soaring">housing</a>. Also on our watch list: rising electricity costs, the effort to reduce <a href="https://calmatters.org/economy/2026/09/wildfire-liability-bill-dies-without-a-vote-on-final-day-of-session/">utilities’ liability for wildfires</a> and how the <a href="https://calmatters.org/politics/2026/11/california-election-2026-insurance-commissioner/">new insurance commissioner</a> will affect the property insurance market.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Levi Sumagaysay</em></p>
+
+
+
+<h2 id="h-housing" class="wp-block-heading">Housing</h2>
+
+
+
+<p class="wp-block-paragraph">All eyes are on Becerra. When a crowded field of Democrats were competing last summer to replace Newsom, all the candidates, Becerra included, jumped <a href="https://calmatters.org/politics/2026/05/california-governor-housing-2026-yimby/">aboard the pro-construction bandwagon</a>. But governor-elect Becerra’s precise policy views are <a href="https://www.sacbee.com/news/politics-government/capitol-alert/article317130243.html">not always clear</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Nor is the new Legislature’s. With 27 <a href="https://www.thecentersquare.com/california/article_3f36525b-9649-48ca-9ef5-7cfff1a8f905.html">new members incoming</a>, the branch’s particular policy preferences are hard to predict. But after so many of last year’s efforts went down in narrow defeat, expect certain members to pick up where they left off.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Ben Christopher</em></p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?resize=780%2C519&#038;ssl=1" alt="A view from afar of construction workers as they work on the framing of a house under construction." class="wp-image-511383" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/080326_EATON_FIRE_REBUILD_CM_35-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="(max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Construction in a residential area that was burned during the Eaton Fire in 2025, in Altadena, on Aug. 3, 2026. Photo by Jules Hotz for CalMatters</figcaption></figure>
+
+
+
+<h2 id="h-homelessness" class="wp-block-heading">Homelessness</h2>
+
+
+
+<p class="wp-block-paragraph">Much of how California responds to homelessness in 2027 depends on the <a href="https://calmatters.org/housing/homelessness/2026/11/xavier-becerra-homeless-strategy/">approach</a> of Gov.-elect <a href="https://calmatters.org/tag/xavier-becerra/">Becerra</a>.</p>
+
+
+
+<p class="wp-block-paragraph">California likely will continue <a href="https://calmatters.org/housing/2026/11/hud-mixed-status-lawsuit/">fighting</a> the policies of President Donald Trump&#8217;s administration. We’ll also see the rollout of $11.25 billion in <a href="https://calmatters.org/housing/homelessness/2026/10/prop-1-housing-bond/">affordable housing funds</a> for low-income and homeless Californians, thanks to <a href="https://calmatters.org/politics/2026/11/california-election-2026-props-1-37/">Prop. 1</a>. We may see more money used for sober housing as a <a href="https://calmatters.org/housing/homelessness/2026/09/sober-housing-haney/">new law</a> takes effect, and 2027 may bring a larger focus on <a href="https://calmatters.org/housing/homelessness/2026/03/homelessness-prevention-pilot/">preventing homelessness</a> – a stated priority of Becerra’s and the <a href="https://calmatters.org/housing/homelessness/2026/06/legislature-homelessness-bills-2026/">focus</a> of <a href="https://calmatters.digitaldemocracy.org/bills/b-29628">new legislation</a>.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Marisa Kendall</em></p>
+
+
+
+<h2 id="h-education" class="wp-block-heading">Education </h2>
+
+
+
+<p class="wp-block-paragraph">California will have a new state superintendent after <a href="https://calmatters.digitaldemocracy.org/officials/tony-thurmond-p-72">Tony Thurmond</a> termed out. In November, voters elected Richard Barrera, a former member of the San Diego Unified school board and <a href="https://calmatters.org/education/k-12-education/2026/05/ca-superintendent-election-2026/">a favorite of the California Teachers Association</a>, the state’s largest teachers union.</p>
+
+
+
+<p class="wp-block-paragraph">Education advocates will also be looking to see who incoming Gov. Xavier Becerra appoints as education commissioner, and how that person may transform a system that’s been mired in bureaucracy.</p>
+
+
+
+<p class="wp-block-paragraph">“It’s an extraordinary opportunity to rethink how the whole system works,” said Ed Manansala, superintendent of El Dorado County. “We need to … create a more focused and coherent system.”</p>
+
+
+
+<p class="wp-block-paragraph">Although Democrats will take control of Congress in January, President Trump can still use executive power, so California’s universities may continue to fight over immigration enforcement and challenges to their funding. The midterm elections brought an even stronger Democratic coalition to the statehouse, and voters approved state and local bonds that could pump money into higher education facilities. With the growth of AI and a massive <a href="https://calmatters.org/economy/technology/2026/05/california-went-big-on-canvas-the-worst-happened/">cybersecurity incident with Canvas</a> still in recent memory, campuses may need to reconsider their cybersecurity in 2027.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Carolyn Jones and Adam Echelman</em></p>
+
+
+
+<h2 id="h-health" class="wp-block-heading">Health</h2>
+
+
+
+<p class="wp-block-paragraph">Next year certain <a href="https://calmatters.org/health/2026/08/medi-cal-the-cut-what-to-do-help/">Medi-Cal enrollees must meet federal work requirements</a> and renew every six months, which researchers say could push more than 1 million eligible people off of coverage.</p>
+
+
+
+<p class="wp-block-paragraph">In July, <a href="https://calmatters.org/health/2026/10/california-medi-cal-asset-limit-cut/">seniors and people with disabilities must keep savings below $21,000</a> in order to qualify for Medi-Cal. Some legal immigrants, including refugees, will lose coverage, and unauthorized immigrants will lose dental benefits and owe premiums.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.org/health/2026/09/california-governor-healthcare-plans-2026/">Gov.-elect Becerra has floated corporate taxes</a> to reverse some cuts but health spending continues to <a href="https://lao.ca.gov/Publications/Report/5214">grow faster than other state programs</a>.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Kristen Hwang</em></p>
+
+
+
+<h2 id="h-environment" class="wp-block-heading">Environment</h2>
+
+
+
+<p class="wp-block-paragraph">How California will pay the growing costs of preparing for, fighting and recovering from wildfires remains an open question. After a last-minute scramble to negotiate Newsom’s <a href="https://calmatters.org/politics/2026/08/newsom-wildfire-utility-liability-package/">proposal to reduce</a> what utilities pay after sparking fires, lawmakers effectively killed a <a href="https://calmatters.org/politics/2026/08/final-legislature-wildfire-deal-newsom/">compromise</a> that legislative leaders said <a href="https://calmatters.org/economy/2026/09/wildfire-liability-bill-dies-without-a-vote-on-final-day-of-session/">failed to deliver</a> meaningful change.</p>
+
+
+
+<p class="wp-block-paragraph">Newsom’s Delta tunnel project failed to clear <a href="https://calmatters.org/environment/2026/05/newsom-california-delta-tunnel-water/">its remaining hurdles</a> before the holidays, but state water regulators <a href="https://calmatters.org/environment/water/2026/10/newsom-california-bay-delta-agreements/">greenlit the departing governor’s signature water plan</a>, which overhauls how farms and cities take water from the Sacramento-San Joaquin Delta. Opponents fear it will doom the Delta. But longtime supporters — the federal government and powerful water agencies — protested that it was too restrictive. Its future, and funding, are now at risk.</p>
+
+
+
+<p class="wp-block-paragraph">Next year, El Niño will test California’s readiness for flooding and sea level rise, and bring longstanding concerns over <a href="https://calmatters.org/environment/water/2026/10/california-dam-safety-audit-enforcement/">dam safety</a>, <a href="https://calmatters.org/environment/water/2026/10/central-valley-california-levee-maintenance/">aging levees</a> and <a href="https://calmatters.org/environment/climate-change/2026/11/california-el-nino-flood-insurance-delta-isleton/">insurance gaps</a> to the fore. As federal disaster aid shrinks, California will be on the hook for funding and managing recovery more than ever.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Rachel Becker</em></p>
+
+
+
+<h2 id="h-justice" class="wp-block-heading">Justice</h2>
+
+
+
+<p class="wp-block-paragraph">Gov.-elect Becerra committed to honoring death sentence commutations if they’re allowed by the California Supreme Court. Prosecutors and crime victims are suing to block them.</p>
+
+
+
+<p class="wp-block-paragraph">Becerra may face pressure to continue closing prisons to save money in a period of projected state budget deficits. He also likely will be pressed to boost pay and benefits for police after Newsom vetoed a bill that would have sweetened their pensions.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Nigel Duara</em></p>
+
+
+
+<h2 id="h-immigration" class="wp-block-heading">Immigration</h2>
+
+
+
+<p class="wp-block-paragraph">New state laws on private detention, including a 25% tax on private detention facilities, take effect Jan. 1, even as the federal government now owns three of California’s largest centers. The DMV owes state lawmakers a draft plan by February for monitoring how shared driver data is used. The big fight is moving to immigration courts, where more than a quarter of California’s immigration judges were fired, retired, or quit after January 2025.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Wendy Fry</em></p>
+
+
+
+<h2 id="h-technology" class="wp-block-heading">Technology</h2>
+
+
+
+<p class="wp-block-paragraph">Near the end of the year, the governor <a href="https://calmatters.org/economy/technology/2026/11/newsom-touts-ai-kill-switch/">signalled that enacting further&nbsp;AI regulation</a> could become key to his anticipated presidential run, including empowering state officials to order emergency shutdowns of AI systems.</p>
+
+
+
+<p class="wp-block-paragraph">Then there was the state budget. Even as the AI business entered an unmistakable boom, legislators fretted late in 2026 that its abrupt end could mean <a href="https://calmatters.org/politics/2026/11/california-budget-economic-outlook/">severe budget shortfalls</a>, potentially starting in the next fiscal year.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Ryan Tate</em></p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" decoding="async" width="780" height="520" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?resize=780%2C520&#038;ssl=1" alt="A silhouetted person points upward with one finger, framed by glass display cases illuminated with red and blue lights and reflections overhead." class="wp-image-515784" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091626-AI-Infra-Conference-MO-CM-15-1024x683.jpg?w=370&amp;ssl=1 370w" sizes="(max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">An attendee stands next to small-scale model of a data center displayed by Clivet, a company specializing in cooling-solutions for data centers, at the AI Infra Summit in Santa Clara on Sept. 16, 2026. Photo by Manuel Orbegozo for CalMatters</figcaption></figure>
+
+
+
+<h2 id="h-the-state-budget" class="wp-block-heading">The state budget </h2>
+
+
+
+<p class="wp-block-paragraph">The financial situation remains deeply challenging for Becerra. The stock market has been volatile, and state spending continues to outpace revenue growth, leading to long-term deficits up to $35 billion annually, <a href="https://calmatters.org/politics/2026/11/california-budget-economic-outlook/">legislative analysts warned in November</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Many painful healthcare cuts Newsom delayed will also take effect in 2027 unless Becerra finds enough funding to reverse them.</p>
+
+
+
+<p class="wp-block-paragraph">Becerra has said little about his budget priorities. Our first look will come when he presents his first budget proposal in January.</p>
+
+
+
+<p class="has-text-align-right wp-block-paragraph"><em>— Yue Stella Yu</em></p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518409</post-id><dc:modified>Tue, 22 Dec 2026 16:39:01 -0800</dc:modified>	</item>
+		<item>
+		<title>The new California laws that could affect your life in 2027</title>
+		<link>https://calmatters.org/newsletter/new-california-laws-for-2027/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Lynn La]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Newsletters]]></category>
+		<category><![CDATA[WhatMatters]]></category>
+		<category><![CDATA[California Legislature]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?post_type=newspack_nl_cpt&#038;p=518816</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Lawmakers and their family members sit in front of wooden desks in the main are of a legislative room as reporters stand on the side. The room is adorned with beiges walls and a green carpet." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>A spate of new California laws will go into effect Friday, with measures that will influence what you eat, how you can be buried, what your social media apps look like and more. For the lowdown on these new policies, read our coverage about laws related to: The hourly minimum wage A new tax on [&#8230;]]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Lawmakers and their family members sit in front of wooden desks in the main are of a legislative room as reporters stand on the side. The room is adorned with beiges walls and a green carpet." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="height:16px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=780%2C519&#038;ssl=1" alt="Lawmakers and their family members sit in front of wooden desks in the main are of a legislative room as reporters stand on the side. The room is adorned with beiges walls and a green carpet." class="wp-image-518011" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Assm-Swearing-in_FG_CM_14-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Lawmakers and visitors gather on the Assembly floor at the state Capitol in Sacramento on Dec. 7, 2026. Photo by Fred Greaves for CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">A spate of new California laws will go into effect Friday, with measures that will influence what you eat, how you can be buried, what your social media apps look like and more.</p>
+
+
+
+<p class="wp-block-paragraph">For the lowdown on these new policies, read our coverage about laws related to:</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://calmatters.org/politics/2026/12/new-law-california-minimum-wage/">The hourly minimum wage</a></li>
+
+
+
+<li><a href="https://calmatters.org/economy/2026/12/new-law-to-tax-software-in-california/">A new tax on software</a></li>
+
+
+
+<li><a href="https://calmatters.org/health/2026/12/booster-seat-law-california/">Booster seat and seatbelt rules for kids</a></li>
+
+
+
+<li><a href="https://calmatters.org/economy/technology/2026/12/new-california-law-to-curb-teen-social-media-addiction/">Teens’ social media usage</a></li>
+
+
+
+<li><a href="https://calmatters.org/health/2026/12/muscle-building-supplement-ban-minors-california-2027/">Banning protein powders for minors</a></li>
+
+
+
+<li><a href="https://calmatters.org/justice/2026/12/child-marriage-ban-new-law-2/">Banning marriage for minors</a></li>
+
+
+
+<li><a href="https://calmatters.org/health/2026/12/food-additive-ban/">Chemicals and additives in popular foods</a></li>
+
+
+
+<li><a href="https://calmatters.org/environment/2026/12/california-plastic-law-fees-deadline-2027/">Plastic waste in packaging</a></li>
+
+
+
+<li><a href="https://calmatters.org/economy/technology/2026/12/new-law-aims-to-protect-californians-from-data-center-costs/">Data centers’ affect on utility bills</a></li>
+
+
+
+<li>Allowing Californians to <a href="https://calmatters.org/justice/2026/12/no-kings-act-cases/">sue immigration agents</a></li>
+
+
+
+<li><a href="https://calmatters.org/politics/2026/12/california-ice-electric-shock-gloves-2/">Immigration agents’ use of electric shock gloves</a></li>
+
+
+
+<li><a href="https://calmatters.org/housing/homelessness/2026/12/new-rv-law-2027/">Towing RVs parked on Los Angeles and Alameda streets</a></li>
+
+
+
+<li><a href="https://calmatters.org/environment/2026/12/human-composting-california-2027/">Human composting</a>, a kind of back-to-earth burial</li>
+
+
+
+<li>Prohibiting fees for <a href="https://calmatters.org/economy/2026/12/new-law-bans-fees-for-veterans-benefits/">helping veterans obtain disability benefits</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">On Monday state lawmakers will convene in Sacramento to begin the new legislative session in earnest. We&#8217;re anticipating legislators in the next year will weigh new proposals on reining in artificial intelligence, holding utilities accountable for the wildfires their equipment ignites and addressing California’s high cost of living.</p>
+
+
+
+<p class="wp-block-paragraph">To stay up to date, CalMatters’ <a href="https://digitaldemocracy.calmatters.org/">Digital Democracy</a> database uses the latest technologies so that Californians can understand their state government and create more accountability for politicians. The platform lets users get to know each of the state’s 120 legislators and explains this year’s policy agenda. You can also instantly find any word uttered in a public hearing, every vote cast, every bill introduced and every dollar donated. <a href="https://digitaldemocracy.calmatters.org/">Check it out</a>.</p>
+
+
+
+<p class="wp-block-paragraph">And to see what your Sacramento lawmaker is up to at the Capitol, sign up for our personalized weekly newsletter, <a href="https://calmatters.org/my-legislator/">My Legislator</a>.</p>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<p class="wp-block-paragraph"><strong>Only two days left to have your gift tripled in the CalMatters Year-End Drive.</strong> Power our unbiased, free and fearless reporting that helps Californians tackle our biggest issues, together. <a href="https://give.calmatters.org/campaign/863189/donate?c_src=newsletter&amp;c_src2=whatmatters-promo">Please give</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<h3 class="wp-block-heading has-text-align-center" id="h-other-stories-you-should-know" style="font-size:20px;text-transform:uppercase">Other Stories You Should Know</h3>
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<div style="height:32px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-1" class="wp-block-heading" style="font-size:24px">How did Newsom do?</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="520" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=780%2C520&#038;ssl=1" alt="Gov. Gavin Newsom leaves the stage after addressing attendees at his inauguration for a second term at the Plaza de California in Sacramento on Jan. 6, 2023. Photo by Rahul Lal, CalMatters" class="wp-image-286389" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=1568%2C1046&amp;ssl=1 1568w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/010623-Newsom-Inauguration-RL-CM-06-1024x683.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Gov. Gavin Newsom leaves the stage after addressing attendees at his second inauguration at the Plaza de California in Sacramento on Jan. 6, 2023. Photo by Rahul Lal, CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">Gov.-elect Xavier Becerra will begin his inauguration Sunday with a two-day celebration and block party. But before California ushers in the new boss, CalMatters takes a look back at the wins and losses left behind by his predecessor, Gov. Gavin Newsom.</p>
+
+
+
+<p class="wp-block-paragraph">During his eight years in office, Newsom put forward bold plans — of varying success — to improve the state’s <a href="https://calmatters.org/health/mental-health/2026/12/newsom-mental-health-laws/">mental health care system</a>, <a href="https://calmatters.org/politics/2026/12/newsom-legacy-climate-environment/">address climate change</a>, overhaul California’s <a href="https://calmatters.org/justice/2026/12/how-gavin-newsom-changed-criminal-justice/">criminal justice system</a>, <a href="https://calmatters.org/housing/2026/12/gavin-newsom-housing-homelessness-policies/">reduce homelessness while boosting housing</a> and more.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.org/politics/2026/12/how-gavin-newsom-changed-california/" data-type="link" data-id="https://calmatters.org/politics/2026/12/how-gavin-newsom-changed-california/">Read more</a> about Newsom’s legacy in our roundup. And send us a message to let us know whether you think his record will help or hurt if he runs for president at <a href="mailto:whatmatters@calmatters.org">whatmatters@calmatters.org</a>.</p>
+</div>
+</div>
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-2" class="wp-block-heading" style="font-size:24px">Join CalMatters’ mission while your gift has triple the impact</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?resize=780%2C519&#038;ssl=1" alt="A person with long black hair and wearing glasses and a gray blazer leans down while they talk to a small group of people seated at a table during an event." class="wp-image-518783" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/102224_VotingMattersLafayette_FM_CM_16-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Kristen Go speaks with attendees at CalMatters’ VotingMatters event at the Contra Costa County Library in Lafayette on Oct. 22, 2024. Photo by Florence Middleton for CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph"><strong><em>From CalMatters Editor in Chief Kristen Go:</em></strong></p>
+
+
+
+<p class="wp-block-paragraph">I’m asking you to support our nonprofit newsroom with a donation before the new year so your gift can have triple the impact.</p>
+
+
+
+<p class="wp-block-paragraph">Millions of Californians turned to CalMatters to stay informed throughout this election year. Now, a new governor takes office. And California lawmakers will be making decisions impacting your quality of life and your taxpayer dollars. We’ll be ready for it all — starting with live coverage of Becerra’s inauguration and a 100-day plan to look at his first months on the job.</p>
+
+
+
+<p class="wp-block-paragraph">We’ll continue centering our work in public service and accountability: Helping you and millions more Californians understand how the state and its government work, how public decisions affect your lives and how you can be engaged.</p>
+
+
+
+<p class="wp-block-paragraph">Be part of that with a gift to our independent, free and nonprofit newsroom before the new year.</p>
+
+
+
+<p class="wp-block-paragraph">Please, <a href="https://giving.classy.org/campaign/863189/donate?c_src=newsletter&amp;c_src2=whatmattersitem-12-30">give now</a>.</p>
+</div>
+</div>
+
+
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+
+
+
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518816</post-id><dc:modified>Tue, 29 Dec 2026 16:36:31 -0800</dc:modified>	</item>
+		<item>
+		<title>Catch up quick on these new California laws taking effect in 2027</title>
+		<link>https://calmatters.org/politics/2026/12/new-california-laws-for-2027/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Adam Ashton]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 13:05:00 +0000</pubDate>
+				<category><![CDATA[Capitol]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Health Care]]></category>
+		<category><![CDATA[Immigration]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519181</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A lawmaker sits at their desk working while other lawmakers in the background stand and talk amid rows of desks in a legislative room decorated with white chandeliers and beige and green fixtures." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Some new California laws are meant to make you feel safer, like the guidelines for how to make sure your kid is buckled safely in the car. Others confront pressing issues, including a new one governing how teens use social media. And some of them cause you to pause and think about your values, such [&#8230;]]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A lawmaker sits at their desk working while other lawmakers in the background stand and talk amid rows of desks in a legislative room decorated with white chandeliers and beige and green fixtures." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">Some new California laws are meant to make you feel safer, like the guidelines for how to make sure <a href="https://calmatters.org/health/2026/12/booster-seat-law-california/">your kid is buckled safely in the car</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Others confront pressing issues, including a new one governing how <a href="https://calmatters.org/economy/technology/2026/12/new-california-law-to-curb-teen-social-media-addiction/">teens use social media</a>.</p>
+
+
+
+<p class="wp-block-paragraph">And some of them cause you to pause and think about your values, such as the law that will allow human composting as a burial option.</p>
+
+
+
+<p class="wp-block-paragraph">Gov. Gavin Newsom signed hundreds of bills this year. These are among the new laws that take effect Jan. 1 and could affect your life.</p>
+
+
+
+<h2 id="health" class="wp-block-heading">Health</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Ban on food additives</strong>: Four ingredients commonly used in candy and other sweets will be <a href="https://calmatters.org/health/2026/12/food-additive-ban/">prohibited under a new law</a>. Several companies have already changed their recipes to comply.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>ID checks for dietary supplements</strong>: California is banning the sale of <a href="https://calmatters.org/health/2026/12/muscle-building-supplement-ban-minors-california-2027/" target="_blank" rel="noreferrer noopener">weight-loss and muscle-building supplements to minors</a>, a measure meant to protect teenage boys facing pressure to bulk up.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Medi-Cal adjustments:</strong> California and the federal government are <a href="https://calmatters.org/health/2026/12/medi-cal-work-requirements-2027-changes/" target="_blank" rel="noreferrer noopener">making changes to Medi-Cal</a> that likely will reduce access to the health insurance program for lower-income families. They include capping enrollment for immigrants without legal residency and adding a work requirement.</p>
+
+
+
+<h2 id="data-centers-and-artificial-intelligence" class="wp-block-heading">Data centers and artificial intelligence</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>New social media rules for teens:</strong> A law shaped by worries about teens’ mental health will block social media companies from offering young people <a href="https://calmatters.org/economy/technology/2026/12/new-california-law-to-curb-teen-social-media-addiction/" target="_blank" rel="noreferrer noopener">features like autoplay and the infinite scroll</a>. Tech companies are suing to block the law.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Utility rates and data centers:</strong> Newsom signed several new laws related to data centers and artificial intelligence, including one meant to protect <a href="https://calmatters.org/economy/technology/2026/12/new-law-aims-to-protect-californians-from-data-center-costs/" target="_blank" rel="noreferrer noopener">utility ratepayers from seeing sharp increases in their bills</a> as more data centers come online.</p>
+
+
+
+<h2 id="public-safety" class="wp-block-heading">Public safety</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Tougher penalties for DUIs:</strong> Prompted by a CalMatters investigation, Newsom signed four laws to <a href="https://calmatters.org/investigation/2026/09/california-new-dui-laws-2026/">crack down on dangerous drivers</a>. One makes it easier to charge drivers with murder if they have a previous DUI arrest.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Does your tween need a booster seat?</strong> A new law includes a five-step test to determine if it’s safe for kids ages 8 to 15 or who meet the height requirements to ride in a car without a booster seat. <a href="https://calmatters.org/health/2026/12/booster-seat-law-california/">Here’s what you need to know about it</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Ban child marriage:</strong> California is joining 17 other states in prohibiting <a href="https://calmatters.org/justice/2026/12/child-marriage-ban-new-law-2/" target="_blank" rel="noreferrer noopener">people under age 18 from getting married</a>. The new law caps a nine-year effort in the Legislature to ban underage marriages.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>RVs owned by homeless people:</strong> A new law gives leaders in Los Angeles and Alameda counties power to destroy <a href="https://calmatters.org/housing/homelessness/2026/12/new-rv-law-2027/" target="_blank" rel="noreferrer noopener">more recreational vehicles towed off the streets</a>.</p>
+
+
+
+<h2 id="your-wallet" class="wp-block-heading">Your wallet</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>New tax on software:</strong> California is following dozens of other states in <a href="https://calmatters.org/economy/2026/12/new-law-to-tax-software-in-california/">taxing software like Salesforce and Photoshop</a> as a service. It could raise billions of dollars a year.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Veterans benefits:</strong> The state is cracking down on private companies that charge former military service members fees for <a href="https://calmatters.org/economy/2026/12/new-law-bans-fees-for-veterans-benefits/" target="_blank" rel="noreferrer noopener">helping them obtain disability benefits</a> from the Department of Veterans Affairs. At least two companies are suing to stop the law.</p>
+
+
+
+<h2 id="environment" class="wp-block-heading">Environment</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Back to earth burial:</strong> Starting Jan. 1, Californians can choose human composting, which turns <a href="https://calmatters.org/environment/2026/12/human-composting-california-2027/" target="_blank" rel="noreferrer noopener">a body into soil in about two months</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Plastic packaging limits:</strong> A new law mandates that businesses use less plastic in packaging, but <a href="https://calmatters.org/environment/2026/12/california-plastic-law-fees-deadline-2027/" target="_blank" rel="noreferrer noopener">they say they have no way to comply</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>A break for classic car owners:</strong> Jay Leno scored a victory in the Capitol when Newsom signed a law <a href="https://calmatters.org/environment/2026/12/lenos-law-california-smog-checks-2027/" target="_blank" rel="noreferrer noopener">phasing out smog checks</a> for qualifying collector cars from the 1976 through 1985 models.</p>
+
+
+
+<h2 id="immigration" class="wp-block-heading">Immigration</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Ban on electric gloves:</strong> Alarmed by reports of Immigration and Customs Enforcement buying electric shock gloves, California Democrats <a href="https://calmatters.org/politics/2026/12/california-ice-electric-shock-gloves-2/">passed a law prohibiting their use</a> over the objections of law enforcement leaders.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Suing immigration agents:</strong> The No Kings Act was one of the most talked-about bills in the Legislature this year. It’s meant to allow <a href="https://calmatters.org/justice/2026/12/no-kings-act-cases/" data-type="link" data-id="https://calmatters.org/justice/2026/12/no-kings-act-cases/" target="_blank" rel="noreferrer noopener">anyone to sue federal officers</a> over alleged civil rights violations.</p>
+
+
+
+<h2 id="education" class="wp-block-heading">Education</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Limits on child sex abuse lawsuits</strong>: After schools and government agencies paid millions of dollars each to settle child sex abuse lawsuits, a <a href="https://calmatters.org/politics/2026/08/school-sex-abuse-lawsuit-relief/">new law</a> requires older survivors to present “clear and convincing” evidence and show that the entity had “actual knowledge” of the abuse. The new requirements apply to survivors over age 40 and those with cases prior to 2024.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519181</post-id><dc:modified>Wed, 30 Dec 2026 07:47:45 -0800</dc:modified>	</item>
+		<item>
+		<title>California toddlers in aid program get 90 cents a day for produce. White House says that’s too much</title>
+		<link>https://calmatters.org/commentary/2026/12/california-toddlers-wic-produce-cuts/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Juhee Dalal]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[California Divide]]></category>
+		<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[children-and-youth]]></category>
+		<category><![CDATA[food insecuity]]></category>
+		<category><![CDATA[food stamps]]></category>
+		<category><![CDATA[U.S. Congress]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518536</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Congress and the White House may cut funding for fresh produce purchases for low-income women and their babies and young children. ]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=18%2C12&amp;ssl=1 18w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2025/10/071119_Cal-Fresh-Farmers-Market_CM_03.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<div class="wp-block-group cm-author-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+<p class="cm-detail-03 wp-block-paragraph">Guest Commentary written by</p>
+
+
+
+<div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="780" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=780%2C780&#038;ssl=1" alt="" class="wp-image-516584 size-full" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=1024%2C1024&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=60%2C60&amp;ssl=1 60w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=800%2C800&amp;ssl=1 800w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=600%2C600&amp;ssl=1 600w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=400%2C400&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=200%2C200&amp;ssl=1 200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?resize=780%2C780&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2.jpg?w=1116&amp;ssl=1 1116w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/juhee_photo_2-2-1024x1024.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /></figure><div class="wp-block-media-text__content">
+<h3 id="h-name" class="wp-block-heading">Juhee Dalal</h3>
+
+
+
+<p class="wp-block-paragraph">Juhee Dalal works in health care analytics and is a public health graduate student at UC Berkeley.</p>
+</div></div>
+</div></div>
+
+
+
+<p class="wp-block-paragraph">Twenty-seven dollars. That’s how much a California toddler on a federal nutrition program gets each month to <a href="https://myfamily.wic.ca.gov/Home/FruitsVegBenefits" target="_blank" rel="noreferrer noopener">pay for fruits and vegetables</a>. About 90 cents a day.</p>
+
+
+
+<p class="wp-block-paragraph">A pregnant or postpartum parent gets $48 a month in the program, and a parent breastfeeding a child receives $53.</p>
+
+
+
+<p class="wp-block-paragraph">For the second year in a row, Washington wants to cut the program called WIC, or the Special Supplemental Nutrition Program for Women, Infants, and Children.</p>
+
+
+
+<p class="wp-block-paragraph">The 2027 White House budget would roll WIC funding back to its pre-2024 level: roughly <a href="https://www.usda.gov/sites/default/files/documents/FY-2027-Chapter-34-FNS.pdf" target="_blank" rel="noreferrer noopener">$10 a month for a child</a>, a 62% cut, and <a href="https://www.eatingwell.com/wic-fruit-vegetable-benefit-cuts-11947845">$13 for a pregnant, postpartum or breastfeeding parent,</a> a 75% cut. The Center on Budget and Policy Priorities estimates the White House plan would strip $1.4 billion in produce purchasing power nationwide.</p>
+
+
+
+<p class="wp-block-paragraph">Since the president’s budget request last spring, the House has passed an agriculture appropriations bill that <a href="https://www.cbpp.org/blog/house-agriculture-bill-underfunds-wic-cuts-fruit-and-vegetable-benefit-and-fails-to-make" target="_blank" rel="noreferrer noopener">cuts $141 million from 5.4 million WIC participants</a>, a 10% reduction in the produce program.</p>
+
+
+
+<p class="wp-block-paragraph">Under the White House proposal, <a href="https://www.cbpp.org/blog/for-second-year-in-a-row-trump-budget-seeks-to-slash-wic-fruit-and-vegetable-benefits-for" data-type="link" data-id="https://www.cbpp.org/blog/for-second-year-in-a-row-trump-budget-seeks-to-slash-wic-fruit-and-vegetable-benefits-for" target="_blank" rel="noreferrer noopener">$212 million would be cut from 827,000 WIC participants</a> in California — more than any other state. The House plan would <a href="https://www.cbpp.org/blog/house-agriculture-bill-underfunds-wic-cuts-fruit-and-vegetable-benefit-and-fails-to-make" data-type="link" data-id="https://www.cbpp.org/blog/house-agriculture-bill-underfunds-wic-cuts-fruit-and-vegetable-benefit-and-fails-to-make" target="_blank" rel="noreferrer noopener">trim $21.8 million</a>. </p>
+
+
+
+<p class="wp-block-paragraph">The National WIC Association warns this is the <a href="https://www.nwica.org/press-releases/national-wic-association-denounces-trumps-proposed-cuts-to-wics-fruit-and-vegetable-benefits" target="_blank" rel="noreferrer noopener">first step toward deeper cuts</a>. Families getting fewer dollars for produce means they’ll buy less fresh healthy food and spend more on cheaper, less nutritious food.</p>
+
+
+
+<p class="wp-block-paragraph">I’ve spent several years analyzing health spending data. One trend always stands out: When out-of-pocket costs rise, <a href="https://calmatters.org/commentary/2025/12/calfresh-federal-law-california-families/">people buy less of what they need</a>, and people who have the least are usually impacted the most.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">Whether it’s prescription medicines or produce, if the benefit shrinks, these items just sit on the shelf.</p>
+
+
+
+<p class="wp-block-paragraph">Last year Congress rejected a cut to WIC, but evidently this problem will continue to resurface every year. Families, grocers and WIC agencies have to face this uncertainty year after year — if voters don’t urge Congress to protect the benefit.</p>
+
+
+
+<p class="wp-block-paragraph">Those who support cuts may consider them a fiscal responsibility. However, cutting funding reduces consumption of <a href="https://cdn.realfood.gov/DGA.pdf" target="_blank" rel="noreferrer noopener">foods recommended by the federal dietary guidelines</a>, which encourage people to eat more fruits and vegetables and less processed foods.</p>
+
+
+
+<p class="wp-block-paragraph">Making it harder for families to consume fresh produce doesn’t make them healthier. It does the opposite, especially for children. Dietary habits are formed at a young age, when <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10960187/" target="_blank" rel="noreferrer noopener">access to fresh fruit and vegetables is most needed</a>.</p>
+
+
+
+<p class="wp-block-paragraph">California produces about half the fruits, nuts and vegetables consumed in the United States. Yet there is a profound contradiction in this abundance: The <a href="https://calmatters.org/tag/farmworkers/">families who live and work closest</a> to these fruit and vegetable fields often <a href="https://calmatters.org/commentary/2026/05/farm-food-program-california-farmer/">are the ones facing the greatest barriers</a> to accessing them.</p>
+
+
+
+<p class="wp-block-paragraph">Those who help sustain our nation’s food supply should not be among the last to benefit from it.</p>
+
+
+
+<p class="wp-block-paragraph">So what can we do about it? Congress should make the right choice and prevent these benefit cuts by fully funding WIC in the 2027 budget, with no reductions.</p>
+
+
+
+<p class="wp-block-paragraph">And when Congress renews and updates the laws that set up federal child nutrition programs, it should write the current benefit levels and their annual inflation levels into law, so it’s no longer a debate every year.</p>
+
+
+
+<p class="wp-block-paragraph">Clearly 90 cents a day is not enough, and 33 cents a day is surely not enough given rising food costs.</p>
+
+
+
+<p class="wp-block-paragraph">A healthier America requires policies that remove barriers to health, rather than creating new ones.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518536</post-id><dc:modified>Wed, 23 Dec 2026 10:33:21 -0800</dc:modified>	</item>
+		<item>
+		<title>Becerra wants the rich to ‘pay their fair share.’ Will the Legislature do it?</title>
+		<link>https://calmatters.org/politics/2026/12/tax-the-rich-becerra-california-legislature/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Maya C. Miller]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Politics]]></category>
+		<category><![CDATA[California Legislature]]></category>
+		<category><![CDATA[economic inequality]]></category>
+		<category><![CDATA[Taxes]]></category>
+		<category><![CDATA[Xavier Becerra]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519128</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="683" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?fit=1024%2C683&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?fit=1024%2C683&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Incoming Gov. Xavier Becerra campaigned on the populist rally against the rich getting richer while working-class families struggle. But he’ll need the Legislature’s help, and so far no one has a concrete plan for how to make sure everyone ‘pays their fair share.’]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="683" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?fit=1024%2C683&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=1024%2C683&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=1536%2C1025&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/01142026_-FightForHealth_RA_CM_22.jpg?fit=1024%2C683&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">Incoming Gov. Xavier Becerra campaigned on the populist rally against the rich getting richer while working-class families struggle. But he’ll need the Legislature’s help, and so far no one has a concrete plan for how to make sure everyone ‘pays their fair share.’</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">Californians made clear in last month&#8217;s election that the cost of living is too high and they want state lawmakers to do something about it.</p>
+
+
+
+<p class="wp-block-paragraph">But despite clear marching orders from voters and <a href="https://calmatters.org/politics/elections/2026/11/diverse-california-legislature/">newly expanded supermajorities</a> in both the Senate and Assembly, state lawmakers have yet to release a roadmap for how they’ll go about leveling the playing field.</p>
+
+
+
+<p class="wp-block-paragraph">Incoming Gov.-elect Xavier Becerra says he’s all in on making companies such as Amazon and Walmart pay for mooching off taxpayers to fund their employees’ benefits. But he’s been tight-lipped when it comes to any specific policy solutions.</p>
+
+
+
+<p class="wp-block-paragraph">“If you&#8217;re paying at a tax rate in California that&#8217;s lower than the tax rate of a teacher, a firefighter, a nurse, a police officer, and you&#8217;re making way more money than they are, in my book, you&#8217;re not paying your fair share,” Becerra said last month in response to a question about how his administration planned to address wealth inequality.</p>
+
+
+
+<p class="wp-block-paragraph">“I intend to do everything I can to make sure people are paying their fair share.”</p>
+
+
+
+<p class="wp-block-paragraph">So, how will Becerra and the Legislature close the gap? Could low-income and middle-class Californians see tax cuts? Would lawmakers shrink existing tax credits for wealthier households? Would they raise state tax rates on investment income?</p>
+
+
+
+<p class="wp-block-paragraph">Maybe. Maybe not.</p>
+
+
+
+<p class="wp-block-paragraph">As Becerra said in November, “Why should we take anything off the table?”</p>
+
+
+
+<p class="wp-block-paragraph">The clearest concept lawmakers have proposed so far builds on <a href="https://calmatters.digitaldemocracy.org/bills/b-32366">a compromise to study the issue</a> that legislators and Gov. Gavin Newsom tucked into the budget last summer — a big step for Newsom, who for much of his governorship refused to even discuss tax increases.</p>
+
+
+
+<h2 id="the-fair-share-plan" class="wp-block-heading">The Fair Share plan</h2>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://www.gov.ca.gov/2026/07/08/governor-newsom-signs-legislation-to-ensure-corporations-pay-their-fair-share-protecting-vital-services-for-californians/">Fair Share for Big Corporations Act</a> requires the state Department of Finance to present by March 1 a blueprint for how to make California’s largest corporations pay to make up an <a href="https://calmatters.org/health/2026/08/the-cut-medi-cal-ripple-effects/">estimated $30 billion annually in federal cuts</a> to the Medi-Cal program, which provides health insurance to low-income residents and those with disabilities.</p>
+
+
+
+<p class="wp-block-paragraph">The plan echoes similar efforts in other states, <a href="https://newjerseymonitor.com/2026/06/30/nj-legislature-bill-employers-workers-medicaid/">such as New Jersey</a>, that charge large corporations whose workers qualify for taxpayer-funded health insurance.</p>
+
+
+
+<p class="wp-block-paragraph">“Fair Share is just one small tool that can help right the ship quickly,” said Sen. <a href="https://calmatters.digitaldemocracy.org/legislators/lola-smallwood-cuevas-p-51883">Lola Smallwood-Cuevas</a>, a Democrat from Los Angeles.</p>
+
+
+
+<p class="wp-block-paragraph">Smallwood-Cuevas said businesses that benefit from California’s workforce should provide workers with healthcare, not rely on taxpayers to fund it for them.</p>
+
+
+
+<p class="wp-block-paragraph">“If they do not want to roll up their sleeves, as profitable employers who do not provide affordable care, and they want to continue to pile these costs onto the California taxpayer,” she said, “we are going to have to take dramatic steps to make sure that this moves forward.”</p>
+
+
+
+<p class="wp-block-paragraph">Senate and Assembly Democratic leaders support the plan, but details are sparse on how lawmakers would impose the fee on companies.</p>
+
+
+
+<p class="wp-block-paragraph">Democratic Assembly Speaker <a href="https://calmatters.digitaldemocracy.org/legislators/robert-rivas-p-99252">Robert Rivas</a> was unavailable for an interview, his spokesperson Nick Miller said, but said in a statement that “the Assembly is committed to making sure corporations pay their fair share.”</p>
+
+
+
+<p class="wp-block-paragraph">Senate President Pro Tem <a href="https://calmatters.digitaldemocracy.org/legislators/monique-limon-p-10822">Monique Limón</a>, a Santa Barbara Democrat, was also unavailable for an interview. Her staff referred CalMatters to her previous support for a Fair Share contribution, an idea introduced by the Senate <a href="https://sd21.senate.ca.gov/news/2026/april/california-state-senate-unveils-foundation-future-budget-plan">during 2026 budget negotiations</a>.</p>
+
+
+
+<h2 id="closing-income-tax-loopholes" class="wp-block-heading">Closing income tax loopholes?</h2>
+
+
+
+<p class="wp-block-paragraph">Still, the Fair Share plan doesn’t address the larger issue that Becerra argued on the campaign trail: that many high-income earners in California effectively pay a smaller share of their income in taxes than middle- and working-class California families.</p>
+
+
+
+<p class="wp-block-paragraph">Becerra has yet to provide concrete evidence that such a trend exists, but he said in November that he will ask state budget analysts to figure out which taxpayers likely are paying a lower rate.</p>
+
+
+
+<p class="wp-block-paragraph">California’s income tax system is designed to be progressive, meaning on paper, higher income earners should be paying a larger percentage of their income in taxes. But some high earners are able to lower their effective tax rate through big deductions for local property taxes, charitable contributions and business expenses.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?resize=780%2C519&#038;ssl=1" alt="Xavier Becerra stands in front of a colorful wall display with messages about health care, reproductive rights and protecting trans kids." class="wp-image-504802" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/060126-Beccera-PPH-MG-CM-04-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Gov.-elect Xavier Becerra says he wants to address wealth inequality, but hasn&#8217;t shared any plans. Photo by Miguel Gutierrez Jr., CalMatters</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Kayla Kitson, a senior policy fellow at the left-leaning California Budget and Policy Center said because the state doesn’t track effective tax rates, experts would need to evaluate individual taxpayer data and determine “the characteristics of taxpayers who are more likely to pay a lower rate,’” Kitson said.</p>
+
+
+
+<p class="wp-block-paragraph">California Democrats lag behind their counterparts in New York, where Gov. Kathy Hochul, a <a href="https://www.politico.com/newsletters/new-york-playbook-pm/2026/12/10/hochuls-moderate-populism-01205070">self-described</a> “radically moderate populist,” has already announced a move to raise taxes on some high-income earners and corporations to <a href="https://www.governor.ny.gov/news/governor-hochul-announces-plan-establish-permanent-funding-universal-child-care">create a universal childcare program</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Hochul&#8217;s plan, which she announced in <a href="https://nypost.com/2026/12/07/opinion/gov-hochul-why-im-raising-taxes-on-businesses-and-the-wealthy-to-expand-free-childcare/">a New York Post op-ed</a>, would generate an estimated $3 billion annually by cutting an existing tax credit claimed by high earners and raising the highest corporate tax rate. New York state’s three highest tax brackets, between 9% to 11%, primarily target people who earn more than $1 million and are still lower than California’s top tax rate of 13.3%.</p>
+
+
+
+<p class="wp-block-paragraph">Meanwhile, New York City Mayor Zohran Mamdani, a Democratic socialist, wants state lawmakers to go even further and <a href="https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--">approve his plan</a> to hike local taxes on the wealthiest New Yorkers. The city, which charges a local income tax on residents, cannot legally raise that tax without approval from the legislature and the governor.</p>
+
+
+
+<p class="wp-block-paragraph">Under Mamdani’s plan, individuals who earn between $1 million and $2.5 million would see taxes increase by 2 percentage points, while those earning more than $2.5 million would see a 3 percentage point increase. Mamdani also proposed a 2% increase in the top corporate tax rate, plus a 1% boost for unincorporated businesses that earn more than $1 million, such as large law firms and hedge funds.</p>
+
+
+
+<p class="wp-block-paragraph">Californians have consistently said they prefer to pay lower taxes and have a government that provides fewer services, according to Mark Baldassare, survey director for the nonprofit Public Policy Institute of California.</p>
+
+
+
+<p class="wp-block-paragraph">“It makes many Californians nervous to hear that someone else is getting taxed, because they could be next,” Baldassare said. The threat of ‘you’re next,’ he argued, is ultimately what spooked voters into killing Proposition 40, the proposed 5% wealth tax on California billionaires.</p>
+
+
+
+<p class="wp-block-paragraph">But he said one takeaway from the 2026 ‘blue tsunami’ could be, “it’s OK to raise taxes on the wealthy.” More than 60% of California voters <a href="https://calmatters.org/education/2026/11/california-prop-3-election-day/">approved Proposition 3</a>, which permanently extended taxes on high-income earners that generate about $5 billion annually to fund K-12 schools.</p>
+
+
+
+<p class="wp-block-paragraph">Smallwood-Cuevas acknowledged that overhauling California’s income tax structure would take years, saying Fair Share is an attainable starting point. But she emphasized that California needed to “realign, rebalance and redistribute” its resources if it truly wants to tackle wealth inequality.</p>
+
+
+
+<p class="wp-block-paragraph">“I have never seen a more united message from the voters, and that is: ‘We need economic change, and we need it now, and we&#8217;ve waited far too long for it,’” she said.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519128</post-id><dc:modified>Wed, 23 Dec 2026 15:15:25 -0800</dc:modified>	</item>
+		<item>
+		<title>Una nueva ley de California restringe el uso de guantes de descarga eléctrica por parte del ICE. ¿La avalarán las cortes?</title>
+		<link>https://calmatters.org/calmatters-en-espanol/2026/12/ley-california-guantes-de-descarga-electrica-ice/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Nadia Lathan]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 22:48:28 +0000</pubDate>
+				<category><![CDATA[CalMatters en Español]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519227</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person in a jailer uniform holds up a black-gloved hand in an office, in front of a black-and-white American flag with a blue stripe down the center." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>En California, a partir del 1 de enero, los agentes federales de inmigración y la policía local tienen prohibido usar guantes que administren descargas eléctricas dolorosas. Se prevé que la nueva ley enfrente impugnaciones judiciales.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person in a jailer uniform holds up a black-gloved hand in an office, in front of a black-and-white American flag with a blue stripe down the center." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">This article is also available in English. <a href="?p=518774">Read it here</a>.</p>
+
+
+
+<p class="wp-block-paragraph">A partir del lunes, los agentes federales de inmigración tendrán prohibido usar en California unos guantes de descarga eléctrica novedosos, similares a las pistolas Taser, luego de que el Departamento de Seguridad Nacional <a href="https://calmatters.org/politics/2026/08/california-ice-electric-shock-gloves/">decidiera comprar miles de estos dispositivos</a> como parte de la amplia campaña de represión migratoria del gobierno de Trump.</p>
+
+
+
+<p class="wp-block-paragraph">Este verano, la agencia otorgó más de 16 millones de dólares a la empresa Compliant Technologies, con sede en Kentucky, para la fabricación de 6,000 pares de guantes. El Emisor de Voltaje de Salida Baja Generado (GLOVE, por sus siglas en inglés) está equipado con un botón que administra descargas eléctricas dolorosas a través de las palmas de las manos.</p>
+
+
+
+<p class="wp-block-paragraph"> Los modelos más recientes del producto funcionan con una aplicación para smartphone y están disponibles en varias tallas. La empresa promociona los guantes como un dispositivo no letal diseñado para reducir la tensión en ciertas situaciones, y su contrato con ICE le exige entregarlos a principios del próximo año.</p>
+
+
+
+<p class="wp-block-paragraph"> Un <a href="https://www.pbs.org/newshour/nation/shock-gloves-purchased-by-ice-cause-pain-compliance-and-fear-army-study-found">estudio del Ejército de EE. UU. de 2024 reveló</a> que quienes recibieron descargas eléctricas con los guantes experimentaron dolor, fatiga y miedo a ser tocados nuevamente. Su uso no se ha probado fuera de los centros penitenciarios, y los críticos argumentan que no hay suficiente evidencia para afirmar que sean seguros.</p>
+
+
+
+<p class="wp-block-paragraph"> En septiembre, el gobernador Gavin Newsom firmó <a href="https://calmatters.digitaldemocracy.org/bills/b-30557">el Proyecto de Ley 2760 de la Asamblea,</a> uno de los últimos intentos de los demócratas por limitar las actividades del Servicio de Inmigración y Control de Aduanas (ICE) en California. Newsom ya había firmado leyes similares que prohibían a los agentes federales usar mascarillas y los obligaban a identificarse, pero ambas fueron <a href="https://www.sacbee.com/news/politics-government/capitol-alert/article318164598.html">anuladas por los tribunales</a> tras las impugnaciones legales presentadas por la administración Trump. Se prevé que la prohibición de los guantes eléctricos enfrente un escrutinio legal similar.</p>
+
+
+
+<p class="wp-block-paragraph"> El senador estadounidense por California, Alex Padilla, expresó preocupaciones similares sobre los guantes cuando presentó un proyecto de ley a principios de este mes junto con el senador estadounidense Cory Booker de Nueva Jersey para prohibir estos dispositivos en todo el país.</p>
+
+
+
+<p class="wp-block-paragraph"> “El uso de guantes con descargas eléctricas y dispositivos similares para infligir dolor, inmovilizar a las personas o forzar su cumplimiento es una práctica abusiva que no tiene cabida en las fuerzas del orden federales”, declaró Padilla en un comunicado.</p>
+
+
+
+<p class="wp-block-paragraph"> Según la nueva ley, los departamentos de policía estatales y locales también tienen prohibido usar estos dispositivos. La Asociación de Alguaciles del Estado de California y otros grupos policiales se opusieron firmemente al proyecto de ley y argumentaron que los guantes eran una alternativa más segura para controlar a personas rebeldes en comparación con las armas de fuego, por ejemplo.</p>
+
+
+
+<p class="wp-block-paragraph"> Pero es improbable que tal mandato sobreviva a los desafíos legales. Esto se debe a que la constitución prohíbe a los gobiernos estatales decirle al gobierno federal lo que puede o no puede hacer, explicó Leslie Gielow Jacobs, profesora de derecho de la Universidad del Pacífico.</p>
+
+
+
+<p class="wp-block-paragraph"> “¿Tiene California la autoridad para detener las prácticas del ICE? Creo que, en general, no la tienen”, dijo Jacobs.</p>
+
+
+
+<p class="wp-block-paragraph"> El mes pasado, un juez federal dictaminó que la prohibición del uso de mascarillas en California era inconstitucional, argumentando que el estado no tenía autoridad para regular a los funcionarios federales.</p>
+
+
+
+<p class="wp-block-paragraph"> Al preguntársele sobre los desafíos legales que probablemente enfrentará la prohibición de los guantes con descarga eléctrica, la asambleísta <a href="https://calmatters.digitaldemocracy.org/legislators/lashae-sharp-collins-187430">LaShae Sharp-Collins</a> de San Diego, autora del proyecto de ley, dijo que no le preocupaba, afirmando que la legislación se trataba más que nada de un mensaje.</p>
+
+
+
+<p class="wp-block-paragraph"> “Podría ser cuestionado, y eso está bien”, dijo. “Sé que hago esto desde una posición de protección, para asegurarme de que nuestras comunidades sean escuchadas”.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519227</post-id><dc:modified>Tue, 29 Dec 2026 14:48:29 -0800</dc:modified>	</item>
+		<item>
+		<title>Bosques de algas marinas en la costa de San Diego perecen en mares calentados por El Niño: &#8220;Es como si talaran una selva tropical&#8221;</title>
+		<link>https://calmatters.org/calmatters-en-espanol/2026/12/bosques-de-algas-marinas-san-diego-mueren/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Deborah Brennan]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 22:41:32 +0000</pubDate>
+				<category><![CDATA[CalMatters en Español]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=519219</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An underwater view of dead and denuded stalked kelp plants bleaching turf algae on an ocean floor." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Los bosques de algas marinas han desaparecido, junto con los erizos de mar, las estrellas de mar y los abulones, en un &#34;desastre generacional&#34; para la vida marina frente a la costa de San Diego.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An underwater view of dead and denuded stalked kelp plants bleaching turf algae on an ocean floor." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_03.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<p class="wp-block-paragraph">This article is also available in English. <a href="?p=519061">Read it here</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Hace unos meses, densas frondas de algas marinas se extendían por el océano frente a las costas de San Diego, formando una cubierta sobre el lecho marino.</p>
+
+
+
+<p class="wp-block-paragraph"> Ahora, restos de ramas rotas cubren el fondo marino: los últimos vestigios de las algas gigantes que perecieron este otoño en aguas inusualmente cálidas. Poblaciones enteras de erizos y estrellas de mar desaparecieron con ellas, en lo que un biólogo marino denomina un “desastre generacional”.</p>
+
+
+
+<p class="wp-block-paragraph"> “Lo que antes era un frondoso bosque de algas ya no es un bosque”, dijo Ed Parnell, investigador del Instituto Scripps de Oceanografía de la UC San Diego. “Es como si hubieran talado una selva tropical. En algunas zonas parece que ha explotado una bomba”.</p>
+
+
+
+<p class="wp-block-paragraph">Las algas gigantes de La Jolla y Point Loma conforman el bosque de algas más extenso y continuo de la costa oeste, con una extensión de 7.3 millas cuadradas hasta la primavera pasada. Esta especie es una de las algas de crecimiento más rápido, alcanzando hasta dos pies de altura por día. La mayoría alcanza entre 50 y 80 pies de longitud, pero los ejemplares más grandes pueden llegar a medir 100 pies o más.</p>
+
+
+
+<p class="wp-block-paragraph"> A pesar de su crecimiento prodigioso, las algas gigantes han languidecido durante más de una década en medio del cambio climático y el calentamiento de las aguas oceánicas. </p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=780%2C519&#038;ssl=1" alt="Vista submarina de plantas de algas marinas muertas y anémonas fresa en un arrecife a 60 pies de profundidad en el océano." class="wp-image-519018" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_02-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption"> Plantas de algas marinas muertas con tallo y anémonas fresa en un arrecife a 18 metros de profundidad frente a Point Loma, San Diego, el 23 de noviembre de 2026. Fotografía de Ed Parnell, Instituto Scripps de Oceanografía.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph"> “Con cada episodio de El Niño, la recuperación ha sido cada vez menor”, dijo Parnell.</p>
+
+
+
+<p class="wp-block-paragraph"> Kris Alberts, un pescador aficionado de Carlsbad, presenció cómo los bosques de algas marinas desaparecían este año.</p>
+
+
+
+<p class="wp-block-paragraph"> “Frente a la costa de Point Loma, las algas suelen ser tan densas que con la marea baja ni siquiera se puede navegar a través de ellas, porque se atascan en la hélice”, dijo.</p>
+
+
+
+<p class="wp-block-paragraph"> Recientemente, notó que la parte superior de la cubierta vegetal había desaparecido. “No vimos ninguna en la superficie, ni en el sonar. Fue una extinción total”.</p>
+
+
+
+<p class="wp-block-paragraph"> Según Parnell, el fenómeno de El Niño extremo de este invierno ha provocado que la temperatura del agua de mar frente a las costas de San Diego sea entre 10 y 20 grados superior a lo normal, y que las temperaturas del océano hayan batido récords casi a diario desde septiembre.</p>
+
+
+
+<p class="wp-block-paragraph"> Eso somete a las plantas a estrés térmico y, además, las priva de nitrógeno, que necesitan para crecer. Las algas prefieren aguas con temperaturas entre 54 y 59 grados Fahrenheit. Este año, el océano se ha mantenido obstinadamente por encima de los 70 grados Fahrenheit.</p>
+
+
+
+<p class="wp-block-paragraph"> Eso no tardó en causar estragos en los lechos de algas marinas.</p>
+
+
+
+<p class="wp-block-paragraph"> “Las algas gigantes comenzaron a verse muy afectadas en agosto debido a las temperaturas tan cálidas”, dijo Parnell. “Y a mediados de septiembre ya no quedaba una cubierta de algas significativa en la superficie, solo unas pocas frondas dispersas”.</p>
+
+
+
+<p class="wp-block-paragraph"> Según Parnell, no solo desapareció la cubierta vegetal, sino que también se deterioró el sotobosque de algas: &#8220;Nunca había visto este tipo de mortalidad&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph"> A medida que las algas se marchitaban, los animales marinos que dependían de ellas también perecieron. Los erizos de mar, una especie muy apreciada en la pesca en California, han desaparecido.</p>
+
+
+
+<p class="wp-block-paragraph"> En una inmersión reciente, Parnell dijo: “No vi ni un solo erizo de mar. Ya no quedan erizos de mar, ni estrellas de mar, ni pepinos de mar”. </p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=780%2C519&#038;ssl=1" alt="" class="wp-image-519017" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/KELP-DIE-OFF_EP_CM_01-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption"> Un erizo de mar morado muerto en el fondo marino de Point Loma, San Diego, el 23 de noviembre de 2026. Fotografía de Ed Parnell, Instituto Scripps de Oceanografía.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph"> Luke Halmay, buceador especializado en erizos de mar de San Diego, contó que en agosto el agua estaba tan caliente que sudaba incluso con el traje de neopreno puesto. Su reloj de buceo registró temperaturas superiores a los 24 grados Celsius en el fondo: más cálidas que en la superficie. En cuestión de semanas, el bosque de algas colapsó, junto con sus habitantes.</p>
+
+
+
+<p class="wp-block-paragraph"> “Tengo una foto de agosto y se ve como el Acuario Birch, lleno de vida y exuberante”, dijo. “En dos semanas, todo había desaparecido”.</p>
+
+
+
+<p class="wp-block-paragraph"> En octubre, dijo, &#8220;veía erizos de mar con cicatrices y con las espinas desprendiéndose&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph"> Otros buceadores comerciales de erizos de mar en San Diego han dejado de bucear y se esfuerzan por encontrar otras especies, comentó Halmay. Él planea buscar erizos en la isla de San Nicolás, frente a Ventura, a pesar del largo viaje y el alto precio de la gasolina. Y espera que algunos reaparezcan después de que el fenómeno de El Niño disminuya.</p>
+
+
+
+<p class="wp-block-paragraph"> “Espero que hayan viajado muy lejos y que simplemente estén esperando a que pase la tormenta.”</p>
+
+
+
+<p class="wp-block-paragraph"> Los erizos de mar rojos, muy apreciados en los mercados de sushi, han desaparecido, al igual que la variedad púrpura, más pequeña, según Parnell. Estos animales, de crecimiento lento, pueden vivir hasta 50 años en el sur de California, e incluso más en aguas más frías, de acuerdo con <a href="https://www.aquariumofpacific.org/onlinelearningcenter/species/red_sea_urchin">el Acuario del Pacífico</a> . Además, pueden tardar hasta 10 años en alcanzar el tamaño adecuado para su consumo, añadió Parnell.</p>
+
+
+
+<p class="wp-block-paragraph"> “Estamos hablando de una pesquería que desaparecerá por completo durante la próxima década, o incluso más tiempo”, dijo. “La velocidad de este desastre no tiene precedentes en California, y especialmente en San Diego”.</p>
+
+
+
+<p class="wp-block-paragraph"> Las estrellas de mar también han desaparecido, dejando al ecosistema marino sin depredadores importantes. Y el abulón, otra especie de pesca comercial muy popular, “ya se ha visto afectado”, dijo Parnell. Mientras tanto, el colapso de los bosques de algas marinas tiene repercusiones en otras partes de la comunidad marina.</p>
+
+
+
+<p class="wp-block-paragraph"> Las algas gigantes proporcionan alimento a los animales que habitan en los profundos cañones marinos, mientras que los peces se alimentan de organismos más pequeños que se adhieren a sus filamentos. Las frondas de algas que llegan a la orilla sirven de refugio a gusanos y crustáceos, que a su vez alimentan a las aves migratorias.</p>
+
+
+
+<p class="wp-block-paragraph"> El exceso de calor atrapado en el océano no se disipará pronto, por lo que la inestabilidad ecológica que ha generado persistirá. Lo mejor que pueden hacer los científicos es monitorear su declive e intentar fomentar el crecimiento de algas marinas en áreas protegidas, como la Reserva Marina Estatal de South La Jolla. Otros investigadores de Scripps están estudiando variedades de algas tolerantes al calor y métodos para cultivarlas y acelerar su recuperación.</p>
+
+
+
+<p class="wp-block-paragraph"> “No solo estamos haciendo un seguimiento de lo que sucede en el agua, sino que también estamos recolectando algas marinas y llevándolas al laboratorio, y estamos evaluando su sensibilidad a la temperatura”, escribió Jennifer Smith, ecóloga marina de Scripps.</p>
+
+
+
+<p class="wp-block-paragraph"> Aunque las algas gigantes pueden regenerarse en un año, la persistencia de aguas cálidas podría impedirlo. Además, otras especies marinas que coexisten con ellas no se recuperarán tan rápido, explicó Parnell.</p>
+
+
+
+<p class="wp-block-paragraph"> “Hemos perdido piezas importantes del ecosistema con este fenómeno de El Niño”, dijo. “Hemos dejado fuera de juego a actores clave”.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">519219</post-id><dc:modified>Tue, 29 Dec 2026 14:41:33 -0800</dc:modified>	</item>
+		<item>
+		<title>CalMatters stories led to new laws and brought voters together in 2026</title>
+		<link>https://calmatters.org/newsletter/impact-new-laws-voter-guide/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Lynn La]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Newsletters]]></category>
+		<category><![CDATA[WhatMatters]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?post_type=newspack_nl_cpt&#038;p=518964</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A collage grid with various images overlayed on top of a blue and yellow gradient. The images include photos of lawyers, the California state capitol, an elementary-age student, a semi-truck, a courtroom, incarcerated people and a chemical container." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>CalMatters reporters aim to cover stories in the state that keep you safer, protect your rights, expand your access to state government and bolster your voice as a California voter. Among our most notable initiatives this year, our investigation into dangerous drivers who are allowed to stay on the road led to the biggest legislative [&#8230;]]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A collage grid with various images overlayed on top of a blue and yellow gradient. The images include photos of lawyers, the California state capitol, an elementary-age student, a semi-truck, a courtroom, incarcerated people and a chemical container." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="height:16px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=780%2C519&#038;ssl=1" alt="A collage grid with various images overlayed on top of a blue and yellow gradient. The images include photos of lawyers, the California state capitol, an elementary-age student, a semi-truck, a courtroom, incarcerated people and a chemical container." class="wp-image-518487" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121826_CM-Impact_AH_CM_02-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">Illustration by Adriana Heldiz, CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">CalMatters reporters aim to cover stories in the state that keep you safer, protect your rights, expand your access to state government and bolster your voice as a California voter.</p>
+
+
+
+<p class="wp-block-paragraph">Among our most notable initiatives this year, our investigation into dangerous drivers who are allowed to stay on the road led to the biggest legislative crackdown on DUIs in 20 years, spurring 17 bills with four becoming law.</p>
+
+
+
+<p class="wp-block-paragraph">Other impact from our reporting in 2026:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Legislators passed a new law to fill a regulatory gap CalMatters uncovered after a chemical storage tank nearly exploded in Orange County: Facilities storing the chemical weren’t required by state or federal law to have an emergency plan.</li>
+
+
+
+<li>Legislators passed a new law requiring local agencies to release 911 recordings and records from privately-run immigration detention facilities, after our reporting on alleged sexual assaults at the Otay Mesa Detention Center.</li>
+
+
+
+<li>The state passed new laws to help improve CARE Court, including one that lets first responders ask their county to refer people into the program, after a CalMatters investigation found the program reached far fewer people than Gov. Gavin Newsom’s administration initially anticipated.</li>
+
+
+
+<li>Legislators passed two new laws to limit counties’ use of low-pay contracts with private attorneys, following our probe that revealed that public defender offices statewide lack the investigators who are often the best protection against wrongful convictions.</li>
+
+
+
+<li>UCLA and UC Berkeley disclosed new details about direct payments made to student athletes after CalMatters sued the universities to obtain the information.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">We also expanded our Voter Guide this year to feature the state’s first-ever statewide ballot lookup tool and hosted 75 live events to bring together thousands of Californians for in-person conversations about the ballot.</p>
+
+
+
+<p class="wp-block-paragraph">And we’re not done yet: Next year you’ll read more investigative reporting, see more short-form video and documentaries, and learn more about the challenges that face California. Our annual conference, Ideas Festival, is also growing to three cities in 2027: Los Angeles, Sacramento and San Francisco.</p>
+
+
+
+<p class="wp-block-paragraph">We hope to see you there and thank you for reading CalMatters. <a href="https://calmatters.org/impact/2026/12/impact-2026/">Read more</a> from CalMatters Chief Impact Officer Sisi Wei.</p>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<p class="wp-block-paragraph"><strong>Only three days left to have your gift tripled in the CalMatters Year-End Drive.</strong> Power our unbiased, free and fearless reporting that helps Californians tackle our biggest issues, together. <a href="https://give.calmatters.org/campaign/863189/donate?c_src=newsletter&amp;c_src2=whatmatters-promo">Please give</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+
+
+<h3 class="wp-block-heading has-text-align-center" id="h-other-stories-you-should-know" style="font-size:20px;text-transform:uppercase">Other Stories You Should Know</h3>
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<div style="height:32px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-1" class="wp-block-heading" style="font-size:24px">Contribute to our independent reporting</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?resize=780%2C519&#038;ssl=1" alt="Two people sit on a dining table as they intently look towards a laptop next to a notebooks and coffee cups." class="wp-image-509156" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/10/091726-L2K-Trucking_KC_CM_06-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">CalMatters reporters work on an investigative documentary about fatal truck crashes, in Los Altos on Aug. 19, 2026. Photo by Kevin Clancy, Evident Media and CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph"><strong><em>From CalMatters Director of Membership Sonya Quick:</em></strong></p>
+
+
+
+<p class="wp-block-paragraph">CalMatters reporting had a big impact in 2026, with nearly 30 bills and 10 new laws inspired by our work.</p>
+
+
+
+<p class="wp-block-paragraph">More than 8,000 people like you power our reporting. Together, they pay for free-to-read reporting that changes laws, informs millions of Californians and holds people in power accountable.</p>
+
+
+
+<p class="wp-block-paragraph">When Californians have clear information, they use it. Throughout the year people told us how they were helped by our work: Cutting an afternoon of election research down to an hour or two, contacting their legislators before a vote and passing what they learned along to friends and family. Communities see more decisions made in public view, and more people have a seat at the table when those decisions are made.</p>
+
+
+
+<p class="wp-block-paragraph">Please become a CalMatters member before the new year. Give before Jan. 1 and matching funds will triple your gift.</p>
+
+
+
+<p class="wp-block-paragraph">Any amount makes you a CalMatters member and every gift makes a difference.</p>
+
+
+
+<p class="wp-block-paragraph">Please, <a href="https://giving.classy.org/campaign/863189/donate?c_src=newsletter&amp;c_src2=whatmattersitem-12-29">give now</a>.</p>
+</div>
+</div>
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 id="wm-story-2" class="wp-block-heading" style="font-size:24px">Documenting a Medicaid sea change</h2>
+
+
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="519" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?resize=780%2C519&#038;ssl=1" alt="A woman wearing headphones films a scene with a video camera." class="wp-image-503424" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/020726_Medi-Cal-Doc_JH_CM_30-1024x682.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /><figcaption class="wp-element-caption">CalMatters’ Kristen Hwang films at a St. John’s Community Health mobile clinic in Los Angeles on Feb. 6, 2026. Photo by Jules Hotz for CalMatters</figcaption></figure>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p class="wp-block-paragraph">Healthcare reporter Kristen Hwang felt the ground shift in 2025 when Congress began discussing major cuts to Medicaid. In private, hospital and clinic leaders discussed dramatic consequences: Closing services, laying off thousands of workers and watching millions of patients lose care.</p>
+
+
+
+<p class="wp-block-paragraph">The cuts stood in stark contrast to <a href="https://calmatters.org/health/2026/08/medi-cal-the-cut-healthcare-threatened/">California’s decade-plus of expanding healthcare</a> for low-income and disabled residents. Kristen knew even a state as big as California couldn’t swallow the federal cuts, which would prove to be the largest in U.S. history.</p>
+
+
+
+<p class="wp-block-paragraph">She grabbed her camera and spent a year filming in several clinics run by St. John’s Community Health in South Los Angeles.</p>
+
+
+
+<p class="wp-block-paragraph">In August, CalMatters published <a href="https://youtu.be/uY2CKS4w58M?si=91iZ7mDFiDy4cwcE">The Cut</a>, Kristen’s documentary showing how the changes roiled people’s lives and the health system, including a patient who lost diabetes medication and another man whose wife died from a preventable cancer when she couldn’t afford to see a doctor.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.org/health/2026/12/medi-cal-work-requirements-2027-changes/">There are more changes coming in 2027</a>. Follow Kristen and the health team’s reporting as they uncover the impact on Californians.</p>
+</div>
+</div>
+
+
+
+
+
+<div style="height:24px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+
+
+
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518964</post-id><dc:modified>Mon, 28 Dec 2026 17:31:42 -0800</dc:modified>	</item>
+		<item>
+		<title>Child abuse images hide in AI training data. California, tech companies must root it out</title>
+		<link>https://calmatters.org/commentary/2026/12/ai-child-sexual-abuse-california/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Sherrie Bosisto and Melanie Duzyj]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[children-and-youth]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518941</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A group of protesters holds signs demanding to stop the AI race and freeze AI development, with a person in sun glasses and a baseball cap holding a sign that reads &quot;Think of the Children&quot; in the center of the frame." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>State law doesn’t require AI companies to check for child sexual abuse images or to tell the public if they looked. Such images extend the abuse.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A group of protesters holds signs demanding to stop the AI race and freeze AI development, with a person in sun glasses and a baseball cap holding a sign that reads &quot;Think of the Children&quot; in the center of the frame." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/120726_Ban-RSI_JLV_CM_01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>
+<div class="wp-block-group cm-author-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+<p class="cm-detail-03 wp-block-paragraph">Guest Commentary written by</p>
+
+
+
+<div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img data-recalc-dims="1" loading="lazy" decoding="async" width="486" height="486" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Sherrie-2Headshot.jpg?resize=486%2C486&#038;ssl=1" alt="" class="wp-image-518920 size-full" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Sherrie-2Headshot.jpg?w=486&amp;ssl=1 486w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Sherrie-2Headshot.jpg?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Sherrie-2Headshot.jpg?resize=60%2C60&amp;ssl=1 60w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Sherrie-2Headshot.jpg?resize=400%2C400&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Sherrie-2Headshot.jpg?resize=200%2C200&amp;ssl=1 200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Sherrie-2Headshot.jpg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 486px) 100vw, 486px" /></figure><div class="wp-block-media-text__content">
+<h3 id="h-name" class="wp-block-heading">Sherrie Bosisto</h3>
+
+
+
+<p class="wp-block-paragraph">Sherrie Bosisto is the founder and executive director of Global Emancipation Network, a technology nonprofit seeking to end human trafficking and child sexual exploitation.</p>
+</div></div>
+
+
+
+<div class="wp-block-media-text" style="grid-template-columns:20% auto"><figure class="wp-block-media-text__media"><img data-recalc-dims="1" loading="lazy" decoding="async" width="780" height="780" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=780%2C780&#038;ssl=1" alt="" class="wp-image-518919 size-full" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?w=878&amp;ssl=1 878w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=60%2C60&amp;ssl=1 60w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=800%2C800&amp;ssl=1 800w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=600%2C600&amp;ssl=1 600w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=400%2C400&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=200%2C200&amp;ssl=1 200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?resize=780%2C780&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/Melanie-Duzyj-Headshot-2.jpeg?w=370&amp;ssl=1 370w" sizes="auto, (max-width: 780px) 100vw, 780px" /></figure><div class="wp-block-media-text__content">
+<h3 id="h-name-1" class="wp-block-heading">Melanie Duzyj</h3>
+
+
+
+<p class="wp-block-paragraph">Melanie Duzyj is head of strategy and operations at the Global Emancipation Network.</p>
+</div></div>
+</div></div>
+
+
+
+<p class="wp-block-paragraph">Before an AI image generator can produce a single picture, it learns from billions of images scraped from the internet. Too often child sexual abuse material is mixed into that pile.</p>
+
+
+
+<p class="wp-block-paragraph">In 2023, Stanford University <a href="https://purl.stanford.edu/kh752sm9123" target="_blank" rel="noreferrer noopener">researchers found</a> more than 3,000 suspected abuse images in LAION-5B, a public dataset used to train popular image generators. Child protection groups confirmed more than 1,000 of them.</p>
+
+
+
+<p class="wp-block-paragraph">California is <a href="https://calmatters.org/politics/2026/09/ai-rules-newsom-state-directive/">writing the nation&#8217;s toughest rules</a> for artificial intelligence. In November, the state released recommendations calling for independent safety testing at every stage of AI development. The same day, a federal appeals panel in Pasadena heard a challenge to California&#8217;s law requiring AI companies to publish summaries of their training data.</p>
+
+
+
+<p class="wp-block-paragraph">Yet neither the recommendations nor that law requires companies to check their training data for child sexual abuse material, or to tell the public whether they ever looked.</p>
+
+
+
+<p class="wp-block-paragraph">That is a glaring blind spot. Every abuse image in a training set records the abuse of a real child, and a machine learning model trained on it can carry that harm into everything built on top of it.</p>
+
+
+
+<p class="wp-block-paragraph">Once a model is released publicly, no one can recall it.</p>
+
+
+
+<p class="wp-block-paragraph">California&#8217;s training-data law, <a href="https://calmatters.digitaldemocracy.org/bills/b-23778">Assembly Bill 2013</a>, asks for training data summaries but never says how detailed they must be. And the summaries we reviewed say nothing about this material.</p>
+
+
+
+
+
+<p class="wp-block-paragraph"><a href="https://calmatters.digitaldemocracy.org/bills/b-32758">Senate Bill 53</a>, the state&#8217;s frontier AI safety law, covers &#8220;catastrophic&#8221; risks such as mass casualties. But child sexual abuse falls outside that definition, and smaller AI models fall outside the law entirely.</p>
+
+
+
+<p class="wp-block-paragraph">The fix is not technically hard. For years, tech companies have checked uploads against lists of known abuse images kept by the National Center for Missing and Exploited Children and others. Many of those tools are free.</p>
+
+
+
+<p class="wp-block-paragraph">Newer tools can flag abuse images no one has catalogued yet. When researchers raised the alarm about LAION-5B, its creators took it offline and later re-released it after removing more than 2,000 links to suspected abuse material.</p>
+
+
+
+<p class="wp-block-paragraph">Screening works when someone does it. The problem is incentives. Today, an enterprise that looks for abuse material, finds it and says so takes a reputational hit. A company that never looks takes none.</p>
+
+
+
+<p class="wp-block-paragraph">Some companies are starting to open up. OpenAI recently published a detailed report card, which they call a model card, for its tool that detects child abuse images. Researchers at ROOST, a nonprofit that builds open-source safety tools, <a href="https://www.techpolicy.press/openais-model-card-is-a-great-step-forward-for-child-safety-and-transparency/" target="_blank" rel="noreferrer noopener">called it a great step forward</a>.</p>
+
+
+
+<p class="wp-block-paragraph">We agree. But the report card showed the tool caught about 61% of abuse images tagged as Black children, compared with 85% to 90% for children of other racial groups — a gap no one could fix while it stayed hidden.</p>
+
+
+
+<p class="wp-block-paragraph">Documenting a safety tool is not the same as letting outsiders check what went into a company&#8217;s own models. No major AI company has offered that, and none is likely to on its own.</p>
+
+
+
+<p class="wp-block-paragraph">That is why California&#8217;s push for independent oversight matters, and why it has to start with the data. Lawmakers can close this gap as they act on the state&#8217;s recommendations.</p>
+
+
+
+<p class="wp-block-paragraph">First, require one more line in every training-data summary: Did the company screen for child sexual abuse material, and with what tools?</p>
+
+
+
+<p class="wp-block-paragraph">Second, have the independent auditors California is already certifying verify that claim before a model reaches the public.</p>
+
+
+
+<p class="wp-block-paragraph">Third, protect companies that screen, report what they find to the National Center for Missing and Exploited Children and remove it, so looking is never riskier than not looking.</p>
+
+
+
+<p class="wp-block-paragraph">California has led the country on AI accountability. It should lead here too, where the harm starts.</p>
+
+
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518941</post-id><dc:modified>Wed, 23 Dec 2026 10:57:33 -0800</dc:modified>	</item>
+		<item>
+		<title>A new California law restricts ICE&#8217;s use of electric shock gloves. Will it hold up in court?</title>
+		<link>https://calmatters.org/politics/2026/12/california-ice-electric-shock-gloves-2/?utm_medium=rss&#038;utm_source=base_feed&#038;utm_campaign=public_feed</link>
+		
+		<dc:creator><![CDATA[Nadia Lathan]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Gavin Newsom]]></category>
+		<category><![CDATA[Immigration]]></category>
+		<category><![CDATA[law enforcement]]></category>
+		<guid isPermaLink="false">https://calmatters.org/?p=518774</guid>
+
+					<description><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person in a jailer uniform holds up a black-gloved hand in an office, in front of a black-and-white American flag with a blue stripe down the center." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>Federal immigration agents and local police are banned from using gloves that deliver painful electric jolts in California beginning Jan. 1. The new law is expected to face judicial challenges.]]></description>
+										<content:encoded><![CDATA[<figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person in a jailer uniform holds up a black-gloved hand in an office, in front of a black-and-white American flag with a blue stripe down the center." decoding="async" loading="lazy" srcset="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=780%2C520&amp;ssl=1 780w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/calmatters.org/wp-content/uploads/2026/08/082726-Shock-Gloves-DL-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w" sizes="(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw" /></figure>		
+		<div class="wp-block-group has-light-gray-background-color has-background calmatters-summary">
+			<div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+				
+				<p class="has-small-font-size calmatters-summary-heading wp-block-paragraph"><strong>In summary</strong></p>
+				
+
+				
+				<p class="calmatters-summary-content wp-block-paragraph">Federal immigration agents and local police are banned from using gloves that deliver painful electric jolts in California beginning Jan. 1. The new law is expected to face judicial challenges.</p>
+				
+							</div>
+		</div>
+		
+		
+<p class="wp-block-paragraph">Federal immigration agents will be barred from using novel, Taser-like electric shock gloves in California starting Monday after the Department of Homeland Security <a href="https://calmatters.org/politics/2026/08/california-ice-electric-shock-gloves/">moved to buy thousands of the devices</a> as part of the Trump administration’s sweeping immigration crackdown.</p>
+
+
+
+<p class="wp-block-paragraph">The agency this summer awarded more than $16 million to Kentucky-based company Compliant Technologies for 6,000 pairs of gloves. The Generated Low Output Voltage Emitter, or G.L.O.V.E., is equipped with a button that delivers painful electric jolts through the palms.</p>
+
+
+
+<p class="wp-block-paragraph">Latest models for the product work alongside a smartphone app and come in multiple sizes. The company advertises the gloves as a non-lethal device meant to de-escalate situations and its contract with ICE requires it to deliver the gloves early next year.</p>
+
+
+
+<p class="wp-block-paragraph">A <a href="https://www.pbs.org/newshour/nation/shock-gloves-purchased-by-ice-cause-pain-compliance-and-fear-army-study-found">2024 U.S. Army study found</a> those shocked by the gloves experienced soreness, fatigue and fear of being touched again. They’ve largely been untested outside of jail settings, and critics argue there’s not enough evidence to suggest they’re safe to use.</p>
+
+
+
+<p class="wp-block-paragraph">Gov. Gavin Newsom in September signed <a href="https://calmatters.digitaldemocracy.org/bills/b-30557">Assembly Bill 2760,</a> one of Democrats’ latest attempts to restrain Immigration and Customs Enforcement in California. Newsom has signed similar laws banning federal agents from wearing masks and forcing them to identify themselves, each of which was <a href="https://www.sacbee.com/news/politics-government/capitol-alert/article318164598.html">struck down in court</a> after legal challenges from the Trump administration. The electric glove ban is expected to face similar legal scrutiny.</p>
+
+
+
+<p class="wp-block-paragraph">California U.S. Sen. Alex Padilla cited similar concerns about the gloves when he introduced a bill earlier this month with U.S. Sen. Cory Booker of New Jersey to outlaw the devices nationwide.</p>
+
+
+
+<p class="wp-block-paragraph">“Using electric shock gloves and similar wearable devices to inflict pain, immobilize people or force compliance is an abusive practice that has no place in federal law enforcement,” Padilla said in a statement.</p>
+
+
+
+<p class="wp-block-paragraph">State and local police departments are also banned from using the devices under the new law. The California State Sheriffs Sheriff’s Association and other law enforcement groups strongly opposed the bill and argued the gloves were a safer alternative to controlling unruly subjects compared to firearms, for example.</p>
+
+
+
+<p class="wp-block-paragraph">But it’s unlikely that such a mandate will survive legal challenges. That’s because the constitution forbids state governments from telling the federal government what it can or can’t do, University of the Pacific law professor Leslie Gielow Jacobs said.</p>
+
+
+
+<p class="wp-block-paragraph">“Does California have the authority to stop ICE practices? I think they just generally don’t,” Jacobs said.</p>
+
+
+
+<p class="wp-block-paragraph">A federal judge last month ruled that California’s mask ban was unconstitutional, saying that the state had no authority to regulate federal officials.</p>
+
+
+
+<p class="wp-block-paragraph">When asked about the legal challenges the electric shock glove ban is likely to face, bill author Assemblymember <a href="https://calmatters.digitaldemocracy.org/legislators/lashae-sharp-collins-187430">LaShae Sharp-Collins</a> of San Diego said she wasn’t worried about it, saying that the legislation was about messaging more than anything.</p>
+
+
+
+<p class="wp-block-paragraph">“It could be challenged, that’s fine,” she said. “I know that I’m doing this from a place of protection, a place to make sure that our communities are heard.”</p>
+
+
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">518774</post-id><dc:modified>Tue, 22 Dec 2026 12:12:41 -0800</dc:modified>	</item>
+	</channel>
+</rss>

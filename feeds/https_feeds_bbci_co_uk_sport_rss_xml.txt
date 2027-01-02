@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC Sport]]></title>
+        <description><![CDATA[BBC Sport - Sport Front Page]]></description>
+        <link>https://www.bbc.co.uk/sport</link>
+        <image>
+            <url>http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif</url>
+            <title>BBC Sport</title>
+            <link>https://www.bbc.co.uk/sport</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 02 Jan 2027 17:24:34 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/sport/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[How 'entertainers' Brighton are becoming Arsenal's closest title rivals]]></title>
+            <description><![CDATA[Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo#0</guid>
+            <pubDate>Sat, 02 Jan 2027 16:55:06 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bc1/live/1aa7e3b0-06be-11f2-bcdd-2d50b06c43b3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Brook is not scared of high pace, says Root]]></title>
+            <description><![CDATA[Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo#0</guid>
+            <pubDate>Sat, 02 Jan 2027 15:47:06 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3670/live/0e3f56f0-06c6-11f2-bcdd-2d50b06c43b3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Raducanu helps GB win on her return from injury]]></title>
+            <description><![CDATA[Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.]]></description>
+            <link>https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo#0</guid>
+            <pubDate>Sat, 02 Jan 2027 06:59:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c41/live/a444c110-06a0-11f2-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach]]></title>
+            <description><![CDATA[Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o#2</guid>
+            <pubDate>Sat, 02 Jan 2027 06:33:31 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Benitez appointed as Ipswich boss]]></title>
+            <description><![CDATA[Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o#2</guid>
+            <pubDate>Sat, 02 Jan 2027 12:48:39 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/058c/live/b6ead7a0-06c3-11f2-bcdd-2d50b06c43b3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Littler 'might not' play in 2027 Premier League]]></title>
+            <description><![CDATA[World number one Luke Littler says he "might not" play in this year's Premier League Darts and will make a decision in the coming days.]]></description>
+            <link>https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo#2</guid>
+            <pubDate>Sat, 02 Jan 2027 07:59:25 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e442/live/1c426a60-067d-11f2-8230-fbd81835ad29.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The sidearm men - meet England's secret weapons]]></title>
+            <description><![CDATA[How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo#2</guid>
+            <pubDate>Sat, 02 Jan 2027 06:41:20 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/627d4020-0607-11f2-9482-1fe8b740ebf2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Who shone on landmark day and who was rusty? Brighton v Man Utd ratings]]></title>
+            <description><![CDATA[Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do#2</guid>
+            <pubDate>Sat, 02 Jan 2027 14:28:09 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce11/live/f2c9ad50-06b4-11f2-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Pochettino sees 'a lot of positives' despite Brighton defeat]]></title>
+            <description><![CDATA[Mauricio Pochettino believes Manchester United are "moving in the right direction," despite suffering a 4-2 away defeat to Brighton in the Premier League.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo#3</guid>
+            <pubDate>Sat, 02 Jan 2027 15:23:25 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0db/live/a272cf20-06bf-11f2-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[35-year-old Gross ageing like 'good wine' - Hurzeler]]></title>
+            <description><![CDATA[Brighton manager Fabian Hurzeler likens 35-year-old midfielder Pascal Gross to "fine wine," after another impressive showing in their win over Manchester United.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro#3</guid>
+            <pubDate>Sat, 02 Jan 2027 15:02:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9040/live/70e3ce70-06bd-11f2-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Raducanu makes winning return in United Cup]]></title>
+            <description><![CDATA[Highlights of Emma Raducanu's 7-5 6-4 win over France's Diane Parry at the United Cup in Sydney as she returns to action after almost seven months out injured.]]></description>
+            <link>https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo#3</guid>
+            <pubDate>Sat, 02 Jan 2027 11:34:29 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80a5/live/e4b775c0-069c-11f2-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Leeds beat struggling Everton to jump into top four]]></title>
+            <description><![CDATA[Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o#3</guid>
+            <pubDate>Fri, 01 Jan 2027 22:39:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Stratford on Sale move, motherhood & Lions hopes]]></title>
+            <description><![CDATA[England's 2025 Women's Rugby World Cup winning captain Zoe Stratford tells BBC Sport about joining Sale Sharks, adapting to motherhood and her British & Irish Lions tour hopes.]]></description>
+            <link>https://www.bbc.co.uk/sport/rugby-union/videos/c804459vneneo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/videos/c804459vneneo#3</guid>
+            <pubDate>Sat, 02 Jan 2027 12:03:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3941/live/26116a70-045a-11f2-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['He is encouraged to ask to leave' - the disruption when clubs target your star player]]></title>
+            <description><![CDATA[Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o#4</guid>
+            <pubDate>Sat, 02 Jan 2027 09:26:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5abd/live/9def4000-0494-11f2-8bf9-a13e02a7407b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Babysitters & nappy-changing owner - England captain's rugby return]]></title>
+            <description><![CDATA[Eleven weeks after giving birth to her daughter, Zoe Stratford is preparing to make her return to rugby - and make her Sale Sharks debut in the process.]]></description>
+            <link>https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o#4</guid>
+            <pubDate>Sat, 02 Jan 2027 07:31:00 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98c4/live/32101da0-fec7-11f1-9636-1b6afc693e7b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Littler to face Humphries in titanic semi-final tie]]></title>
+            <description><![CDATA[Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.]]></description>
+            <link>https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o#4</guid>
+            <pubDate>Sat, 02 Jan 2027 00:03:42 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[My family received death threats - Calvert-Lewin]]></title>
+            <description><![CDATA[Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no#4</guid>
+            <pubDate>Fri, 01 Jan 2027 23:00:55 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Four-try Knight shines as Gloucester beat Bristol in snow]]></title>
+            <description><![CDATA[Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5. ]]></description>
+            <link>https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o#4</guid>
+            <pubDate>Fri, 01 Jan 2027 23:06:34 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3cf/live/c11a0ae0-0626-11f2-9eb8-877b30e7c4ae.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[With 'big players missing', can Celtic halt in-form Rangers?]]></title>
+            <description><![CDATA[Celtic manager Martin O'Neill says he is going into the third Old Firm derby of the season with "some big players missing", but his depleted side will put their "absolute heart and soul" into trying to end Rangers' unbeaten run.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/ck3008yn90g8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ck3008yn90g8o#4</guid>
+            <pubDate>Sat, 02 Jan 2027 13:59:47 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1fd/live/9a347800-06af-11f2-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Moyes 'knows Everton DNA' - but can he stop their slump?]]></title>
+            <description><![CDATA[Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#5</guid>
+            <pubDate>Fri, 01 Jan 2027 23:51:39 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Man Utd's Quansah interest dismissed - Saturday's gossip]]></title>
+            <description><![CDATA[England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po#5</guid>
+            <pubDate>Fri, 01 Jan 2027 20:17:58 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Ipswich reject Forest's bid for defender Davis]]></title>
+            <description><![CDATA[Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo#5</guid>
+            <pubDate>Sat, 02 Jan 2027 11:11:40 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e68/live/b15d6e80-0699-11f2-b95c-3b742ce37f43.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The rising cost of running a marathon]]></title>
+            <description><![CDATA[The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.]]></description>
+            <link>https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo#5</guid>
+            <pubDate>Fri, 01 Jan 2027 08:45:41 GMT</pubDate>
+            <media:thumbnail width="240" height="139" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8117/live/f2038b00-f3d8-11f1-a11e-7d1d67700488.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Who am I? Plus today's other quizzes]]></title>
+            <description><![CDATA[Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo#5</guid>
+            <pubDate>Sat, 02 Jan 2027 06:37:08 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Brazilian striker Sales, 24, dies after suffering head injury in training]]></title>
+            <description><![CDATA[Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month. ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no#5</guid>
+            <pubDate>Fri, 01 Jan 2027 19:08:26 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Can you beat BBC Sport's bumper sports quiz of 2026?]]></title>
+            <description><![CDATA[What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?]]></description>
+            <link>https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/c6jee25lejkwo#6</guid>
+            <pubDate>Thu, 31 Dec 2026 09:00:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fdd/live/799d2630-feaf-11f1-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[BBC Sport's big cricket quiz of the year]]></title>
+            <description><![CDATA[Test your knowledge with BBC Sport's big cricket quiz of 2026.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#6</guid>
+            <pubDate>Fri, 25 Dec 2026 08:25:35 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae82/live/d0d6a6d0-014b-11f2-b462-6bbda1ac84cb.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Take on BBC Sport's Christmas crossword]]></title>
+            <description><![CDATA[All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.]]></description>
+            <link>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo#6</guid>
+            <pubDate>Thu, 24 Dec 2026 06:27:38 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Name every team who has played in the Premier League]]></title>
+            <description><![CDATA[Fifty-one teams have played in at least one Premier League season, but can you name them all? Good luck!]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c80jgdvdpnvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c80jgdvdpnvo#6</guid>
+            <pubDate>Mon, 02 Mar 2026 08:12:04 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f50b/live/392dfbb0-fefa-11f1-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Will you beat our mega football nicknames quiz?]]></title>
+            <description><![CDATA[Do you know your Red Devils from your Saints? How about your Magpies from your Robins?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o#6</guid>
+            <pubDate>Fri, 14 Aug 2026 07:00:44 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91b0/live/d7a1e590-95a5-11f1-a7ab-8b30adf0800a.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Quiz: Name every nation to have played at a World Cup]]></title>
+            <description><![CDATA[Test whether you are able to name every team to have ever participated in a World Cup.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c3326d1g7p4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c3326d1g7p4o#6</guid>
+            <pubDate>Mon, 01 Jun 2026 05:59:02 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69e1/live/d8dcdf00-63ff-11f1-8e1d-bbbb1017d210.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Darts legend auctions toe 27 years after amputation]]></title>
+            <description><![CDATA[Darts legend Bobby George puts his amputated toe - which has been preserved in vodka for more than 20 years - up for auction to raise money for charity.]]></description>
+            <link>https://www.bbc.co.uk/sport/darts/articles/c5n4eddv7n4eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/c5n4eddv7n4eo#8</guid>
+            <pubDate>Wed, 02 Dec 2026 13:14:27 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c150/live/a8b73330-ee32-11f1-9d3a-1beaa81e5006.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why penis injections became a Winter Olympics talking point]]></title>
+            <description><![CDATA[Norwegian ski jumpers are sceptical of reports that male athletes are injecting their penises in a bid to improve sporting performance.]]></description>
+            <link>https://www.bbc.co.uk/sport/articles/czeje06yk4eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/czeje06yk4eo#8</guid>
+            <pubDate>Sat, 07 Feb 2026 09:30:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6dd4/live/1f66f490-0403-11f1-bc56-8b4b30ec1094.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Cricketer causes a scandal by clicking his fingers]]></title>
+            <description><![CDATA[An amateur cricketer is banned for two years for his role in the ‘Clicky Ponting’ cheating scandal that made headlines across the globe.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/c62keenz7dzjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/c62keenz7dzjo#8</guid>
+            <pubDate>Fri, 06 Nov 2026 12:00:21 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8850/live/cc8c8630-d9dc-11f1-a701-fddedf244c16.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Just pack it in' - manager hounded by imposter]]></title>
+            <description><![CDATA[Gainsborough Trinity condemn a person who has been approaching players while falsely claiming to be their manager.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c0re0gevpnxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c0re0gevpnxo#8</guid>
+            <pubDate>Thu, 10 Sep 2026 15:22:16 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2c3/live/a69d9fc0-acfc-11f1-beae-535b95a24b3e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Medallist admits to affair in live TV interview]]></title>
+            <description><![CDATA[Winter Olympics bronze medallist Sturla Holm Laegreid says on live TV that he made the "biggest mistake" by cheating on his girlfriend.]]></description>
+            <link>https://www.bbc.co.uk/sport/articles/ckglnm521kko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/ckglnm521kko#8</guid>
+            <pubDate>Tue, 10 Feb 2026 17:19:20 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0586/live/84f26820-06a7-11f1-b7e1-afb6d0884c18.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Superstars - 1976]]></title>
+            <description><![CDATA[The iconic 70s sports spectacular, with Kevin Keegan pushing himself to the limit]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m0035zl0/the-superstars?at_mid=kkjJGeakfG&amp;at_campaign=the_superstars_sport_rail&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=p0b046qx&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=the_superstars_sport_rail&amp;at_bbc_team=BBC&amp;at_creation=the_superstars_sport_rail</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0035zl0/the-superstars?at_mid=kkjJGeakfG&amp;at_campaign=the_superstars_sport_rail&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=p0b046qx&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=the_superstars_sport_rail&amp;at_bbc_team=BBC&amp;at_creation=the_superstars_sport_rail#9</guid>
+            <pubDate>Mon, 28 Dec 2026 22:10:46 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0ptbl7t.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Busby, Shankly and Stein: The makers of modern football]]></title>
+            <description><![CDATA[The incredible story of three of the most influential men in football history. ]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m002x9vh/the-three-kings?at_mid=v9gNCwjokG&amp;at_campaign=The_Three_Kings&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=SCT&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m002x9vh&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=The_Three_Kings&amp;at_bbc_team=BBC</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m002x9vh/the-three-kings?at_mid=v9gNCwjokG&amp;at_campaign=The_Three_Kings&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=SCT&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m002x9vh&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=The_Three_Kings&amp;at_bbc_team=BBC#9</guid>
+            <pubDate>Sun, 31 May 2026 05:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2b/live/024780c0-6414-11f1-b1db-af71d47507d6.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The surprise contenders in Europe's top leagues]]></title>
+            <description><![CDATA[Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o#11</guid>
+            <pubDate>Fri, 01 Jan 2027 09:50:10 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sutton's predictions v singer-songwriter & Spurs fan Nippa]]></title>
+            <description><![CDATA[BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#11</guid>
+            <pubDate>Thu, 31 Dec 2026 15:32:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Will 2027 finally see a new name on the Rugby World Cup?]]></title>
+            <description><![CDATA[Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?]]></description>
+            <link>https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno#11</guid>
+            <pubDate>Fri, 01 Jan 2027 08:54:41 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6dbe/live/43618b70-fdff-11f1-b16b-6d56b4275ee4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Who makes our pundits' Lions women XV?]]></title>
+            <description><![CDATA[With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.]]></description>
+            <link>https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo#11</guid>
+            <pubDate>Thu, 31 Dec 2026 11:55:47 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f641/live/f94ca230-043a-11f2-867a-3f6d23f2a099.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Tribe could have lost some sight in right eye without Christmas operation]]></title>
+            <description><![CDATA[England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo#11</guid>
+            <pubDate>Thu, 31 Dec 2026 06:23:35 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[MBEs for Weston, Stoecker and Norris in New Year Honours]]></title>
+            <description><![CDATA[Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.]]></description>
+            <link>https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/cre33l4leyvyo#11</guid>
+            <pubDate>Wed, 30 Dec 2026 22:31:28 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af6f/live/969287a0-03c6-11f2-857b-116d6e26972c.png"/>
+        </item>
+        <item>
+            <title><![CDATA[BBC Thrive - your new home for fitness, nutrition and wellbeing content]]></title>
+            <description><![CDATA[The BBC is kicking off 2027 with the launch of BBC Thrive, helping audiences across the UK to get moving, eat well and feel good.]]></description>
+            <link>https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo#11</guid>
+            <pubDate>Fri, 01 Jan 2027 08:00:33 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76f5/live/107597d0-0519-11f2-8c99-63d4bb1b0bbe.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Find out more here]]></title>
+            <description><![CDATA[Get the latest transfer news and gossip ahead of the new season]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo#12</guid>
+            <pubDate>Mon, 08 Jun 2026 10:33:57 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c4c/live/3fd8b150-a764-11f1-aed2-8d6da8d75094.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Page scores hat-trick as Scarlets thump Dragons]]></title>
+            <description><![CDATA[Macs Page scores three of Scarlets' eight tries in United Rugby Championship hammering of Dragons in Llanelli.]]></description>
+            <link>https://www.bbc.co.uk/sport/rugby-union/articles/cm899p7deqz7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/cm899p7deqz7o#13</guid>
+            <pubDate>Sat, 02 Jan 2027 17:00:29 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ca4/live/f94ef3b0-06cd-11f2-9899-379412d3589b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The hidden psychology behind The Traitors' twists and betrayals]]></title>
+            <description><![CDATA[Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball]]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&amp;at_campaign=The_Secret_Genius_of_The_Traitors&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0035ykc&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=The_Secret_Genius_of_The_Traitors&amp;at_bbc_team=BBC</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&amp;at_campaign=The_Secret_Genius_of_The_Traitors&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0035ykc&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=The_Secret_Genius_of_The_Traitors&amp;at_bbc_team=BBC#14</guid>
+            <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fc6/live/ee096fe0-fab0-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[No players, no money and four months to form a GB team]]></title>
+            <description><![CDATA[How two Spaniards and a nearly 80-year-old Briton took Great Britain to the padel World Championships when hardly anyone knew what the sport was. ]]></description>
+            <link>https://www.bbc.co.uk/sport/tennis/articles/cm4ggd1pexdno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cm4ggd1pexdno#15</guid>
+            <pubDate>Fri, 01 Jan 2027 07:38:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ed/live/dfb44250-febe-11f1-b629-6b90790b66f4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The basketball player who has a whole tribe watching him]]></title>
+            <description><![CDATA[RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.]]></description>
+            <link>https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o#15</guid>
+            <pubDate>Sun, 27 Dec 2026 06:16:51 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Welcome to the world's biggest, wildest trail race]]></title>
+            <description><![CDATA[Ultra Trail du Mont Blanc - a 100-mile foot race crossing three countries - is epic. And that's before you even witness it close up.]]></description>
+            <link>https://www.bbc.co.uk/sport/66747975?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/66747975#15</guid>
+            <pubDate>Wed, 13 Sep 2023 08:19:44 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13BE1/production/_131056808_courtney_getty.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The athlete who made history 11 seconds too late]]></title>
+            <description><![CDATA[Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.]]></description>
+            <link>https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o#15</guid>
+            <pubDate>Mon, 28 Dec 2026 11:14:28 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c67d/live/98e627f0-f499-11f1-95e4-7551c3b45a6e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['I would do it again' - Kaepernick reflects on price of protest, 10 years on]]></title>
+            <description><![CDATA[In his first interview with BBC Sport since taking the knee for the first time, Colin Kaepernick reflects on his journey.]]></description>
+            <link>https://www.bbc.co.uk/sport/american-football/articles/cm3el5dnpxp2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/american-football/articles/cm3el5dnpxp2o#15</guid>
+            <pubDate>Tue, 27 Oct 2026 06:15:24 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/410e/live/ed2848e0-c882-11f1-a2e8-f71844f8002e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The man who invented a sport and played tennis with Willy Wonka]]></title>
+            <description><![CDATA[Brad Parks came up with the idea for a new sport while on a family picnic 50 years ago. ]]></description>
+            <link>https://www.bbc.co.uk/sport/tennis/articles/c1e2nlj58zxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c1e2nlj58zxo#15</guid>
+            <pubDate>Tue, 07 Jul 2026 06:39:44 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df61/live/16f9d200-7933-11f1-8d20-776ad947bebb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The friends who risked a house deposit on radio rights after sandpapergate]]></title>
+            <description><![CDATA[How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#15</guid>
+            <pubDate>Wed, 09 Dec 2026 06:34:19 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca28/live/392319f0-efca-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+    </channel>
+</rss>

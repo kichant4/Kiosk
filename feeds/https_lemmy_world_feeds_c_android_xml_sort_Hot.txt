@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>Lemmy.World - android</title><link>https://lemmy.world/c/android</link><description>&lt;h2&gt;DROID DOES&lt;/h2&gt;
+&lt;p&gt;Welcome to the Android community on Lemmy. Here you can participate in amazing discussions and events relating to all things Android.&lt;/p&gt;
+&lt;p&gt;The rules for posting and commenting, besides &lt;a href=&quot;https://mastodon.world/about&quot; rel=&quot;nofollow&quot;&gt;the rules defined here for lemmy.world&lt;/a&gt;, are as follows:&lt;/p&gt;
+&lt;h2&gt;Rules&lt;/h2&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;1. All posts must be relevant to Android devices/operating system.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;2. Posts cannot be illegal or NSFW material.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;3. No spam, self promotion, or upvote farming. Sources engaging in these behavior will be added to &lt;a href=&quot;https://lemmy.world/post/2070273&quot; rel=&quot;nofollow&quot;&gt;the Blacklist&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;4. Non-&lt;a href=&quot;https://lemmy.world/post/2070887&quot; rel=&quot;nofollow&quot;&gt;whitelisted&lt;/a&gt; bots will be banned.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;5. Engage respectfully: Harassment, flamebaiting, bad faith engagement, or agenda posting will result in your posts being removed. Excessive violations will result in temporary or permanent ban, depending on severity.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;6. Memes are not allowed to be posts, but are allowed in the comments.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;7. Posts from clickbait sources are heavily discouraged. Please de-clickbait titles if it needs to be submitted.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;8. Submission statements of any length composed of your own thoughts inside the post text field are mandatory for any microblog posts, and are optional but recommended for article/image/video posts.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;Community Resources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://lemmy.world/post/4846313&quot; rel=&quot;nofollow&quot;&gt;Buying Guide: Low End&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://lemmy.world/post/4021671&quot; rel=&quot;nofollow&quot;&gt;Buying Guide: Midrange&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://lemmy.world/post/5720634&quot; rel=&quot;nofollow&quot;&gt;Buying Guide: High End&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+</description><item><title>FOSS Keyboards for Android</title><link>https://lemmy.world/post/56540707</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/flossdroid">flossdroid</a> to <a href="https://lemmy.world/c/android">android</a><br>73 points | <a href="https://lemmy.world/post/56540707">63 comments</a><br><a href="https://lemmy.world/pictrs/image/6e383b3c-bbbb-4ef9-b521-6782f2301e07.png"><img src="https://lemmy.world/pictrs/image/6e383b3c-bbbb-4ef9-b521-6782f2301e07.png"/></a><p>cross-posted from:  <a href="https://lemmy.world/post/56540341">lemmy.world/post/56540341</a></p>
+<blockquote>
+<p>1 ) LeanType - a modernized fork of HeliBoard with additional features and customisation. <a href="https://github.com/LeanBitLab/LeanType">github.com/LeanBitLab/LeanType</a></p>
+<p><img src="https://lemmy.world/pictrs/image/707f1590-b17e-4fee-b1d8-0987dd3d7a3d.png" alt="" /></p>
+<p>2 ) Son of Hacker’s Keyboard - PC style on-screen keyboard for Termux, a modernized fork of Hacker’s Keyboard. <a href="https://f-droid.org/en/packages/lu.knaff.alain.son_of_hacker/">f-droid.org/en/…/lu.knaff.alain.son_of_hacker/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/2afa6a44-820c-4d86-878f-bbca5ad45add.png" alt="" /></p>
+<p>3 ) Simple Keyboard - bare-bones on-screen keyboard for basic typing and nothing more. <a href="https://f-droid.org/packages/rkr.simplekeyboard.inputmethod/">f-droid.org/…/rkr.simplekeyboard.inputmethod/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/77d1f200-b056-4650-a13c-4afae74ab4d5.png" alt="" /></p>
+<p>4 ) Unexpected Keyboard - an advanced, lightweight and privacy-conscious virtual keyboard. <a href="https://f-droid.org/en/packages/juloo.keyboard2/">f-droid.org/en/packages/juloo.keyboard2/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/fee0be51-a15c-4d3d-b546-11375d25c13f.png" alt="" /></p>
+<p>5 ) Brailliac - a specialized keyboard for Braille users, helping people who are blind or visually impaired. <a href="https://f-droid.org/en/packages/com.lukeneedham.braillekeyboard/">f-droid.org/…/com.lukeneedham.braillekeyboard/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/c79e030e-8125-45fd-9450-90ca399b0747.png" alt="" /></p>
+<p>6 ) Irregular Expressions - virtual keyboard to write expressive messages in various text styles. <a href="https://f-droid.org/en/packages/mf.asciitext.lite/">f-droid.org/en/packages/mf.asciitext.lite/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/56dd0b1e-6fb3-414d-8e5e-9ddacf84208e.png" alt="" /></p>
+<p>Disclaimer: you don’t need to install any of these, this is not a tier list. if something is missing, feel free to add it in the comments.</p>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56540707</comments><enclosure url="https://lemmy.world/pictrs/image/6e383b3c-bbbb-4ef9-b521-6782f2301e07.png" length="0" type="image/png"/><guid>https://lemmy.world/post/56540707</guid><pubDate>Sat, 2 Jan 2027 08:40:14 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/5c2c1298-87bc-4eea-9aca-99c911367649.png"></media:content><dc:creator>https://lemmy.world/u/flossdroid</dc:creator></item><item><title>What the heck is going on with Tuta on mobile?</title><link>https://lemmy.world/post/56533770</link><description><![CDATA[submitted by <a href="https://lemmus.org/u/Ripley_Tripley">Ripley_Tripley</a> to <a href="https://lemmy.world/c/android">android</a><br>15 points | <a href="https://lemmy.world/post/56533770">9 comments</a><p>For some reason, Tuta mail is just not working on mobile. The page dosent load when trying to access any of my emails. I would try deleting and redownloading the app, any updates if needed, update my phone, restart my phone, anything, and for the past couple of days, it just has not been working.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56533770</comments><guid>https://lemmy.world/post/56533770</guid><pubDate>Sat, 2 Jan 2027 04:06:14 +0000</pubDate><dc:creator>https://lemmus.org/u/Ripley_Tripley</dc:creator></item><item><title>A last ditch effort to lock Google out from taking our ownership</title><link>https://lemmy.world/post/56480551</link><description><![CDATA[submitted by <a href="https://piefed.zip/u/AMA">AMA</a> to <a href="https://lemmy.world/c/android">android</a><br>134 points | <a href="https://lemmy.world/post/56480551">20 comments</a><br><a href="https://github.com/daboynb/developer-verifier-placeholder">https://github.com/daboynb/developer-verifier-placeholder</a><p>it is a placeholder that uses the same namespace as Google’s new shit verification program: <code>com.google.android.verifier</code></p>
+<p>from what I have tested it seems like Samsung phones already installed it as a system package on most of its phones (-_-), but there is no harm to try</p>
+<p>(I am not affiliated with that project whatsoever, I just admire their solution and thought to share it here)</p>
+<p>also, shitshow aside, Happy New Year Everyone, I hope all of you a great year &lt;3</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56480551</comments><enclosure url="https://github.com/daboynb/developer-verifier-placeholder" length="0" type="text/html; charset=utf-8"/><guid>https://lemmy.world/post/56480551</guid><pubDate>Fri, 1 Jan 2027 00:40:37 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/1510ea4b-3a28-433c-a9f3-170aed53d19b.png"></media:content><dc:creator>https://piefed.zip/u/AMA</dc:creator></item><item><title>Music player recommendations</title><link>https://lemmy.world/post/56426715</link><description><![CDATA[submitted by <a href="https://lemmy.dbzer0.com/u/SpiceDealer">SpiceDealer</a> to <a href="https://lemmy.world/c/android">android</a><br>24 points | <a href="https://lemmy.world/post/56426715">20 comments</a><p>Looking for a good music player. The stock player in LineageOS is good but lacks certains features like metadata editing. I use to use Musicolet which was great but was also a closed source, proprietary app with its best features paywalled with the paid version (though poking around I was able to get it for free). Any suggestions? Thanks in advance.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56426715</comments><guid>https://lemmy.world/post/56426715</guid><pubDate>Wed, 30 Dec 2026 19:39:01 +0000</pubDate><dc:creator>https://lemmy.dbzer0.com/u/SpiceDealer</dc:creator></item><item><title>Emulating older android versions on android</title><link>https://lemmy.world/post/56427378</link><description><![CDATA[submitted by <a href="https://feddit.org/u/cows_are_underrated">cows_are_underrated</a> to <a href="https://lemmy.world/c/android">android</a><br>12 points | <a href="https://lemmy.world/post/56427378">6 comments</a><p>So I got a proprietary application that is incompatible with the latest android versions and the dev said, that it would take a lot of effort to migrate to latest android versions and is thus considering abandoning the project. Since the application is very important to me I would like to run the app inside an emulator with a compatible version. Do you have any recommendations for emulators on android?</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56427378</comments><guid>https://lemmy.world/post/56427378</guid><pubDate>Wed, 30 Dec 2026 19:57:34 +0000</pubDate><dc:creator>https://feddit.org/u/cows_are_underrated</dc:creator></item><item><title>FOSS Maps for Android</title><link>https://lemmy.world/post/56352152</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/flossdroid">flossdroid</a> to <a href="https://lemmy.world/c/android">android</a><br>130 points | <a href="https://lemmy.world/post/56352152">34 comments</a><br><a href="https://lemmy.world/pictrs/image/a6bab861-3722-44d1-9027-ef6bafcd0296.png"><img src="https://lemmy.world/pictrs/image/a6bab861-3722-44d1-9027-ef6bafcd0296.png"/></a><p>cross-posted from:  <a href="https://lemmy.world/post/56352137">lemmy.world/post/56352137</a></p>
+<blockquote>
+<p><img src="https://lemmy.world/pictrs/image/64d4f7a9-3327-4d62-bfd9-461fd184e525.png" alt="" /></p>
+<p>1 ) Vela Maps - A native Android app drawing open vector tiles (Jetpack Compose and MapLibre). Runs on degoogled phones and can avoid Flock cameras. <a href="https://github.com/PimpinPumpkin/Vela">github.com/PimpinPumpkin/Vela</a></p>
+<p><img src="https://lemmy.world/pictrs/image/b5bd032e-6465-45ee-9866-0ea9a4974227.png" alt="" /></p>
+<p>2 ) Organic Maps - A privacy-first offline maps &amp; GPS app for hiking, cycling, biking, and driving. Absolutely free. No ads. No tracking. <a href="https://github.com/organicmaps/organicmaps">github.com/organicmaps/organicmaps</a></p>
+<p><img src="https://lemmy.world/pictrs/image/6d6fc89e-9ebd-4188-8888-2f524abd44d8.png" alt="" /></p>
+<p>3 ) CoMaps - A community-led free &amp; open source maps. built for transparency, privacy, and not-for-profit values. <a href="https://codeberg.org/comaps/comaps">codeberg.org/comaps/comaps</a></p>
+<p><img src="https://lemmy.world/pictrs/image/da495fcf-bb06-4445-835f-933eae18fd60.png" alt="" /></p>
+<p>4 ) OsmAnd - Global Mobile Map Viewing &amp; Navigation for Offline and Online based on OpenStreetMap. <a href="https://f-droid.org/packages/net.osmand.plus/">f-droid.org/packages/net.osmand.plus/</a></p>
+<p>Disclaimer: you don’t need to install any of these, this is not a tier list. if something is missing, feel free to add it in the comments.</p>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56352152</comments><enclosure url="https://lemmy.world/pictrs/image/a6bab861-3722-44d1-9027-ef6bafcd0296.png" length="0" type="image/png"/><guid>https://lemmy.world/post/56352152</guid><pubDate>Tue, 29 Dec 2026 06:46:30 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/68e594bd-3fb7-4505-bbdb-40668d6ed98b.png"></media:content><dc:creator>https://lemmy.world/u/flossdroid</dc:creator></item><item><title>How to block your Android from always scanning for Wi-Fi and Bluetooth</title><link>https://lemmy.world/post/56326295</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/monica_b1998">monica_b1998</a> to <a href="https://lemmy.world/c/android">android</a><br>66 points | <a href="https://lemmy.world/post/56326295">5 comments</a><br><a href="https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/">https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/</a>]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56326295</comments><enclosure url="https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/" length="0" type="text/html; charset=utf-8"/><guid>https://lemmy.world/post/56326295</guid><pubDate>Mon, 28 Dec 2026 17:15:28 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/5dc3e997-4953-4835-bec5-746d2211652a.jpeg"></media:content><dc:creator>https://lemmy.world/u/monica_b1998</dc:creator></item><item><title>What is up with play store recommendations</title><link>https://lemmy.world/post/56306855</link><description><![CDATA[submitted by <a href="https://lemmy.zip/u/LightBord">LightBord</a> to <a href="https://lemmy.world/c/android">android</a><br>30 points | <a href="https://lemmy.world/post/56306855">47 comments</a><p>Home? Click bait chat apps. Games? MoRe ClIcK bAiT cHaT aPpS</p>
+<p>I see you’re browsing games. HaVe YoU tRiEd Olymp Trade??!!!</p>
+<p><strong>That is not a video game</strong></p>
+<p>“Oh finally, a real gam–”</p>
+<p><img src="https://lemmy.zip/pictrs/image/e1661c80-affc-4b3c-9cf3-e4142d337ba7.avif" alt="" /></p>
+<p>What the duck is that? Why is that 1.54 GB?</p>
+<p>(Yes I use F-Droid but they only have utility apps.)</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56306855</comments><guid>https://lemmy.world/post/56306855</guid><pubDate>Mon, 28 Dec 2026 07:27:37 +0000</pubDate><dc:creator>https://lemmy.zip/u/LightBord</dc:creator></item><item><title>What custom rom works with a xiaomi / redmi 10C 220333QNY?</title><link>https://lemmy.world/post/56295502</link><description><![CDATA[submitted by <a href="https://lemmy.ml/u/arsus5478">arsus5478</a> to <a href="https://lemmy.world/c/android">android</a><br>9 points | <a href="https://lemmy.world/post/56295502">5 comments</a><p>cross-posted from:  <a href="https://lemmy.ml/post/57140309">lemmy.ml/post/57140309</a></p>
+<blockquote>
+<p>OP, delete if needed</p>
+<p>I’m on debian 13.8 and don’t own a windows based computer. I don’t believe workplace would allow me to use their computers to install a custom rom either.</p>
+<p><a href="https://thecustomrom.com/roms/crdroid/fog" rel="nofollow">It seems crdroid</a> is compatible with this device. Could you confirm if that’s so? Because I don’t know if that article is AI written.</p>
+<p>If you own this particular device, what custom OS did you install? I don’t care much for the particular OS as long as I degoogle it. I don’t care if I cannot access my bank account with the device after degoogling. Ideally I could install fdroid and droidify after degoogling.</p>
+<p>I only have a debian computer, don’t have a windows one. Still possible to change the OS?</p>
+<p>Xiaomi / redmi don’t know me, I don’t have an account with them, nor plan I to give them my data. Still possible to change the OS?</p>
+<p>feel free to suggest where else I could post this question, active communities only please.</p>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56295502</comments><guid>https://lemmy.world/post/56295502</guid><pubDate>Mon, 28 Dec 2026 00:34:29 +0000</pubDate><dc:creator>https://lemmy.ml/u/arsus5478</dc:creator></item><item><title>I can&apos;t believe Google silently installed this app on our phones</title><link>https://lemmy.world/post/56369281</link><description><![CDATA[submitted by <a href="https://fedinsfw.app/u/ObsidianFlux">ObsidianFlux</a> to <a href="https://lemmy.world/c/android">android</a><br>-12 points | <a href="https://lemmy.world/post/56369281">6 comments</a><br><a href="https://www.reddit.com/r/androidroot/s/NMCjFYobd7">https://www.reddit.com/r/androidroot/s/NMCjFYobd7</a><p>Found this on reddit</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56369281</comments><enclosure url="https://www.reddit.com/r/androidroot/s/NMCjFYobd7" length="0" type="text/html"/><guid>https://lemmy.world/post/56369281</guid><pubDate>Tue, 29 Dec 2026 15:47:06 +0000</pubDate><dc:creator>https://fedinsfw.app/u/ObsidianFlux</dc:creator></item><item><title>I&apos;m planning to buy a Pixel phone. What something do I need to know before buying?</title><link>https://lemmy.world/post/56204499</link><description><![CDATA[submitted by <a href="https://thelemmy.club/u/Yakuza_Wolf_ReRise">Yakuza_Wolf_ReRise</a> to <a href="https://lemmy.world/c/android">android</a><br>41 points | <a href="https://lemmy.world/post/56204499">71 comments</a><p>I’ve been planning to buy a Pixel phone for a while (I’m debating on either 8 pro or 9 pro). Mainly for the following reasons:</p>
+<ul>
+<li>I’m 100% done with Apple. I’ve never been too keen on using anything Apple related, but my family forced me into. Nowadays, with less &amp; less personal customization, I’ve been meaning jump ship for a awhile</li>
+<li>My phone can’t charge without Magsafe. After years of use, the charging port won’t charge when the lighting cord is connected. Plus, with how common USB-C cords are, getting a phone with a USB-C port would be super handy</li>
+<li>My account is connected to so many google apps, that it’ll probably make my life super convenient</li>
+</ul>
+<p>So what should I know before getting a Google Pixel phone? Any advice?</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56204499</comments><guid>https://lemmy.world/post/56204499</guid><pubDate>Sat, 26 Dec 2026 01:18:36 +0000</pubDate><dc:creator>https://thelemmy.club/u/Yakuza_Wolf_ReRise</dc:creator></item><item><title>Good, non-AI TTS?</title><link>https://lemmy.world/post/56093145</link><description><![CDATA[submitted by <a href="https://lemmy.dbzer0.com/u/SpiceDealer">SpiceDealer</a> to <a href="https://lemmy.world/c/android">android</a><br>25 points | <a href="https://lemmy.world/post/56093145">5 comments</a><p>Looking for something that can read text like an audiobook, especially for long-read-type articles. FOSS is a big plus.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56093145</comments><guid>https://lemmy.world/post/56093145</guid><pubDate>Wed, 23 Dec 2026 14:54:14 +0000</pubDate><dc:creator>https://lemmy.dbzer0.com/u/SpiceDealer</dc:creator></item><item><title>HearOn: a free, ad-free web novel reader that reads chapters aloud offline (I&apos;m the developer)</title><link>https://lemmy.world/post/56046456</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/writon_socialapp">writon_socialapp</a> to <a href="https://lemmy.world/c/android">android</a><br>-18 points | <a href="https://lemmy.world/post/56046456">8 comments</a><br><a href="https://lemmy.world/pictrs/image/90481a88-978b-4e7f-b49b-2a428c1c91bf.png"><img src="https://lemmy.world/pictrs/image/90481a88-978b-4e7f-b49b-2a428c1c91bf.png"/></a><p>Hi all, I’m the developer of HearOn, so please read this as a dev sharing his own app.</p>
+<p>I built it because I listen to web novels on my commute and wanted something simple: save the chapters I’m reading, keep them on my phone, and have them read aloud offline without ads getting in the way.
+What it does:
+Saves chapters in batches of ten so you can read or listen offline
+Reads aloud with offline voices, starting from any paragraph you long-press, with speed control and highlighting
+Resume takes you back to the exact spot you stopped reading or listening
+Bookmarks, read and unread marks, search, and export or restore of your library
+It’s free, with no ads and no subscription. Your library stays on your device.
+Google Play: <a href="https://play.google.com/store/apps/details?id=cc.writon.hearon">play.google.com/store/apps/details?id=cc.writon.h…</a></p>
+<p>I’d really like to hear what’s missing or what breaks for you.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56046456</comments><enclosure url="https://lemmy.world/pictrs/image/90481a88-978b-4e7f-b49b-2a428c1c91bf.png" length="0" type="image/png"/><guid>https://lemmy.world/post/56046456</guid><pubDate>Tue, 22 Dec 2026 14:20:46 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/f700f59e-fcf3-4ba9-ab29-ec9b84586b5f.png"></media:content><dc:creator>https://lemmy.world/u/writon_socialapp</dc:creator></item><item><title>FOSS Launchers for Android</title><link>https://lemmy.world/post/56034882</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/flossdroid">flossdroid</a> to <a href="https://lemmy.world/c/android">android</a><br>115 points | <a href="https://lemmy.world/post/56034882">48 comments</a><br><a href="https://lemmy.world/pictrs/image/59eadcaf-bf7f-470f-a4c1-933fa1aa4440.png"><img src="https://lemmy.world/pictrs/image/59eadcaf-bf7f-470f-a4c1-933fa1aa4440.png"/></a><p>cross-posted from:  <a href="https://lemmy.world/post/56034781">lemmy.world/post/56034781</a></p>
+<blockquote>
+<p><img src="https://lemmy.world/pictrs/image/f24f9beb-f69f-4016-a281-ff10308852d7.png" alt="" /></p>
+<p>1 ) Lawnchair (nightly) - a pixel-perfect, open-source recreation of the stock pixel launcher. <a href="https://github.com/LawnchairLauncher/lawnchair/releases/tag/nightly">github.com/LawnchairLauncher/lawnchair/…/nightly</a></p>
+<p><img src="https://lemmy.world/pictrs/image/e6a7165e-ac47-4af6-b6d3-c1702cda2175.png" alt="" /></p>
+<p>2 ) Supernova - a deeply customizable home screen with gestures, folders, widgets and a feed. <a href="https://f-droid.org/en/packages/com.supernova.launcher/">f-droid.org/en/packages/com.supernova.launcher/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/6012fa28-2beb-4b4d-87ee-68c841080bf4.png" alt="" /></p>
+<p>3 ) Yagni - lightweight, stock android launcher from scratch. <a href="https://f-droid.org/en/packages/com.eblan.launcher/">f-droid.org/en/packages/com.eblan.launcher/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/240325be-a84e-46d2-b9d6-ea15ac982a3c.png" alt="" /></p>
+<p>4 ) Tessera - a tiling home screen with customizable material you shapes. <a href="https://gitlab.com/tessera-foss/tessera">gitlab.com/tessera-foss/tessera</a></p>
+<p><img src="https://lemmy.world/pictrs/image/a95d8884-323b-4688-96c5-b92258b83a39.png" alt="" /></p>
+<p>5 ) Kvaesitso - a search focused, free and open source launcher for android. <a href="https://f-droid.org/en/packages/de.mm20.launcher2.release/">f-droid.org/en/…/de.mm20.launcher2.release/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/481edc2f-4400-4e6e-9c94-174b1172e0d3.png" alt="" /></p>
+<p>6 ) Escape - a minimalist text focused home screen without distractions. <a href="https://f-droid.org/en/packages/com.geecee.escapelauncher/">f-droid.org/en/…/com.geecee.escapelauncher/</a></p>
+<p><img src="https://lemmy.world/pictrs/image/222a0a7c-a739-4e03-8f3d-501c7c6d7975.png" alt="" /></p>
+<p>7 ) Smart Dock - a user-friendly, modern, and customizable desktop mode launcher. <a href="https://f-droid.org/en/packages/cu.axel.smartdock/">f-droid.org/en/packages/cu.axel.smartdock/</a></p>
+<p>Disclaimer: you don’t need to install any of these, this is not a tier list. if something is missing, feel free to add it in the comments.</p>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/56034882</comments><enclosure url="https://lemmy.world/pictrs/image/59eadcaf-bf7f-470f-a4c1-933fa1aa4440.png" length="0" type="image/png"/><guid>https://lemmy.world/post/56034882</guid><pubDate>Tue, 22 Dec 2026 07:23:10 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/ff66ca72-f5ce-45e6-8236-ac40c74fc340.png"></media:content><dc:creator>https://lemmy.world/u/flossdroid</dc:creator></item><item><title>Niche but cool: Android 16 ROM for Surface Duo</title><link>https://lemmy.world/post/55918933</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/subtex">subtex</a> to <a href="https://lemmy.world/c/android">android</a><br>17 points | <a href="https://lemmy.world/post/55918933">0 comments</a><br><a href="https://github.com/Archfx/duo-de">https://github.com/Archfx/duo-de</a><p>I know that only all 8 of us in the world who actually bought a Surface Duo years ago will care about this but it’s neat nonetheless.</p>
+<p>There’s a ROM for flashing android 16 on Surface Duo devices (supports both 1 and 2).</p>
+<p>My Duo had been collecting dust for a while but I pulled it out and flashed this just to see. And it’s actually pretty well done!</p>
+<p>My Duo isn’t ever going to be a daily driver, but I do like using it as my bed web browsing device.</p>
+<p>If anyone out there had a Duo laying around and wants a weekend project, this one is good.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55918933</comments><enclosure url="https://github.com/Archfx/duo-de" length="0" type="text/html; charset=utf-8"/><guid>https://lemmy.world/post/55918933</guid><pubDate>Sat, 19 Dec 2026 18:05:11 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/2a4e066b-5529-4a01-9541-814208090158.png"></media:content><dc:creator>https://lemmy.world/u/subtex</dc:creator></item><item><title>anyone here used a red magic device</title><link>https://lemmy.world/post/55912725</link><description><![CDATA[submitted by <a href="https://lemmy.zip/u/Revan">Revan</a> to <a href="https://lemmy.world/c/android">android</a><br>12 points | <a href="https://lemmy.world/post/55912725">12 comments</a><p>Hey all! As the title says just wondering if anyone has experience with redmahic devices, I prefer android and I really want something similar to the iPad mini so I was looking at the astra 2, thank you!</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55912725</comments><guid>https://lemmy.world/post/55912725</guid><pubDate>Sat, 19 Dec 2026 14:40:30 +0000</pubDate><dc:creator>https://lemmy.zip/u/Revan</dc:creator></item><item><title>Try Linux on Android - Termux XFCE Installation (for beginners)</title><link>https://lemmy.world/post/55847295</link><description><![CDATA[submitted by <a href="https://lemmy.world/u/flossdroid">flossdroid</a> to <a href="https://lemmy.world/c/android">android</a><br>30 points | <a href="https://lemmy.world/post/55847295">0 comments</a><br><a href="https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png"><img src="https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png"/></a><p>cross-posted from:  <a href="https://lemmy.world/post/55846844">lemmy.world/post/55846844</a></p>
+<blockquote>
+<p>Install Termux &amp; X11 from Github or F-Droid</p>
+<p><img src="https://lemmy.world/pictrs/image/3d006046-8fc3-45e3-9096-14ffccfb43a4.png" alt="" /></p>
+<p>Recommended Requirements</p>
+<table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RAM</td>
+<td>4GB</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>3GB</td>
+</tr>
+<tr>
+<td>Internet Data</td>
+<td>450MB</td>
+</tr>
+</tbody>
+</table>
+<p>APK</p>
+<ul>
+<li>Termux: <a href="https://github.com/termux/termux-app">github.com/termux/termux-app</a></li>
+<li>Termux X11: <a href="https://github.com/termux/termux-x11">github.com/termux/termux-x11</a></li>
+</ul>
+<p>Permissions</p>
+<ul>
+<li>Notification: important to edit preferences and to stop the app</li>
+<li>Storage: necessary to read-write files</li>
+</ul>
+<p>Installation</p>
+<p><img src="https://lemmy.world/pictrs/image/0c66551a-c8ae-4752-9402-679e61ef2e59.png" alt="" /></p>
+<p><img src="https://lemmy.world/pictrs/image/f957b9ec-a55e-4562-858f-0f3fa45c98c7.png" alt="" /></p>
+<ol>
+<li>
+<p>Open Termux, then allow storage access:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">termux-setup-storage
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/40623d82-ef57-43ab-a18a-859bdf18206f.png" alt="" /></p>
+<p><img src="https://lemmy.world/pictrs/image/db220ff3-09d8-4241-80f9-674c68e8dbce.png" alt="" /></p>
+<p><img src="https://lemmy.world/pictrs/image/2cb3a153-8d4e-41ab-8320-32f40e105aee.png" alt="" /></p>
+<ol start="2">
+<li>
+<p>Change repository:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">termux-change-repo
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/3f0d448b-b490-4e64-a85e-b72091d1095e.png" alt="" /></p>
+<ol start="3">
+<li>
+<p>Update &amp; Upgrade:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">pkg update -y &amp;&amp; pkg upgrade -y
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/9c7ff46d-21cd-4ec3-963c-b42f8e03cdc7.png" alt="" /></p>
+<ol start="4">
+<li>
+<p>Hide welcome message:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">touch ~/.hushlogin
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/e102f710-edb8-418d-b345-880d243a1a4b.png" alt="" /></p>
+<ol start="5">
+<li>
+<p>Add repositories:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">pkg in tur-repo x11-repo &amp;&amp; pkg in termux-x11-nightly
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/57a491d4-9460-448b-ac92-c98b39a0fa8a.png" alt="" /></p>
+<ol start="6">
+<li>
+<p>Install the essentials:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">pkg in xfce4 ffmpeg ffmpegthumbnailer mousepad ristretto neofetch firefox vlc-qt xfce4-whiskermenu-plugin
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/ef5c1cfa-545a-4308-869b-8590f0074276.png" alt="" /></p>
+<ol start="7">
+<li>
+<p>Start the desktop:</p>
+<pre style="background-color:#ffffff;">
+<span style="color:#323232;">termux-x11 :0 -xstartup &quot;dbus-launch --exit-with-session xfce4-session&quot;
+</span></pre>
+</li>
+</ol>
+<p><img src="https://lemmy.world/pictrs/image/e265f7c7-5c9b-4d3a-8065-542056d820c3.png" alt="" /></p>
+<ol start="8">
+<li>Open Termux X11</li>
+</ol>
+<p>Enjoy Linux!</p>
+</blockquote>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55847295</comments><enclosure url="https://lemmy.world/pictrs/image/59a9066d-d3eb-425e-a7c0-2a899c0017d0.png" length="0" type="image/png"/><guid>https://lemmy.world/post/55847295</guid><pubDate>Fri, 18 Dec 2026 04:35:44 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/986a023a-60e4-4b08-8203-54e486e6ed8d.png"></media:content><dc:creator>https://lemmy.world/u/flossdroid</dc:creator></item><item><title>It took 15 hours for GrapheneOS to begin harassing a brand new European initiative aimed at restoring device ownership.</title><link>https://lemmy.world/post/55846736</link><description><![CDATA[submitted by <a href="https://piefed.social/u/artyom">artyom</a> to <a href="https://lemmy.world/c/android">android</a><br>-19 points | <a href="https://lemmy.world/post/55846736">37 comments</a><br><a href="https://grapheneos.social/@GrapheneOS/117798671651417035">https://grapheneos.social/@GrapheneOS/117798671651417035</a><blockquote>
+<p>@ownyourphone@mastodon.social This site is spreading inaccurate information about security. It wrongly claims end-of-life devices with LineageOS are secure and safe to use. Those devices lack updates to the firmware, kernel, kernel drivers, userspace drivers, HALs and other components. LineageOS also doesn’t keep up with standard security updates or protections on any device. We won’t support an initiative which is misleading users and governments about security in a very harmful way.</p>
+</blockquote>
+<p>FYI security is not a binary concept, and Lineage is ~100x more secure than a fucking abandoned operating system. Everyone doesn’t have to adhere to GOS’s obscene security standards, but they seem intent on demanding it.</p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55846736</comments><enclosure url="https://grapheneos.social/@GrapheneOS/117798671651417035" length="0" type="text/html; charset=utf-8"/><guid>https://lemmy.world/post/55846736</guid><pubDate>Fri, 18 Dec 2026 04:20:10 +0000</pubDate><dc:creator>https://piefed.social/u/artyom</dc:creator></item><item><title>Lawnchair says Google permanently blocked access to the Google Launcher &quot;feed&quot;</title><link>https://lemmy.world/post/55843992</link><description><![CDATA[submitted by <a href="https://piefed.social/u/artyom">artyom</a> to <a href="https://lemmy.world/c/android">android</a><br>571 points | <a href="https://lemmy.world/post/55843992">108 comments</a><br><a href="https://media.piefed.social/posts/hv/RX/hvRXr6EJ1fomLEf.png"><img src="https://media.piefed.social/posts/hv/RX/hvRXr6EJ1fomLEf.png"/></a><p>Shouldn’t really be surprised. Google clearly regrets ever creating an “open” ecosystem. We’re all probably better off for it.</p>
+<p>E: just realized they’re on the Fedi</p>
+<p><a href="https://mastodon.social/@lawnchairapp/117797839745835028">mastodon.social/@lawnchairapp/117797839745835028</a></p>
+]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55843992</comments><enclosure url="https://media.piefed.social/posts/hv/RX/hvRXr6EJ1fomLEf.png" length="0" type="image/png"/><guid>https://lemmy.world/post/55843992</guid><pubDate>Fri, 18 Dec 2026 02:19:41 +0000</pubDate><media:content medium="image" url="https://lemmy.world/pictrs/image/5b0442f6-24db-4966-85d4-8fe8e2720d18.png"></media:content><dc:creator>https://piefed.social/u/artyom</dc:creator></item><item><title>Which lemmy client do you use on android?</title><link>https://lemmy.world/post/55807623</link><description><![CDATA[submitted by <a href="https://lemmy.zip/u/karthik">karthik</a> to <a href="https://lemmy.world/c/android">android</a><br>62 points | <a href="https://lemmy.world/post/55807623">82 comments</a>]]></description><category domain="https://lemmy.world/c/android">Android</category><comments>https://lemmy.world/post/55807623</comments><guid>https://lemmy.world/post/55807623</guid><pubDate>Thu, 17 Dec 2026 09:31:18 +0000</pubDate><dc:creator>https://lemmy.zip/u/karthik</dc:creator></item></channel></rss>

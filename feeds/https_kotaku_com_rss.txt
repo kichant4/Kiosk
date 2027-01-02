@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:dcterms="http://purl.org/dc/terms/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+	>
+
+<channel>
+	<title>Kotaku</title>
+	<atom:link href="https://kotaku.com/feed" rel="self" type="application/rss+xml" />
+	<link>https://kotaku.com/</link>
+	<description>Gaming Reviews, News, Tips and More.</description>
+	<lastBuildDate>Sat, 02 Jan 2027 15:25:08 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>Xbox CEO Says AI Will Make Gaming &#8216;Much Bigger&#8217; But &#8216;Change Will Be Hard&#8217;</title>
+		<link>https://kotaku.com/xbox-ceo-says-ai-will-make-gaming-much-bigger-but-change-will-be-hard-2001015846</link>
+					<comments>https://kotaku.com/xbox-ceo-says-ai-will-make-gaming-much-bigger-but-change-will-be-hard-2001015846#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 15:23:04 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Steam]]></category>
+		<category><![CDATA[Xbox]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001015846</guid>
+
+					<description><![CDATA[Asha Sharma believes gaming will continue to 'advance superintelligence']]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/08/asha-sharma-xbox-1280x723.jpg" medium="image" type="image/jpeg" width="1280" height="723" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/08/asha-sharma-xbox-1280x723.jpg" width="1280" height="723" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/08/asha-sharma-xbox-1280x723.jpg" type="image/jpeg" length="123337" />
+	</item>
+		<item>
+		<title>John Walker&#8217;s Top 10 Games Of 2026</title>
+		<link>https://kotaku.com/john-walkers-top-10-games-of-2026-2001015577</link>
+					<comments>https://kotaku.com/john-walkers-top-10-games-of-2026-2001015577#respond</comments>
+		
+		<dc:creator><![CDATA[John Walker]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 15:00:51 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Elementalis]]></category>
+		<category><![CDATA[Emuurom]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[Perfect Tides: Station to Station]]></category>
+		<category><![CDATA[Underkeep]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001015577</guid>
+
+					<description><![CDATA[Wow, 2026 produced some extraordinary games in some of the most trying times]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2027/01/jw-best-2026-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2027/01/jw-best-2026-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2027/01/jw-best-2026-1280x720.jpg" type="image/jpeg" length="577399" />
+	</item>
+		<item>
+		<title>Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings</title>
+		<link>https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289</link>
+					<comments>https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289#respond</comments>
+		
+		<dc:creator><![CDATA[Lewis Parker]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 19:00:14 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Indie]]></category>
+		<category><![CDATA[Piracy]]></category>
+		<category><![CDATA[Steam]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001015289</guid>
+
+					<description><![CDATA[The pirated version of the Steam indie game <i>Antopolis: The Ant Colony Simulator</i> sounds like something straight out of a creepypasta]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg" medium="image" type="image/jpeg" width="1276" height="718" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg" width="1276" height="718" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg" type="image/jpeg" length="276380" />
+	</item>
+		<item>
+		<title>GTA 6&#8216;s Podcasts Are A Nightmare, And I Need More Of Them</title>
+		<link>https://kotaku.com/gta-6s-podcasts-are-a-nightmare-and-i-need-more-of-them-2001014879</link>
+					<comments>https://kotaku.com/gta-6s-podcasts-are-a-nightmare-and-i-need-more-of-them-2001014879#respond</comments>
+		
+		<dc:creator><![CDATA[Moises Taveras]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 18:00:11 +0000</pubDate>
+				<category><![CDATA[Feature]]></category>
+		<category><![CDATA[Grand Theft Auto VI]]></category>
+		<category><![CDATA[GTA 6]]></category>
+		<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Rockstar Games]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014879</guid>
+
+					<description><![CDATA[Rockstar has outdone itself]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/GTA-6-Lucia-Headphones-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/GTA-6-Lucia-Headphones-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/GTA-6-Lucia-Headphones-1280x720.jpg" type="image/jpeg" length="772820" />
+	</item>
+		<item>
+		<title>Zack Zwiezen&#8217;s Top 10 Games Of 2026</title>
+		<link>https://kotaku.com/zack-zwiezens-top-10-games-of-2026-2001014869</link>
+					<comments>https://kotaku.com/zack-zwiezens-top-10-games-of-2026-2001014869#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 17:00:31 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[dressmaker]]></category>
+		<category><![CDATA[GTA 6]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[Marathon]]></category>
+		<category><![CDATA[Retro Rewind]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014869</guid>
+
+					<description><![CDATA[This is the first year in a bit that made me want to break my own rules and pick 20 games]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Top-art-ZZ-top-10-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Top-art-ZZ-top-10-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Top-art-ZZ-top-10-1280x720.jpg" type="image/jpeg" length="240663" />
+	</item>
+		<item>
+		<title>The Best Video Game Moments Of 2026</title>
+		<link>https://kotaku.com/the-best-video-game-moments-of-2026-2001014918</link>
+					<comments>https://kotaku.com/the-best-video-game-moments-of-2026-2001014918#respond</comments>
+		
+		<dc:creator><![CDATA[Kenneth Shepard, Carolyn Petit, Zack Zwiezen, and Rebekah Valentine]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 16:00:39 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Big Walk]]></category>
+		<category><![CDATA[GTA 6]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[Queen's Domain]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014918</guid>
+
+					<description><![CDATA[From big narrative reveals to little mechanical moments, here are some of our favorite moments in games this year]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/best-moments-1280x723.jpg" medium="image" type="image/jpeg" width="1280" height="723" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/best-moments-1280x723.jpg" width="1280" height="723" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/best-moments-1280x723.jpg" type="image/jpeg" length="532629" />
+	</item>
+		<item>
+		<title>Sony Sues Trump Government To Get Its Full Tariff Refund Back</title>
+		<link>https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285</link>
+					<comments>https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 15:15:46 +0000</pubDate>
+				<category><![CDATA[Legal News]]></category>
+		<category><![CDATA[PlayStation]]></category>
+		<category><![CDATA[Sony]]></category>
+		<category><![CDATA[Tariffs]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001015285</guid>
+
+					<description><![CDATA[The PlayStation 5 maker is demanding a prompt refund while an appeal is underway]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/08/playstation-1280x731.jpg" medium="image" type="image/jpeg" width="1280" height="731" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/08/playstation-1280x731.jpg" width="1280" height="731" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/08/playstation-1280x731.jpg" type="image/jpeg" length="553830" />
+	</item>
+		<item>
+		<title>The 7 Best Zelda Games To Play After Finishing The Ocarina Of Time Remake</title>
+		<link>https://kotaku.com/the-7-best-zelda-games-to-play-after-finishing-the-ocarina-of-time-remake-2001001935</link>
+					<comments>https://kotaku.com/the-7-best-zelda-games-to-play-after-finishing-the-ocarina-of-time-remake-2001001935#respond</comments>
+		
+		<dc:creator><![CDATA[Carolyn Petit, Ash Parrish, Rebekah Valentine, Kenneth Shepard, and John Walker ]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 14:00:31 +0000</pubDate>
+				<category><![CDATA[Tips & Guides]]></category>
+		<category><![CDATA[Nintendo]]></category>
+		<category><![CDATA[Remake]]></category>
+		<category><![CDATA[Switch]]></category>
+		<category><![CDATA[The Legend of Zelda]]></category>
+		<category><![CDATA[The Legend of Zelda: Ocarina Of Time]]></category>
+		<category><![CDATA[Zelda]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001001935</guid>
+
+					<description><![CDATA[Hey, listen!]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/zelda-games.jpg" medium="image" type="image/jpeg" width="832" height="466" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/zelda-games.jpg" width="832" height="466" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/zelda-games.jpg" type="image/jpeg" length="148572" />
+	</item>
+		<item>
+		<title>The 10 Upcoming Winter 2027 Anime You Should Be Most Excited For</title>
+		<link>https://kotaku.com/the-10-upcoming-winter-2027-anime-you-should-be-most-excited-for-2001014816</link>
+					<comments>https://kotaku.com/the-10-upcoming-winter-2027-anime-you-should-be-most-excited-for-2001014816#respond</comments>
+		
+		<dc:creator><![CDATA[Lewis Parker]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 13:00:50 +0000</pubDate>
+				<category><![CDATA[Anime]]></category>
+		<category><![CDATA[Feature]]></category>
+		<category><![CDATA[Crunchyroll]]></category>
+		<category><![CDATA[Netflix]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014816</guid>
+
+					<description><![CDATA[New Year, new never-ending list of anime to watch]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/WinterPreview_Frame.jpg" medium="image" type="image/jpeg" width="1017" height="572" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/WinterPreview_Frame.jpg" width="1017" height="572" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/WinterPreview_Frame.jpg" type="image/jpeg" length="84563" />
+	</item>
+		<item>
+		<title>That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He&#8217;s &#8216;A Little Frustrated&#8217; By How Long It&#8217;s Taking</title>
+		<link>https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971</link>
+					<comments>https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 23:26:12 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Jurassic Park]]></category>
+		<category><![CDATA[Jurassic Park Survival]]></category>
+		<category><![CDATA[Saber Interactive]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014971</guid>
+
+					<description><![CDATA[<i>Jurassic Park Survival</i> was announced back at the Game Awards in 2023 and still doesn't have a release date]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/ss_a412962bf4c95e15ced96cf9a495e836f5388ce8.1920x1080-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/ss_a412962bf4c95e15ced96cf9a495e836f5388ce8.1920x1080-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/ss_a412962bf4c95e15ced96cf9a495e836f5388ce8.1920x1080-1280x720.jpg" type="image/jpeg" length="1117976" />
+	</item>
+		<item>
+		<title>PS Plus Free Monthly Games For January 2027 Include A Standalone Version Of Ghost Of Yōtei&#8217;s Excellent Multiplayer Mode</title>
+		<link>https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yoteis-excellent-multiplayer-mode-2001014938</link>
+					<comments>https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yoteis-excellent-multiplayer-mode-2001014938#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 22:04:28 +0000</pubDate>
+				<category><![CDATA[Tips & Guides]]></category>
+		<category><![CDATA[Free Games]]></category>
+		<category><![CDATA[Ghost of Yōtei Legends]]></category>
+		<category><![CDATA[PS Plus]]></category>
+		<category><![CDATA[PS5]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014938</guid>
+
+					<description><![CDATA[<i>Ghost of Yōtei Legends</i> is worth paying for but PS Plus members won't have to]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/free-online-mode-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/free-online-mode-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/free-online-mode-1280x720.jpg" type="image/jpeg" length="378917" />
+	</item>
+		<item>
+		<title>19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026</title>
+		<link>https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821</link>
+					<comments>https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821#respond</comments>
+		
+		<dc:creator><![CDATA[Ethan Gach]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 21:30:42 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Dead Game]]></category>
+		<category><![CDATA[GaaS]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[Live-Service]]></category>
+		<category><![CDATA[Mobile]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014821</guid>
+
+					<description><![CDATA[From <i>Anthem</i> to <i>Power Rangers</i>, releases big and small bit the dust this year]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Dead-games-2026-YEAR-final-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Dead-games-2026-YEAR-final-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Dead-games-2026-YEAR-final-1280x720.jpg" type="image/jpeg" length="317848" />
+	</item>
+		<item>
+		<title>Queen&#8217;s Domain 2 Isn&#8217;t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe</title>
+		<link>https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916</link>
+					<comments>https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916#respond</comments>
+		
+		<dc:creator><![CDATA[Rebekah Valentine]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 21:21:47 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Indie]]></category>
+		<category><![CDATA[Queen's Domain]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014916</guid>
+
+					<description><![CDATA[Eating well]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/queens-domain-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/queens-domain-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/queens-domain-1280x720.jpg" type="image/jpeg" length="322616" />
+	</item>
+		<item>
+		<title>Scientology &#8216;Speedrunner&#8217; Charged With Hate Crime Over Social Media Stunt</title>
+		<link>https://kotaku.com/scientology-speedrunner-charged-with-hate-crime-over-social-media-stunt-2001014534</link>
+					<comments>https://kotaku.com/scientology-speedrunner-charged-with-hate-crime-over-social-media-stunt-2001014534#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Kotzer]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 20:32:18 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Scientology]]></category>
+		<category><![CDATA[Speedrunning]]></category>
+		<category><![CDATA[TikTok]]></category>
+		<category><![CDATA[Viral Video]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014534</guid>
+
+					<description><![CDATA[Influencer Derrek 'Whitewallsstuntz' Miranda is the largest name to be charged over the TikTok challenge from April, facing charges of battery, vandalism, and hate crimes against the religious org]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/04/scientology-speedrun.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/04/scientology-speedrun.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/04/scientology-speedrun.jpg" type="image/jpeg" length="50337" />
+	</item>
+		<item>
+		<title>TotalBiscuit’s Widow Condems Twitch&#8217;s &#8216;Ghoulish&#8217; New Lootbox-Style Emotes Based On Her Deceased Husband&#8217;s Likeness [Update]</title>
+		<link>https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840</link>
+					<comments>https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840#respond</comments>
+		
+		<dc:creator><![CDATA[Lewis Parker]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 19:49:10 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Twitch]]></category>
+		<category><![CDATA[TotalBiscuit]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014840</guid>
+
+					<description><![CDATA[The new versions of TotalBiscuit's LUL emote remodel the deceased content creator as an anime catgirl and a rolling egg]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1280x720.jpg" type="image/jpeg" length="390326" />
+	</item>
+		<item>
+		<title>The Best Games Of 2026, According To Kotaku Readers</title>
+		<link>https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842</link>
+					<comments>https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842#respond</comments>
+		
+		<dc:creator><![CDATA[Rebekah Valentine]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 18:00:07 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Ace Combat 8: Wings of Theve]]></category>
+		<category><![CDATA[Fire Emblem: Fortune’s Weave]]></category>
+		<category><![CDATA[Grand Theft Auto 6]]></category>
+		<category><![CDATA[Grand Theft Auto VI]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[Star Wars: Galactic Racer]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014842</guid>
+
+					<description><![CDATA[Thank you for introducing me to <i>868-BACK</i> and <i>Endacopia</i>, everyone!]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/ace-combat-1-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/ace-combat-1-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/ace-combat-1-1280x720.jpg" type="image/jpeg" length="180364" />
+	</item>
+		<item>
+		<title>It’s Wild Watching Steam Become Useless In Real Time</title>
+		<link>https://kotaku.com/its-wild-watching-steam-become-useless-in-real-time-2001014839</link>
+					<comments>https://kotaku.com/its-wild-watching-steam-become-useless-in-real-time-2001014839#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 17:01:16 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Ai slop]]></category>
+		<category><![CDATA[Steam]]></category>
+		<category><![CDATA[Valve]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014839</guid>
+
+					<description><![CDATA[Over 65 percent of the nearly 400 new games added to Steam in a recent two-day period included AI disclosures]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/man-sad-steam-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/man-sad-steam-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/man-sad-steam-1280x720.jpg" type="image/jpeg" length="144034" />
+	</item>
+		<item>
+		<title>Rebekah Valentine&#8217;s Top 10 Games Of 2026</title>
+		<link>https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512</link>
+					<comments>https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512#respond</comments>
+		
+		<dc:creator><![CDATA[Rebekah Valentine]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 17:00:17 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Year in Review]]></category>
+		<category><![CDATA[Big Walk]]></category>
+		<category><![CDATA[Kotaku 2026]]></category>
+		<category><![CDATA[Pokémon Pokopia]]></category>
+		<category><![CDATA[Queen's Domain]]></category>
+		<category><![CDATA[Titanium Court]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014512</guid>
+
+					<description><![CDATA[Don't give up, skeleton]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/rebsfaves-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/rebsfaves-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/rebsfaves-1280x720.jpg" type="image/jpeg" length="319899" />
+	</item>
+		<item>
+		<title>Kingdom Hearts’ Ending Still Makes Me Cry Almost 25 Years Later</title>
+		<link>https://kotaku.com/kingdom-hearts-1-ending-sora-kairi-utada-hikaru-simple-clean-2001014833</link>
+					<comments>https://kotaku.com/kingdom-hearts-1-ending-sora-kairi-utada-hikaru-simple-clean-2001014833#respond</comments>
+		
+		<dc:creator><![CDATA[Kenneth Shepard]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 16:00:59 +0000</pubDate>
+				<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Games]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Guiding Key]]></category>
+		<category><![CDATA[Kingdom Hearts]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014833</guid>
+
+					<description><![CDATA[‘I’ll come back to you, I promise’]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/kairi-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/kairi-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/kairi-1280x720.jpg" type="image/jpeg" length="393146" />
+	</item>
+		<item>
+		<title>GTA 6 Dataminers Claim To Have Discovered An Unused Setting That Addresses One Of The Game&#8217;s Most Debated Features</title>
+		<link>https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820</link>
+					<comments>https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820#respond</comments>
+		
+		<dc:creator><![CDATA[Zack Zwiezen]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 15:31:07 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[Dataminer]]></category>
+		<category><![CDATA[Grand Theft Auto 6]]></category>
+		<category><![CDATA[GTA 6]]></category>
+		<category><![CDATA[Vignette]]></category>
+		<guid isPermaLink="false">https://kotaku.com/?p=2001014820</guid>
+
+					<description><![CDATA[Players might soon have an option to reduce that dark area at the top of the screen]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg" medium="image" type="image/jpeg" width="1280" height="720" />
+		<media:thumbnail url="https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg" width="1280" height="720" />
+		<enclosure url="https://kotaku.com/app/uploads/2026/12/vignettegta6-1280x720.jpg" type="image/jpeg" length="111889" />
+	</item>
+	</channel>
+</rss>
